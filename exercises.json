@@ -1470,7 +1470,7 @@
   },
   {
     "id": "db_incline_single_arm_bench_press",
-    "name": "Dumbbell Incline Single-Arm Bench Press",
+    "name": "Single-Arm Dumbbell Incline Bench Press",
     "primaryMuscle": "CHEST",
     "secondaryMuscles": [
       "SHOULDERS",
@@ -1497,7 +1497,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Incline Single-Arm Bench Press"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HorizontalAbductionCapsularShear"
@@ -1855,7 +1857,7 @@
   },
   {
     "id": "kb_floor_press",
-    "name": "Kettlebell Single-Arm Floor Press",
+    "name": "Single-Arm Kettlebell Floor Press",
     "primaryMuscle": "CHEST",
     "secondaryMuscles": [
       "TRICEPS",
@@ -1880,7 +1882,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Kettlebell Single-Arm Floor Press"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -2030,7 +2034,7 @@
   },
   {
     "id": "single_arm_cable_row",
-    "name": "Cable Single-Arm Seated Row",
+    "name": "Single-Arm Cable Seated Row",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
       "BICEPS",
@@ -2056,7 +2060,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Single-Arm Seated Row"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -2213,10 +2219,10 @@
   {
     "id": "conventional_deadlift",
     "name": "Barbell Conventional Deadlift",
-    "primaryMuscle": "BACK",
+    "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES",
-      "HAMSTRINGS",
+      "BACK",
       "QUADS"
     ],
     "equipment": "BARBELL",
@@ -2388,7 +2394,7 @@
   },
   {
     "id": "kb_single_arm_row",
-    "name": "Kettlebell Single-Arm Gorilla Row",
+    "name": "Single-Arm Kettlebell Gorilla Row",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
       "BICEPS",
@@ -2414,7 +2420,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Kettlebell Single-Arm Gorilla Row"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
@@ -2527,7 +2535,7 @@
   },
   {
     "id": "single_arm_cable_lateral_raise",
-    "name": "Cable Single-Arm Lateral Raise",
+    "name": "Single-Arm Cable Lateral Raise",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [],
     "equipment": "CABLE",
@@ -2547,7 +2555,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Single-Arm Lateral Raise"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -2689,7 +2699,7 @@
   },
   {
     "id": "kb_single_arm_press",
-    "name": "Standing Kettlebell Single-Arm Press",
+    "name": "Single-Arm Kettlebell Standing Overhead Press",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
       "TRICEPS",
@@ -2715,7 +2725,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Standing Kettlebell Single-Arm Press"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
@@ -2823,7 +2835,7 @@
   },
   {
     "id": "cable_single_arm_preacher_curl",
-    "name": "Cable Single-Arm Preacher Curl",
+    "name": "Single-Arm Cable Preacher Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
     "equipment": "CABLE",
@@ -2844,7 +2856,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Single-Arm Preacher Curl"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -2854,7 +2868,7 @@
   },
   {
     "id": "dumbbell_single_arm_preacher_curl",
-    "name": "Dumbbell Single-Arm Preacher Curl",
+    "name": "Single-Arm Dumbbell Preacher Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
     "equipment": "DUMBBELL",
@@ -2875,7 +2889,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Single-Arm Preacher Curl"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -2946,7 +2962,7 @@
   },
   {
     "id": "bayesian_cable_curl",
-    "name": "Behind-Back Single-Arm Cable Curl",
+    "name": "Single-Arm Behind-Back Cable Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
     "equipment": "CABLE",
@@ -2966,7 +2982,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Behind-Back Single-Arm Cable Curl"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -3067,7 +3085,7 @@
   },
   {
     "id": "dumbbell_single_arm_overhead_ext",
-    "name": "Seated Dumbbell Single-Arm Overhead Extension",
+    "name": "Single-Arm Dumbbell Seated Overhead Tricep Extension",
     "primaryMuscle": "TRICEPS",
     "secondaryMuscles": [],
     "equipment": "DUMBBELL",
@@ -3087,7 +3105,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Seated Dumbbell Single-Arm Overhead Extension"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -3097,7 +3117,7 @@
   },
   {
     "id": "cable_single_arm_pushdown",
-    "name": "Cable Single-Arm Tricep Pushdown",
+    "name": "Single-Arm Cable Tricep Pushdown",
     "primaryMuscle": "TRICEPS",
     "secondaryMuscles": [],
     "equipment": "CABLE",
@@ -3117,7 +3137,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Single-Arm Tricep Pushdown"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -3364,7 +3386,7 @@
   },
   {
     "id": "single_leg_press",
-    "name": "Machine Single-Leg Press",
+    "name": "Single-Leg Machine Leg Press",
     "primaryMuscle": "QUADS",
     "secondaryMuscles": [
       "GLUTES"
@@ -3388,7 +3410,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Machine Single-Leg Press"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "DeepPatellofemoralShear"
@@ -3504,7 +3528,7 @@
   },
   {
     "id": "single_leg_bodyweight_pistol",
-    "name": "Bodyweight Assisted Single-Leg Squat",
+    "name": "Single-Leg Bodyweight Assisted Squat",
     "primaryMuscle": "QUADS",
     "secondaryMuscles": [
       "GLUTES",
@@ -3528,7 +3552,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Bodyweight Assisted Single-Leg Squat"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "DeepPatellofemoralShear"
@@ -3664,7 +3690,7 @@
   },
   {
     "id": "single_leg_dumbbell_rdl",
-    "name": "Dumbbell Single-Leg Romanian Deadlift",
+    "name": "Single-Leg Dumbbell Romanian Deadlift",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES",
@@ -3689,7 +3715,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Single-Leg Romanian Deadlift"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
@@ -3770,7 +3798,7 @@
   },
   {
     "id": "single_leg_glute_bridge",
-    "name": "Bodyweight Single-Leg Glute Bridge",
+    "name": "Single-Leg Bodyweight Glute Bridge",
     "primaryMuscle": "GLUTES",
     "secondaryMuscles": [
       "HAMSTRINGS",
@@ -3794,7 +3822,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Bodyweight Single-Leg Glute Bridge"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -3869,7 +3899,7 @@
   },
   {
     "id": "smith_single_leg_calf_raise",
-    "name": "Smith Machine Single-Leg Calf Raise",
+    "name": "Single-Leg Smith Machine Calf Raise",
     "primaryMuscle": "CALVES",
     "secondaryMuscles": [],
     "equipment": "SMITH_MACHINE",
@@ -3889,7 +3919,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Smith Machine Single-Leg Calf Raise"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
@@ -3961,7 +3993,7 @@
   },
   {
     "id": "single_leg_dumbbell_calf_raise",
-    "name": "Dumbbell Single-Leg Standing Calf Raise",
+    "name": "Single-Leg Dumbbell Standing Calf Raise",
     "primaryMuscle": "CALVES",
     "secondaryMuscles": [],
     "equipment": "DUMBBELL",
@@ -3981,7 +4013,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Single-Leg Standing Calf Raise"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HighAchillesTensileImpact"
@@ -3991,7 +4025,7 @@
   },
   {
     "id": "bodyweight_single_leg_calf_raise",
-    "name": "Bodyweight Single-Leg Step Calf Raise",
+    "name": "Single-Leg Bodyweight Step Calf Raise",
     "primaryMuscle": "CALVES",
     "secondaryMuscles": [],
     "equipment": "BODYWEIGHT",
@@ -4011,7 +4045,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Bodyweight Single-Leg Step Calf Raise"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HighAchillesTensileImpact"
@@ -5683,7 +5719,7 @@
   },
   {
     "id": "stretch_seated_single_leg_forward_fold",
-    "name": "Seated Single-Leg Forward Fold",
+    "name": "Single-Leg Seated Forward Fold",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "CALVES",
@@ -5708,7 +5744,9 @@
     "cardioEquipment": null,
     "isStretch": true,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Seated Single-Leg Forward Fold"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "LumbarFlexionEndRange"
@@ -8234,11 +8272,11 @@
   {
     "id": "trap_bar_deadlift",
     "name": "Trap Bar Deadlift",
-    "primaryMuscle": "BACK",
+    "primaryMuscle": "GLUTES",
     "secondaryMuscles": [
       "QUADS",
-      "GLUTES",
-      "HAMSTRINGS"
+      "HAMSTRINGS",
+      "BACK"
     ],
     "equipment": "BARBELL",
     "movementPattern": "HINGE",
@@ -8274,11 +8312,11 @@
   {
     "id": "sumo_deadlift",
     "name": "Sumo Deadlift",
-    "primaryMuscle": "BACK",
+    "primaryMuscle": "GLUTES",
     "secondaryMuscles": [
-      "GLUTES",
       "QUADS",
-      "HAMSTRINGS"
+      "HAMSTRINGS",
+      "BACK"
     ],
     "equipment": "BARBELL",
     "movementPattern": "HINGE",
@@ -8314,10 +8352,10 @@
   {
     "id": "rack_pull",
     "name": "Barbell Rack Pull",
-    "primaryMuscle": "BACK",
+    "primaryMuscle": "GLUTES",
     "secondaryMuscles": [
-      "GLUTES",
-      "HAMSTRINGS"
+      "HAMSTRINGS",
+      "BACK"
     ],
     "equipment": "BARBELL",
     "movementPattern": "HINGE",
@@ -10848,7 +10886,7 @@
   },
   {
     "id": "kb_single_leg_rdl",
-    "name": "Kettlebell Single-Leg Romanian Deadlift",
+    "name": "Single-Leg Kettlebell Romanian Deadlift",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES",
@@ -10873,7 +10911,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Kettlebell Single-Leg Romanian Deadlift"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
@@ -13931,7 +13971,7 @@
   },
   {
     "id": "smith_single_leg_split_squat",
-    "name": "Smith Single-Leg Split Squat",
+    "name": "Single-Leg Smith Machine Split Squat",
     "primaryMuscle": "QUADS",
     "secondaryMuscles": [
       "GLUTES",
@@ -13957,7 +13997,8 @@
     "isStretch": false,
     "isYoga": false,
     "aliases": [
-      "Smith Machine Bulgarian Split Squat"
+      "Smith Machine Bulgarian Split Squat",
+      "Smith Single-Leg Split Squat"
     ],
     "isUnilateral": true,
     "mechanicalVectors": [
@@ -18133,7 +18174,7 @@
   },
   {
     "id": "dumbbell_single_arm_flat_bench_press",
-    "name": "Dumbbell Single-Arm Flat Bench Press",
+    "name": "Single-Arm Dumbbell Flat Bench Press",
     "primaryMuscle": "CHEST",
     "secondaryMuscles": [
       "TRICEPS",
@@ -18160,7 +18201,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Single-Arm Flat Bench Press"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HorizontalAbductionCapsularShear"
@@ -18203,7 +18246,7 @@
   },
   {
     "id": "dumbbell_single_arm_floor_press",
-    "name": "Dumbbell Single-Arm Floor Press",
+    "name": "Single-Arm Dumbbell Floor Press",
     "primaryMuscle": "CHEST",
     "secondaryMuscles": [
       "TRICEPS",
@@ -18229,7 +18272,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Single-Arm Floor Press"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -18943,7 +18988,7 @@
   },
   {
     "id": "suspension_single_arm_chest_press",
-    "name": "Suspension Single-Arm Chest Press",
+    "name": "Single-Arm Suspension Chest Press",
     "primaryMuscle": "CHEST",
     "secondaryMuscles": [
       "CORE",
@@ -18969,7 +19014,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Suspension Single-Arm Chest Press"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HorizontalAbductionCapsularShear"
@@ -19081,7 +19128,7 @@
   },
   {
     "id": "resistance_band_single_arm_chest_press",
-    "name": "Resistance Band Single-Arm Chest Press",
+    "name": "Single-Arm Resistance Band Chest Press",
     "primaryMuscle": "CHEST",
     "secondaryMuscles": [
       "TRICEPS",
@@ -19108,7 +19155,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Resistance Band Single-Arm Chest Press"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HorizontalAbductionCapsularShear"
@@ -19738,10 +19787,10 @@
   {
     "id": "barbell_deficit_deadlift",
     "name": "Barbell Deficit Deadlift",
-    "primaryMuscle": "BACK",
+    "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
-      "HAMSTRINGS",
       "GLUTES",
+      "BACK",
       "QUADS"
     ],
     "equipment": "BARBELL",
@@ -19810,7 +19859,7 @@
   },
   {
     "id": "landmine_single_arm_row",
-    "name": "Landmine Single-Arm Row",
+    "name": "Single-Arm Landmine Row",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
       "BICEPS",
@@ -19837,7 +19886,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Landmine Single-Arm Row"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -19916,10 +19967,10 @@
   {
     "id": "dumbbell_deadlift",
     "name": "Dumbbell Deadlift",
-    "primaryMuscle": "BACK",
+    "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES",
-      "HAMSTRINGS",
+      "BACK",
       "QUADS"
     ],
     "equipment": "DUMBBELL",
@@ -19954,7 +20005,7 @@
   },
   {
     "id": "cable_half_kneeling_single_arm_lat_pulldown",
-    "name": "Cable Half-Kneeling Single-Arm Lat Pulldown",
+    "name": "Single-Arm Cable Half-Kneeling Lat Pulldown",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
       "BICEPS",
@@ -19979,7 +20030,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Half-Kneeling Single-Arm Lat Pulldown"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -20023,7 +20076,7 @@
   },
   {
     "id": "cable_high_to_low_single_arm_row",
-    "name": "Cable High-to-Low Single-Arm Row",
+    "name": "Single-Arm Cable High-to-Low Row",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
       "BICEPS",
@@ -20048,7 +20101,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable High-to-Low Single-Arm Row"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -20129,7 +20184,7 @@
   },
   {
     "id": "cable_half_kneeling_single_arm_row",
-    "name": "Cable Half-Kneeling Single-Arm Row",
+    "name": "Single-Arm Cable Half-Kneeling Row",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
       "BICEPS",
@@ -20155,7 +20210,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Half-Kneeling Single-Arm Row"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -20236,7 +20293,7 @@
   },
   {
     "id": "cable_single_arm_straight_arm_pulldown",
-    "name": "Cable Single-Arm Straight-Arm Pulldown",
+    "name": "Single-Arm Cable Straight-Arm Pulldown",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
       "CORE"
@@ -20259,7 +20316,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Single-Arm Straight-Arm Pulldown"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -20585,7 +20644,7 @@
   },
   {
     "id": "kettlebell_supported_single_arm_row",
-    "name": "Kettlebell Supported Single-Arm Row",
+    "name": "Single-Arm Kettlebell Supported Row",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
       "BICEPS",
@@ -20610,7 +20669,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Kettlebell Supported Single-Arm Row"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -20621,10 +20682,10 @@
   {
     "id": "kettlebell_deadlift",
     "name": "Kettlebell Deadlift",
-    "primaryMuscle": "BACK",
+    "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES",
-      "HAMSTRINGS",
+      "BACK",
       "QUADS"
     ],
     "equipment": "KETTLEBELL",
@@ -20659,11 +20720,11 @@
   {
     "id": "kettlebell_suitcase_deadlift",
     "name": "Kettlebell Suitcase Deadlift",
-    "primaryMuscle": "BACK",
+    "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
-      "CORE",
       "GLUTES",
-      "HAMSTRINGS"
+      "CORE",
+      "BACK"
     ],
     "equipment": "KETTLEBELL",
     "movementPattern": "HINGE",
@@ -20733,7 +20794,7 @@
   },
   {
     "id": "suspension_single_arm_row",
-    "name": "Suspension Single-Arm Row",
+    "name": "Single-Arm Suspension Row",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
       "BICEPS",
@@ -20759,7 +20820,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Suspension Single-Arm Row"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -20877,7 +20940,7 @@
   },
   {
     "id": "resistance_band_single_arm_row",
-    "name": "Resistance Band Single-Arm Row",
+    "name": "Single-Arm Resistance Band Row",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
       "BICEPS",
@@ -20903,7 +20966,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Resistance Band Single-Arm Row"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -21233,7 +21298,7 @@
   },
   {
     "id": "dumbbell_single_arm_standing_press",
-    "name": "Dumbbell Single-Arm Standing Press",
+    "name": "Single-Arm Dumbbell Standing Overhead Press",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
       "TRICEPS",
@@ -21259,7 +21324,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Single-Arm Standing Press"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
@@ -21304,7 +21371,7 @@
   },
   {
     "id": "half_kneeling_single_arm_dumbbell_press",
-    "name": "Half-Kneeling Single-Arm Dumbbell Press",
+    "name": "Single-Arm Dumbbell Half-Kneeling Overhead Press",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
       "TRICEPS",
@@ -21330,7 +21397,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Half-Kneeling Single-Arm Dumbbell Press"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -21409,7 +21478,7 @@
   },
   {
     "id": "leaning_single_arm_dumbbell_lateral_raise",
-    "name": "Leaning Single-Arm Dumbbell Lateral Raise",
+    "name": "Single-Arm Dumbbell Leaning Lateral Raise",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [],
     "equipment": "DUMBBELL",
@@ -21429,7 +21498,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Leaning Single-Arm Dumbbell Lateral Raise"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -21695,7 +21766,7 @@
   },
   {
     "id": "cable_single_arm_front_raise",
-    "name": "Cable Single-Arm Front Raise",
+    "name": "Single-Arm Cable Front Raise",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [],
     "equipment": "CABLE",
@@ -21715,7 +21786,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Single-Arm Front Raise"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -21725,7 +21798,7 @@
   },
   {
     "id": "cable_single_arm_rear_delt_fly",
-    "name": "Cable Single-Arm Rear Delt Fly",
+    "name": "Single-Arm Cable Rear Delt Fly",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
       "BACK"
@@ -21748,7 +21821,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Single-Arm Rear Delt Fly"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -21826,7 +21901,7 @@
   },
   {
     "id": "cable_single_arm_overhead_press",
-    "name": "Cable Single-Arm Overhead Press",
+    "name": "Single-Arm Cable Overhead Press",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
       "TRICEPS",
@@ -21852,7 +21927,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Single-Arm Overhead Press"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -22346,7 +22423,7 @@
   },
   {
     "id": "resistance_band_single_arm_overhead_press",
-    "name": "Resistance Band Single-Arm Overhead Press",
+    "name": "Single-Arm Resistance Band Overhead Press",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
       "TRICEPS",
@@ -22372,7 +22449,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Resistance Band Single-Arm Overhead Press"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -22831,7 +22910,7 @@
   },
   {
     "id": "cable_single_arm_hammer_curl",
-    "name": "Cable Single-Arm Hammer Curl",
+    "name": "Single-Arm Cable Hammer Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
     "equipment": "CABLE",
@@ -22852,7 +22931,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Single-Arm Hammer Curl"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
@@ -23049,7 +23130,7 @@
   },
   {
     "id": "suspension_single_arm_bicep_curl",
-    "name": "Suspension Single-Arm Bicep Curl",
+    "name": "Single-Arm Suspension Bicep Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [
       "CORE"
@@ -23072,7 +23153,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Suspension Single-Arm Bicep Curl"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -23146,7 +23229,7 @@
   },
   {
     "id": "resistance_band_single_arm_curl",
-    "name": "Resistance Band Single-Arm Curl",
+    "name": "Single-Arm Resistance Band Bicep Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
     "equipment": "RESISTANCE_BANDS",
@@ -23167,7 +23250,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Resistance Band Single-Arm Curl"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -23534,7 +23619,7 @@
   },
   {
     "id": "dumbbell_standing_single_arm_overhead_extension",
-    "name": "Dumbbell Standing Single-Arm Overhead Extension",
+    "name": "Single-Arm Dumbbell Standing Overhead Tricep Extension",
     "primaryMuscle": "TRICEPS",
     "secondaryMuscles": [
       "CORE"
@@ -23556,7 +23641,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Standing Single-Arm Overhead Extension"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -23661,7 +23748,7 @@
   },
   {
     "id": "cable_cross_body_single_arm_tricep_extension",
-    "name": "Cable Cross-Body Single-Arm Tricep Extension",
+    "name": "Single-Arm Cable Cross-Body Tricep Extension",
     "primaryMuscle": "TRICEPS",
     "secondaryMuscles": [],
     "equipment": "CABLE",
@@ -23681,7 +23768,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Cross-Body Single-Arm Tricep Extension"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -23723,7 +23812,7 @@
   },
   {
     "id": "cable_single_arm_overhead_tricep_extension",
-    "name": "Cable Single-Arm Overhead Tricep Extension",
+    "name": "Single-Arm Cable Overhead Tricep Extension",
     "primaryMuscle": "TRICEPS",
     "secondaryMuscles": [],
     "equipment": "CABLE",
@@ -23743,7 +23832,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Single-Arm Overhead Tricep Extension"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -23753,7 +23844,7 @@
   },
   {
     "id": "cable_single_arm_reverse_grip_pushdown",
-    "name": "Cable Single-Arm Reverse-Grip Pushdown",
+    "name": "Single-Arm Cable Reverse-Grip Tricep Pushdown",
     "primaryMuscle": "TRICEPS",
     "secondaryMuscles": [],
     "equipment": "CABLE",
@@ -23773,7 +23864,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Single-Arm Reverse-Grip Pushdown"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -24046,7 +24139,7 @@
   },
   {
     "id": "suspension_single_arm_tricep_extension",
-    "name": "Suspension Single-Arm Tricep Extension",
+    "name": "Single-Arm Suspension Tricep Extension",
     "primaryMuscle": "TRICEPS",
     "secondaryMuscles": [
       "CORE"
@@ -24069,7 +24162,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Suspension Single-Arm Tricep Extension"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -24079,7 +24174,7 @@
   },
   {
     "id": "resistance_band_single_arm_pushdown",
-    "name": "Resistance Band Single-Arm Pushdown",
+    "name": "Single-Arm Resistance Band Tricep Pushdown",
     "primaryMuscle": "TRICEPS",
     "secondaryMuscles": [],
     "equipment": "RESISTANCE_BANDS",
@@ -24099,7 +24194,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Resistance Band Single-Arm Pushdown"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -25909,7 +26006,7 @@
   },
   {
     "id": "barbell_single_leg_romanian_deadlift",
-    "name": "Barbell Single-Leg Romanian Deadlift",
+    "name": "Single-Leg Barbell Romanian Deadlift",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES",
@@ -25935,7 +26032,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Barbell Single-Leg Romanian Deadlift"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
@@ -26057,7 +26156,7 @@
   },
   {
     "id": "barbell_landmine_single_leg_rdl",
-    "name": "Barbell Landmine Single-Leg RDL",
+    "name": "Single-Leg Barbell Landmine Romanian Deadlift",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES",
@@ -26082,7 +26181,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Barbell Landmine Single-Leg RDL"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
@@ -26198,7 +26299,7 @@
   },
   {
     "id": "dumbbell_single_arm_snatch",
-    "name": "Dumbbell Single-Arm Snatch",
+    "name": "Single-Arm Dumbbell Snatch",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES",
@@ -26225,7 +26326,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Single-Arm Snatch"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
@@ -26237,7 +26340,7 @@
   },
   {
     "id": "standing_single_leg_machine_curl",
-    "name": "Standing Single-Leg Machine Curl",
+    "name": "Single-Leg Machine Standing Leg Curl",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "CALVES"
@@ -26259,7 +26362,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Standing Single-Leg Machine Curl"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -26269,7 +26374,7 @@
   },
   {
     "id": "seated_single_leg_machine_curl",
-    "name": "Seated Single-Leg Machine Curl",
+    "name": "Single-Leg Machine Seated Leg Curl",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [],
     "equipment": "MACHINE",
@@ -26289,7 +26394,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Seated Single-Leg Machine Curl"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -26299,7 +26406,7 @@
   },
   {
     "id": "kneeling_single_leg_machine_curl",
-    "name": "Kneeling Single-Leg Machine Curl",
+    "name": "Single-Leg Machine Kneeling Leg Curl",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES"
@@ -26322,7 +26429,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Kneeling Single-Leg Machine Curl"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -26367,7 +26476,7 @@
   },
   {
     "id": "smith_machine_single_leg_rdl",
-    "name": "Smith Machine Single-Leg RDL",
+    "name": "Single-Leg Smith Machine Romanian Deadlift",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES"
@@ -26391,7 +26500,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Smith Machine Single-Leg RDL"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression"
@@ -26496,7 +26607,7 @@
   },
   {
     "id": "cable_single_leg_rdl",
-    "name": "Cable Single-Leg RDL",
+    "name": "Single-Leg Cable Romanian Deadlift",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES",
@@ -26521,7 +26632,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Single-Leg RDL"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -26531,7 +26644,7 @@
   },
   {
     "id": "kettlebell_single_arm_swing",
-    "name": "Kettlebell Single-Arm Swing",
+    "name": "Single-Arm Kettlebell Swing",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES",
@@ -26558,7 +26671,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Kettlebell Single-Arm Swing"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
@@ -26675,7 +26790,7 @@
   },
   {
     "id": "suspension_single_leg_hamstring_curl",
-    "name": "Suspension Single-Leg Hamstring Curl",
+    "name": "Single-Leg Suspension Hamstring Curl",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES",
@@ -26700,7 +26815,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Suspension Single-Leg Hamstring Curl"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -26814,7 +26931,7 @@
   },
   {
     "id": "resistance_band_single_leg_rdl",
-    "name": "Resistance Band Single-Leg RDL",
+    "name": "Single-Leg Resistance Band Romanian Deadlift",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
       "GLUTES",
@@ -26839,7 +26956,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Resistance Band Single-Leg RDL"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
@@ -26918,7 +27037,7 @@
   },
   {
     "id": "barbell_single_leg_hip_thrust",
-    "name": "Barbell Single-Leg Hip Thrust",
+    "name": "Single-Leg Barbell Hip Thrust",
     "primaryMuscle": "GLUTES",
     "secondaryMuscles": [
       "HAMSTRINGS",
@@ -26942,7 +27061,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Barbell Single-Leg Hip Thrust"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -26986,7 +27107,7 @@
   },
   {
     "id": "dumbbell_single_leg_hip_thrust",
-    "name": "Dumbbell Single-Leg Hip Thrust",
+    "name": "Single-Leg Dumbbell Hip Thrust",
     "primaryMuscle": "GLUTES",
     "secondaryMuscles": [
       "HAMSTRINGS",
@@ -27010,7 +27131,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Single-Leg Hip Thrust"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -27054,7 +27177,7 @@
   },
   {
     "id": "dumbbell_single_leg_glute_bridge",
-    "name": "Dumbbell Single-Leg Glute Bridge",
+    "name": "Single-Leg Dumbbell Glute Bridge",
     "primaryMuscle": "GLUTES",
     "secondaryMuscles": [
       "HAMSTRINGS",
@@ -27078,7 +27201,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Single-Leg Glute Bridge"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -27314,7 +27439,7 @@
   },
   {
     "id": "smith_machine_single_leg_hip_thrust",
-    "name": "Smith Machine Single-Leg Hip Thrust",
+    "name": "Single-Leg Smith Machine Hip Thrust",
     "primaryMuscle": "GLUTES",
     "secondaryMuscles": [
       "HAMSTRINGS"
@@ -27337,7 +27462,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Smith Machine Single-Leg Hip Thrust"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -27484,7 +27611,7 @@
   },
   {
     "id": "bodyweight_single_leg_hip_thrust",
-    "name": "Bodyweight Single-Leg Hip Thrust",
+    "name": "Single-Leg Bodyweight Hip Thrust",
     "primaryMuscle": "GLUTES",
     "secondaryMuscles": [
       "HAMSTRINGS",
@@ -27508,7 +27635,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Bodyweight Single-Leg Hip Thrust"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -27809,7 +27938,7 @@
   },
   {
     "id": "barbell_single_leg_standing_calf_raise",
-    "name": "Barbell Single-Leg Standing Calf Raise",
+    "name": "Single-Leg Barbell Standing Calf Raise",
     "primaryMuscle": "CALVES",
     "secondaryMuscles": [],
     "equipment": "BARBELL",
@@ -27829,7 +27958,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Barbell Single-Leg Standing Calf Raise"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
@@ -27840,7 +27971,7 @@
   },
   {
     "id": "dumbbell_seated_single_leg_calf_raise",
-    "name": "Dumbbell Seated Single-Leg Calf Raise",
+    "name": "Single-Leg Dumbbell Seated Calf Raise",
     "primaryMuscle": "CALVES",
     "secondaryMuscles": [],
     "equipment": "DUMBBELL",
@@ -27860,7 +27991,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Seated Single-Leg Calf Raise"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HighAchillesTensileImpact"
@@ -28050,7 +28183,7 @@
   },
   {
     "id": "kettlebell_single_leg_calf_raise",
-    "name": "Kettlebell Single-Leg Calf Raise",
+    "name": "Single-Leg Kettlebell Calf Raise",
     "primaryMuscle": "CALVES",
     "secondaryMuscles": [],
     "equipment": "KETTLEBELL",
@@ -28070,7 +28203,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Kettlebell Single-Leg Calf Raise"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HighAchillesTensileImpact"
@@ -28603,7 +28738,7 @@
   },
   {
     "id": "kettlebell_single_arm_rack_carry",
-    "name": "Kettlebell Single-Arm Rack Carry",
+    "name": "Single-Arm Kettlebell Rack Carry",
     "primaryMuscle": "CORE",
     "secondaryMuscles": [
       "BACK",
@@ -28628,7 +28763,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Kettlebell Single-Arm Rack Carry"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
@@ -33917,7 +34054,7 @@
   },
   {
     "id": "pt_supine_single_leg_bridge_isometric_hold_glute_tendinopathy",
-    "name": "Supine Single-Leg Bridge Isometric Hold (Glute Tendinopathy)",
+    "name": "Single-Leg Supine Bridge Isometric Hold (Glute Tendinopathy)",
     "primaryMuscle": "GLUTES",
     "secondaryMuscles": [
       "HAMSTRINGS"
@@ -33940,7 +34077,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Supine Single-Leg Bridge Isometric Hold (Glute Tendinopathy)"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
