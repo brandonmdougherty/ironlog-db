@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IronLog Exercise DB Manager</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --panel: #111827;
+      --row: #0f1624;
+      --row-hover: #161f33;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --blue: #2563eb;
+      --blue-hover: #1d4ed8;
+      --cyan: #38bdf8;
+      --green: #10b981;
+      --purple: #a855f7;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --input-bg: #1f2937;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 13.5px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .topbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .title-block h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+    .subtitle {
+      margin-top: 2px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .subtitle strong { color: var(--cyan); }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    input[type="text"], input[type="number"], select, textarea {
+      background: var(--input-bg);
+      color: var(--text);
+      border: 1px solid #374151;
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-family: inherit;
+    }
+    input[type="text"]:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--cyan);
+    }
+    button, .file-btn {
+      background: #1f2937;
+      color: var(--text);
+      border: 1px solid #374151;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    button:hover, .file-btn:hover { background: #374151; }
+    button.primary { background: var(--blue); border-color: var(--blue); color: #fff; }
+    button.primary:hover { background: var(--blue-hover); }
+    button.add-btn { background: #065f46; border-color: #059669; color: #ecfdf5; }
+    button.add-btn:hover { background: #047857; }
+    button.photo-dl-btn { background: #7c3aed; border-color: #8b5cf6; color: #fff; display: none; }
+    button.photo-dl-btn:hover { background: #6d28d9; }
+    button.photo-dl-btn.visible { display: inline-flex; }
+    button.danger { color: #fca5a5; border-color: rgba(239, 68, 68, 0.45); }
+    button.danger:hover { background: rgba(239, 68, 68, 0.15); }
+    input[type="file"] { display: none; }
+
+    /* Bulk Bar */
+    .bulk-bar {
+      display: none;
+      background: #172554;
+      border-bottom: 1px solid #1d4ed8;
+      padding: 8px 20px;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13px;
+    }
+    .bulk-bar.visible { display: flex; }
+
+    /* Table */
+    .table-wrap { width: 100%; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    thead th {
+      background: #0d1321;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    tbody tr {
+      background: var(--row);
+      border-bottom: 1px solid var(--border);
+    }
+    tbody tr:hover { background: var(--row-hover); }
+    tbody td { padding: 10px 12px; vertical-align: middle; }
+
+    tr.group-row td {
+      background: #111827;
+      color: var(--cyan);
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 9px 14px;
+      border-top: 1px solid #374151;
+      border-bottom: 1px solid #374151;
+      cursor: pointer;
+      user-select: none;
+    }
+    tr.group-row td:hover { background: #182235; }
+
+    .ex-name {
+      font-weight: 700;
+      font-size: 14px;
+      color: #fff;
+      cursor: pointer;
+    }
+    .ex-name:hover { color: #60a5fa; text-decoration: underline; }
+    .ex-meta {
+      margin-top: 3px;
+      font-size: 11px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .inline-select {
+      padding: 4px 7px;
+      font-size: 12px;
+      font-weight: 600;
+      border-radius: 6px;
+      background: #162032;
+      border: 1px solid #334155;
+      color: #e2e8f0;
+      max-width: 155px;
+    }
+    .inline-select.muscle-sel { color: #7dd3fc; border-color: rgba(56, 189, 248, 0.35); }
+    .inline-select.equip-sel { color: #6ee7b7; border-color: rgba(16, 185, 129, 0.35); }
+
+    .mini-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 4px;
+    }
+    .chip {
+      display: inline-block;
+      padding: 2px 6px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 600;
+      background: rgba(148, 163, 184, 0.14);
+      color: #cbd5e1;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+    }
+    .chip.region {
+      background: rgba(168, 85, 247, 0.14);
+      color: #d8b4fe;
+      border-color: rgba(168, 85, 247, 0.3);
+    }
+    .chip.flag {
+      background: rgba(245, 158, 11, 0.14);
+      color: #fcd34d;
+      border-color: rgba(245, 158, 11, 0.3);
+    }
+
+    .photos { display: flex; gap: 6px; align-items: center; }
+    .photo-slot {
+      width: 86px;
+      height: 58px;
+      border-radius: 6px;
+      border: 1.5px dashed #374151;
+      background: #090d16;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: pointer;
+      position: relative;
+      font-size: 10.5px;
+      color: #6b7280;
+      transition: border-color 0.15s, background 0.15s, transform 0.1s;
+    }
+    .photo-slot.has-img { border-style: solid; }
+    .photo-slot:hover { border-color: var(--cyan); color: var(--cyan); }
+    .photo-slot.drag-over {
+      border-color: var(--cyan);
+      border-style: solid;
+      background: rgba(56, 189, 248, 0.18);
+      color: #fff;
+      transform: scale(1.04);
+    }
+    .photo-slot img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+    .photo-tag {
+      position: absolute;
+      bottom: 2px;
+      left: 3px;
+      background: rgba(0,0,0,0.75);
+      color: #fff;
+      font-size: 9px;
+      padding: 1px 4px;
+      border-radius: 3px;
+      pointer-events: none;
+    }
+    .photo-new-dot {
+      position: absolute;
+      top: 3px;
+      right: 3px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #a855f7;
+      border: 1px solid #fff;
+      pointer-events: none;
+    }
+
+    .inline-edit-input { width: 100%; max-width: 340px; font-weight: 600; }
+
+    /* Modal */
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.78);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+    .modal-bg.open { display: flex; }
+    .modal {
+      background: var(--panel);
+      border: 1px solid #374151;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 720px;
+      padding: 20px 22px;
+      max-height: 92vh;
+      overflow-y: auto;
+    }
+    .modal h2 { margin: 0 0 14px; font-size: 17px; display: flex; justify-content: space-between; align-items: center; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 640px) { .grid-2 { grid-template-columns: 1fr; } }
+    .field { margin-bottom: 12px; }
+    .field label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+    .field input[type="text"], .field input[type="number"], .field select, .field textarea { width: 100%; }
+    .hint { font-size: 11px; color: var(--muted); margin-top: 4px; }
+
+    .pill-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: #0d1321;
+      border: 1px solid #2c3548;
+      border-radius: 8px;
+      padding: 8px;
+    }
+    .pill-btn {
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      background: #1f2937;
+      color: #9ca3af;
+      border: 1px solid #374151;
+      cursor: pointer;
+      user-select: none;
+    }
+    .pill-btn:hover { border-color: var(--cyan); color: #fff; }
+    .pill-btn.active {
+      background: rgba(56, 189, 248, 0.2);
+      color: #7dd3fc;
+      border-color: var(--cyan);
+    }
+    .pill-btn.active.primary-pill {
+      background: rgba(37, 99, 235, 0.35);
+      color: #fff;
+      border-color: #60a5fa;
+    }
+    .pill-btn.active.region-pill {
+      background: rgba(168, 85, 247, 0.25);
+      color: #e9d5ff;
+      border-color: var(--purple);
+    }
+
+    .photo-editor-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      background: #0d1321;
+      border: 1px solid #2c3548;
+      border-radius: 8px;
+      padding: 12px;
+    }
+    @media (max-width: 640px) { .photo-editor-grid { grid-template-columns: 1fr; } }
+    .photo-preview-box {
+      margin-top: 6px;
+      height: 140px;
+      border-radius: 8px;
+      border: 1.5px dashed #374151;
+      background: #090d16;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      color: #6b7280;
+      font-size: 12px;
+      cursor: pointer;
+      text-align: center;
+      padding: 6px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .photo-preview-box:hover, .photo-preview-box.drag-over {
+      border-color: var(--cyan);
+      background: rgba(56, 189, 248, 0.12);
+      color: #e0f2fe;
+    }
+    .photo-preview-box img { max-width: 100%; max-height: 100%; object-fit: contain; pointer-events: none; }
+
+    .checkbox-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      background: #0d1321;
+      border: 1px solid #2c3548;
+      border-radius: 8px;
+      padding: 9px 12px;
+    }
+    .checkbox-row label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin: 0;
+      font-size: 12.5px;
+      text-transform: none;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .modal-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    .modal-footer-right { display: flex; gap: 8px; }
+  </style>
+</head>
+<body>
+
+<input type="file" id="hiddenPhotoPicker" accept="image/*" />
+
+<div class="topbar">
+  <div class="topbar-row">
+    <div class="title-block">
+      <h1>IronLog Exercise DB Manager</h1>
+      <div class="subtitle" id="statusLine">Loading live GitHub exercises.json...</div>
+    </div>
+    <div class="controls">
+      <button onclick="loadFromGitHub()">Reload Live GitHub</button>
+      <label class="file-btn">
+        Open Local JSON
+        <input type="file" accept=".json" onchange="loadLocalFile(event)" />
+      </label>
+      <button class="add-btn" onclick="openAddModal()">+ Add Exercise</button>
+      <button class="photo-dl-btn" id="downloadPhotosBtn" onclick="downloadPendingPhotosZip()">Download Photos ZIP (0)</button>
+      <button class="primary" onclick="downloadJson()">Download exercises.json</button>
+    </div>
+  </div>
+
+  <div class="topbar-row">
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search name, ID, alias, muscle..." oninput="render()" style="width:230px;" />
+      <select id="muscleFilter" onchange="render()"></select>
+      <select id="equipFilter" onchange="render()"></select>
+      <select id="catFilter" onchange="render()">
+        <option value="ALL">All Categories</option>
+        <option value="STRENGTH">Strength & Conditioning</option>
+        <option value="PT">Mobility / Rehab PT</option>
+        <option value="STRETCH">Stretches</option>
+        <option value="YOGA">Yoga</option>
+        <option value="CARDIO">Cardio</option>
+      </select>
+      <select id="unilatFilter" onchange="render()">
+        <option value="ALL">All Laterality</option>
+        <option value="UNI">Unilateral Only</option>
+        <option value="BI">Bilateral Only</option>
+      </select>
+      <select id="photoFilter" onchange="render()">
+        <option value="ALL">All Photos</option>
+        <option value="BOTH">Has Both Photos</option>
+        <option value="MISSING">Missing Photos</option>
+      </select>
+      <button onclick="toggleAllGroups()">Collapse / Expand All</button>
+    </div>
+  </div>
+</div>
+
+<!-- Bulk Edit Bar -->
+<div class="bulk-bar" id="bulkBar">
+  <strong id="bulkCount">0 selected</strong>
+  <span>Set Primary Muscle:</span>
+  <select id="bulkMuscle"></select>
+  <button onclick="applyBulkMuscle()">Apply Muscle</button>
+  <span>Set Equipment:</span>
+  <select id="bulkEquip"></select>
+  <button onclick="applyBulkEquip()">Apply Equipment</button>
+  <button onclick="clearSelection()">Clear Selection</button>
+</div>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th style="width:32px;"><input type="checkbox" id="selectAllBox" onchange="toggleSelectVisible(this.checked)" /></th>
+        <th style="width:31%;">Exercise (click name to rename inline)</th>
+        <th style="width:18%;">Primary & Secondary Muscles</th>
+        <th style="width:15%;">Equipment</th>
+        <th style="width:19%;">Start → Finish Photos (drag & drop or click)</th>
+        <th style="width:8%;">Edit</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+</div>
+
+<!-- Full Schema Edit / Add Modal -->
+<div class="modal-bg" id="modalBg">
+  <div class="modal">
+    <h2>
+      <span id="modalTitle">Edit Exercise</span>
+      <span id="modalIdBadge" style="font-size:12px;color:var(--muted);font-family:monospace;"></span>
+    </h2>
+
+    <div class="grid-2">
+      <div class="field">
+        <label>Exercise Name</label>
+        <input type="text" id="mName" placeholder="e.g., Single-Arm Dumbbell Hammer Curl" />
+      </div>
+      <div class="field">
+        <label>ID (locked on edit to protect Room DB history)</label>
+        <input type="text" id="mId" placeholder="auto_generated_slug" />
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Primary Muscle (select one)</label>
+      <div class="pill-grid" id="primaryMusclePills"></div>
+    </div>
+
+    <div class="field">
+      <label>Secondary Muscles (multi-select)</label>
+      <div class="pill-grid" id="secondaryMusclePills"></div>
+    </div>
+
+    <div class="field">
+      <label>Anatomical Target Regions (multi-select for heatmap)</label>
+      <div class="pill-grid" id="targetRegionPills"></div>
+    </div>
+
+    <div class="grid-2">
+      <div class="field">
+        <label>Equipment</label>
+        <select id="mEquip"></select>
+      </div>
+      <div class="field">
+        <label>Movement Pattern</label>
+        <select id="mPattern"></select>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="field">
+        <label>Tracking Type</label>
+        <select id="mTracking">
+          <option value="WEIGHT_REPS">WEIGHT_REPS</option>
+          <option value="TIME">TIME</option>
+          <option value="CARDIO">CARDIO</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Default Rest (seconds)</label>
+        <input type="number" id="mRest" min="0" step="15" value="90" />
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Flags</label>
+      <div class="checkbox-row">
+        <label><input type="checkbox" id="fUnilateral" /> Unilateral (Single-Arm / Single-Leg)</label>
+        <label><input type="checkbox" id="fPt" /> Mobility / PT</label>
+        <label><input type="checkbox" id="fStretch" /> Stretch</label>
+        <label><input type="checkbox" id="fYoga" /> Yoga</label>
+        <label><input type="checkbox" id="fCardio" /> Cardio</label>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Start & Finish Position Photos (Drag & Drop or Click Box)</label>
+      <div class="photo-editor-grid">
+        <div>
+          <label style="font-size:11px;">Start Position Path / URL</label>
+          <input type="text" id="mStartImg" placeholder="images/{id}_start.jpg" oninput="updatePhotoPreviews()" />
+          <div class="photo-preview-box" id="previewStart"
+               onclick="triggerModalPhotoPick('start')"
+               ondragover="handleDragOver(event, this)"
+               ondragleave="handleDragLeave(this)"
+               ondrop="handleModalPhotoDrop(event, 'start', this)">
+            Drop Start photo here or click to browse
+          </div>
+        </div>
+        <div>
+          <label style="font-size:11px;">Finish Position Path / URL</label>
+          <input type="text" id="mEndImg" placeholder="images/{id}_end.jpg" oninput="updatePhotoPreviews()" />
+          <div class="photo-preview-box" id="previewEnd"
+               onclick="triggerModalPhotoPick('end')"
+               ondragover="handleDragOver(event, this)"
+               ondragleave="handleDragLeave(this)"
+               ondrop="handleModalPhotoDrop(event, 'end', this)">
+            Drop Finish photo here or click to browse
+          </div>
+        </div>
+      </div>
+      <div class="hint">Dropped images auto-resize to max 800px JPEG (~50 KB), auto-link to <code>images/{id}_start.jpg</code> / <code>_end.jpg</code>, and bundle into <strong>Download Photos ZIP</strong> for GitHub upload.</div>
+    </div>
+
+    <div class="field">
+      <label>Aliases (comma-separated, used by AI matcher)</label>
+      <input type="text" id="mAliases" placeholder="e.g., DB Hammer Curl, Neutral-Grip Curl" />
+    </div>
+
+    <div class="field">
+      <label>Form Instructions (one bullet per line)</label>
+      <textarea id="mInstructions" rows="3"></textarea>
+    </div>
+
+    <div class="modal-footer">
+      <div>
+        <button id="deleteBtn" class="danger" onclick="deleteEditing()" style="display:none;">Delete Exercise</button>
+      </div>
+      <div class="modal-footer-right">
+        <button onclick="closeModal()">Cancel</button>
+        <button class="primary" onclick="saveModal()">Save Changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const RAW_BASE = "https://raw.githubusercontent.com/brandonmdougherty/ironlog-db/main/";
+  const GITHUB_URL = RAW_BASE + "exercises.json";
+
+  const MUSCLES = ["BACK", "BICEPS", "CALVES", "CHEST", "CORE", "GLUTES", "HAMSTRINGS", "QUADS", "SHOULDERS", "TRICEPS"];
+  const TARGET_REGIONS = [
+    "PECTORALS", "LATS", "TRAPS", "LOWER_BACK",
+    "ANTERIOR_DELTOIDS", "LATERAL_DELTOIDS", "POSTERIOR_DELTOIDS",
+    "BICEPS", "TRICEPS", "FOREARMS",
+    "QUADS", "HAMSTRINGS", "GLUTES", "ADDUCTORS", "CALVES",
+    "UPPER_ABS", "MID_ABS", "LOWER_ABS", "OBLIQUES"
+  ];
+  const EQUIPMENTS = [
+    "BARBELL", "BODYWEIGHT", "CABLE", "DUMBBELL", "EZ_BAR", "KETTLEBELL",
+    "MACHINE", "MEDICINE_BALL", "PLYO_BOX", "RESISTANCE_BANDS", "SLED",
+    "SMITH_MACHINE", "SUSPENSION_TRAINER", "SWISS_BALL"
+  ];
+  const PATTERNS = [
+    "HORIZONTAL_PUSH", "HORIZONTAL_PULL", "VERTICAL_PUSH", "VERTICAL_PULL",
+    "SQUAT", "HINGE", "ISOLATION_CURL", "ISOLATION_EXTEND", "CALF_RAISE", "CORE_FLEXION"
+  ];
+
+  let exercises = [];
+  let editIdx = null;
+  let dirtyCount = 0;
+  let collapsedGroups = new Set();
+  let selectedIndices = new Set();
+
+  // Pending dropped/picked images stored in memory until exported as ZIP
+  // key: "images/<id>_start.jpg", value: { bytes: Uint8Array, previewUrl: string }
+  const pendingPhotos = new Map();
+  let activePhotoPickerCallback = null;
+
+  // Modal multi-select state
+  let modalPrimary = "CHEST";
+  let modalSecondary = new Set();
+  let modalRegions = new Set();
+
+  function esc(str) {
+    return String(str ?? "").replace(/[&<>"']/g, c => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    }[c]));
+  }
+  function slugify(str) {
+    return str.toLowerCase().trim().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
+  }
+  function resolveImgUrl(u) {
+    if (!u) return "";
+    if (pendingPhotos.has(u)) return pendingPhotos.get(u).previewUrl;
+    if (/^https?:\/\//i.test(u) || u.startsWith("data:") || u.startsWith("blob:")) return u;
+    return RAW_BASE + u.replace(/^\/+/, "");
+  }
+  function getCategory(ex) {
+    if (ex.isCardio) return "CARDIO";
+    if (ex.isYoga) return "YOGA";
+    if (ex.isStretch) return "STRETCH";
+    if (ex.isMobilityPt) return "PT";
+    return "STRENGTH";
+  }
+
+  function updatePhotoZipButton() {
+    const btn = document.getElementById("downloadPhotosBtn");
+    const count = pendingPhotos.size;
+    btn.textContent = `Download Photos ZIP (${count})`;
+    btn.classList.toggle("visible", count > 0);
+  }
+
+  // Auto-resize & compress any dropped/selected image to max 800px JPEG (~40-80 KB)
+  function compressImageToJpeg(file, maxWidth = 800, quality = 0.82) {
+    return new Promise((resolve, reject) => {
+      if (!file || !file.type.startsWith("image/")) {
+        return reject(new Error("Please drop an image file (JPG, PNG, WebP)."));
+      }
+      const reader = new FileReader();
+      reader.onload = e => {
+        const img = new Image();
+        img.onload = () => {
+          let w = img.width, h = img.height;
+          if (w > maxWidth) {
+            h = Math.round(h * (maxWidth / w));
+            w = maxWidth;
+          }
+          const canvas = document.createElement("canvas");
+          canvas.width = w;
+          canvas.height = h;
+          const ctx = canvas.getContext("2d");
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(0, 0, w, h);
+          ctx.drawImage(img, 0, 0, w, h);
+          canvas.toBlob(blob => {
+            if (!blob) return reject(new Error("Failed to compress image."));
+            blob.arrayBuffer().then(buf => {
+              resolve({
+                bytes: new Uint8Array(buf),
+                previewUrl: URL.createObjectURL(blob)
+              });
+            });
+          }, "image/jpeg", quality);
+        };
+        img.onerror = () => reject(new Error("Could not decode image."));
+        img.src = e.target.result;
+      };
+      reader.onerror = () => reject(new Error("Could not read file."));
+      reader.readAsDataURL(file);
+    });
+  }
+
+  // Hidden file picker hook
+  document.getElementById("hiddenPhotoPicker").addEventListener("change", async ev => {
+    const file = ev.target.files[0];
+    ev.target.value = "";
+    if (file && activePhotoPickerCallback) {
+      const cb = activePhotoPickerCallback;
+      activePhotoPickerCallback = null;
+      await cb(file);
+    }
+  });
+
+  function handleDragOver(ev, el) {
+    ev.preventDefault();
+    ev.stopPropagation();
+    el.classList.add("drag-over");
+  }
+  function handleDragLeave(el) {
+    el.classList.remove("drag-over");
+  }
+
+  async function processRowPhoto(idx, slot, file) {
+    try {
+      const ex = exercises[idx];
+      const relPath = `images/${ex.id}_${slot}.jpg`;
+      const compressed = await compressImageToJpeg(file);
+      pendingPhotos.set(relPath, compressed);
+      if (slot === "start") ex.startImageUrl = relPath;
+      else ex.endImageUrl = relPath;
+      dirtyCount++;
+      updatePhotoZipButton();
+      render();
+    } catch (err) {
+      alert(err.message);
+    }
+  }
+
+  function handleRowPhotoDrop(ev, idx, slot, el) {
+    ev.preventDefault();
+    ev.stopPropagation();
+    el.classList.remove("drag-over");
+    const file = ev.dataTransfer.files && ev.dataTransfer.files[0];
+    if (file) processRowPhoto(idx, slot, file);
+  }
+
+  function triggerRowPhotoPick(idx, slot) {
+    activePhotoPickerCallback = file => processRowPhoto(idx, slot, file);
+    document.getElementById("hiddenPhotoPicker").click();
+  }
+
+  function getModalExerciseId() {
+    const rawId = document.getElementById("mId").value.trim();
+    if (rawId) return rawId;
+    const rawName = document.getElementById("mName").value.trim();
+    return rawName ? slugify(rawName) : "";
+  }
+
+  async function processModalPhoto(slot, file) {
+    const id = getModalExerciseId();
+    if (!id) return alert("Enter an Exercise Name or ID first so the photo can be auto-named.");
+    try {
+      const relPath = `images/${id}_${slot}.jpg`;
+      const compressed = await compressImageToJpeg(file);
+      pendingPhotos.set(relPath, compressed);
+      document.getElementById(slot === "start" ? "mStartImg" : "mEndImg").value = relPath;
+      updatePhotoZipButton();
+      updatePhotoPreviews();
+    } catch (err) {
+      alert(err.message);
+    }
+  }
+
+  function handleModalPhotoDrop(ev, slot, el) {
+    ev.preventDefault();
+    ev.stopPropagation();
+    el.classList.remove("drag-over");
+    const file = ev.dataTransfer.files && ev.dataTransfer.files[0];
+    if (file) processModalPhoto(slot, file);
+  }
+
+  function triggerModalPhotoPick(slot) {
+    activePhotoPickerCallback = file => processModalPhoto(slot, file);
+    document.getElementById("hiddenPhotoPicker").click();
+  }
+
+  // Minimal dependency-free ZIP builder (Store mode — JPEGs are already compressed)
+  function buildZipBlob(entries) {
+    const crcTable = new Uint32Array(256);
+    for (let n = 0; n < 256; n++) {
+      let c = n;
+      for (let k = 0; k < 8; k++) c = (c & 1) ? (0xedb88320 ^ (c >>> 1)) : (c >>> 1);
+      crcTable[n] = c >>> 0;
+    }
+    function crc32(bytes) {
+      let c = 0xffffffff;
+      for (let i = 0; i < bytes.length; i++) c = crcTable[(c ^ bytes[i]) & 0xff] ^ (c >>> 8);
+      return (c ^ 0xffffffff) >>> 0;
+    }
+
+    const enc = new TextEncoder();
+    const localParts = [];
+    const centralParts = [];
+    let offset = 0;
+
+    for (const [name, data] of entries) {
+      const nameBytes = enc.encode(name);
+      const crc = crc32(data);
+      const size = data.length;
+
+      const lh = new DataView(new ArrayBuffer(30));
+      lh.setUint32(0, 0x04034b50, true);
+      lh.setUint16(4, 20, true);
+      lh.setUint16(6, 0, true);
+      lh.setUint16(8, 0, true);
+      lh.setUint16(10, 0, true);
+      lh.setUint16(12, 0, true);
+      lh.setUint32(14, crc, true);
+      lh.setUint32(18, size, true);
+      lh.setUint32(22, size, true);
+      lh.setUint16(26, nameBytes.length, true);
+      lh.setUint16(28, 0, true);
+
+      localParts.push(new Uint8Array(lh.buffer), nameBytes, data);
+
+      const ch = new DataView(new ArrayBuffer(46));
+      ch.setUint32(0, 0x02014b50, true);
+      ch.setUint16(4, 20, true);
+      ch.setUint16(6, 20, true);
+      ch.setUint16(8, 0, true);
+      ch.setUint16(10, 0, true);
+      ch.setUint16(12, 0, true);
+      ch.setUint16(14, 0, true);
+      ch.setUint32(16, crc, true);
+      ch.setUint32(20, size, true);
+      ch.setUint32(24, size, true);
+      ch.setUint16(28, nameBytes.length, true);
+      ch.setUint16(30, 0, true);
+      ch.setUint16(32, 0, true);
+      ch.setUint16(34, 0, true);
+      ch.setUint16(36, 0, true);
+      ch.setUint32(38, 0, true);
+      ch.setUint32(42, offset, true);
+
+      centralParts.push(new Uint8Array(ch.buffer), nameBytes);
+      offset += 30 + nameBytes.length + size;
+    }
+
+    const centralSize = centralParts.reduce((s, a) => s + a.length, 0);
+    const eocd = new DataView(new ArrayBuffer(22));
+    eocd.setUint32(0, 0x06054b50, true);
+    eocd.setUint16(4, 0, true);
+    eocd.setUint16(6, 0, true);
+    eocd.setUint16(8, entries.length, true);
+    eocd.setUint16(10, entries.length, true);
+    eocd.setUint32(12, centralSize, true);
+    eocd.setUint32(16, offset, true);
+    eocd.setUint16(20, 0, true);
+
+    return new Blob([...localParts, ...centralParts, new Uint8Array(eocd.buffer)], { type: "application/zip" });
+  }
+
+  function downloadPendingPhotosZip() {
+    if (!pendingPhotos.size) return;
+    const entries = [...pendingPhotos.entries()].map(([path, obj]) => [path, obj.bytes]);
+    const zipBlob = buildZipBlob(entries);
+    const url = URL.createObjectURL(zipBlob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "ironlog_images.zip";
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  function initStaticDropdowns() {
+    const mOpts = MUSCLES.map(m => `<option value="${m}">${m}</option>`).join("");
+    const eOpts = EQUIPMENTS.map(e => `<option value="${e}">${e}</option>`).join("");
+    const pOpts = PATTERNS.map(p => `<option value="${p}">${p}</option>`).join("");
+
+    document.getElementById("muscleFilter").innerHTML = `<option value="ALL">All Muscles (${MUSCLES.length})</option>` + mOpts;
+    document.getElementById("equipFilter").innerHTML = `<option value="ALL">All Equipment (${EQUIPMENTS.length})</option>` + eOpts;
+    document.getElementById("bulkMuscle").innerHTML = mOpts;
+    document.getElementById("bulkEquip").innerHTML = eOpts;
+    document.getElementById("mEquip").innerHTML = eOpts;
+    document.getElementById("mPattern").innerHTML = pOpts;
+  }
+
+  function ingest(data) {
+    if (!Array.isArray(data)) return alert("Expected a JSON array of exercises.");
+    exercises = data;
+    dirtyCount = 0;
+    selectedIndices.clear();
+    updateBulkBar();
+    render();
+  }
+
+  async function loadFromGitHub() {
+    document.getElementById("statusLine").textContent = "Fetching live exercises.json from GitHub...";
+    try {
+      const res = await fetch(GITHUB_URL + "?t=" + Date.now());
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      ingest(await res.json());
+    } catch (e) {
+      document.getElementById("statusLine").innerHTML =
+        `Could not auto-load GitHub (${esc(e.message)}). Click <strong>Open Local JSON</strong> to load your exercises.json.`;
+    }
+  }
+
+  function loadLocalFile(ev) {
+    const file = ev.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = e => {
+      try { ingest(JSON.parse(e.target.result)); }
+      catch (err) { alert("Invalid JSON: " + err.message); }
+    };
+    reader.readAsText(file);
+  }
+
+  function getFiltered() {
+    const q = document.getElementById("searchInput").value.trim().toLowerCase();
+    const mF = document.getElementById("muscleFilter").value;
+    const eF = document.getElementById("equipFilter").value;
+    const cF = document.getElementById("catFilter").value;
+    const uF = document.getElementById("unilatFilter").value;
+    const pF = document.getElementById("photoFilter").value;
+
+    return exercises
+      .map((ex, idx) => ({ ex, idx }))
+      .filter(({ ex }) => {
+        if (mF !== "ALL" && ex.primaryMuscle !== mF) return false;
+        if (eF !== "ALL" && ex.equipment !== eF) return false;
+        if (cF !== "ALL" && getCategory(ex) !== cF) return false;
+        if (uF === "UNI" && !ex.isUnilateral) return false;
+        if (uF === "BI" && ex.isUnilateral) return false;
+        const hasBoth = !!(ex.startImageUrl && ex.endImageUrl);
+        if (pF === "BOTH" && !hasBoth) return false;
+        if (pF === "MISSING" && hasBoth) return false;
+        if (q) {
+          const hay = [
+            ex.name, ex.id, ex.primaryMuscle, ex.equipment,
+            ...(ex.secondaryMuscles || []),
+            ...(ex.targetRegions || []),
+            ...(ex.aliases || [])
+          ].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+  }
+
+  function toggleGroup(muscle) {
+    if (collapsedGroups.has(muscle)) collapsedGroups.delete(muscle);
+    else collapsedGroups.add(muscle);
+    render();
+  }
+
+  function toggleAllGroups() {
+    if (collapsedGroups.size < MUSCLES.length) MUSCLES.forEach(m => collapsedGroups.add(m));
+    else collapsedGroups.clear();
+    render();
+  }
+
+  function render() {
+    const filtered = getFiltered();
+    const withPhotos = exercises.filter(e => e.startImageUrl || e.endImageUrl).length;
+
+    document.getElementById("statusLine").innerHTML =
+      `Showing <strong>${filtered.length}</strong> / ${exercises.length} exercises • With Photos: <strong>${withPhotos}</strong>` +
+      (pendingPhotos.size ? ` • <strong style="color:#c084fc;">${pendingPhotos.size} new photo(s) ready for ZIP</strong>` : "") +
+      (dirtyCount ? ` • <strong style="color:#10b981;">${dirtyCount} unsaved edit(s)</strong>` : "");
+
+    const groups = {};
+    filtered.forEach(item => {
+      const m = item.ex.primaryMuscle || "UNCATEGORIZED";
+      if (!groups[m]) groups[m] = [];
+      groups[m].push(item);
+    });
+
+    const tbody = document.getElementById("tableBody");
+    const sortedMuscles = Object.keys(groups).sort();
+
+    if (!sortedMuscles.length) {
+      tbody.innerHTML = `<tr><td colspan="6" style="text-align:center;color:#9ca3af;padding:40px;">No exercises match your filters.</td></tr>`;
+      return;
+    }
+
+    let html = "";
+    sortedMuscles.forEach(muscle => {
+      const items = groups[muscle].sort((a, b) => (a.ex.name || "").localeCompare(b.ex.name || ""));
+      const isCol = collapsedGroups.has(muscle);
+      html += `<tr class="group-row" onclick="toggleGroup('${esc(muscle)}')">
+        <td colspan="6">${isCol ? "▸" : "▾"} ${esc(muscle)} (${items.length})</td>
+      </tr>`;
+      if (isCol) return;
+
+      items.forEach(({ ex, idx }) => {
+        const checked = selectedIndices.has(idx) ? "checked" : "";
+        const mOptions = MUSCLES.map(m => `<option value="${m}" ${ex.primaryMuscle === m ? "selected" : ""}>${m}</option>`).join("");
+        const eOptions = EQUIPMENTS.map(e => `<option value="${e}" ${ex.equipment === e ? "selected" : ""}>${e}</option>`).join("");
+
+        const secChips = (ex.secondaryMuscles || []).map(s => `<span class="chip">${esc(s)}</span>`).join("");
+        const flagChips = [
+          ex.isUnilateral ? `<span class="chip flag">UNILATERAL</span>` : "",
+          ex.isMobilityPt ? `<span class="chip region">PT</span>` : "",
+          ex.isStretch ? `<span class="chip region">STRETCH</span>` : "",
+          ex.isYoga ? `<span class="chip region">YOGA</span>` : "",
+          ex.isCardio ? `<span class="chip region">CARDIO</span>` : ""
+        ].join("");
+
+        const startNew = ex.startImageUrl && pendingPhotos.has(ex.startImageUrl);
+        const endNew = ex.endImageUrl && pendingPhotos.has(ex.endImageUrl);
+
+        const startSlot = `
+          <div class="photo-slot ${ex.startImageUrl ? 'has-img' : ''}"
+               onclick="triggerRowPhotoPick(${idx}, 'start')"
+               ondragover="handleDragOver(event, this)"
+               ondragleave="handleDragLeave(this)"
+               ondrop="handleRowPhotoDrop(event, ${idx}, 'start', this)"
+               title="Drop Start photo or click to browse">
+            ${ex.startImageUrl
+              ? `<img src="${esc(resolveImgUrl(ex.startImageUrl))}" loading="lazy" /><span class="photo-tag">Start</span>${startNew ? '<span class="photo-new-dot" title="Unsaved local photo"></span>' : ''}`
+              : `+ Start`}
+          </div>`;
+
+        const endSlot = `
+          <div class="photo-slot ${ex.endImageUrl ? 'has-img' : ''}"
+               onclick="triggerRowPhotoPick(${idx}, 'end')"
+               ondragover="handleDragOver(event, this)"
+               ondragleave="handleDragLeave(this)"
+               ondrop="handleRowPhotoDrop(event, ${idx}, 'end', this)"
+               title="Drop Finish photo or click to browse">
+            ${ex.endImageUrl
+              ? `<img src="${esc(resolveImgUrl(ex.endImageUrl))}" loading="lazy" /><span class="photo-tag">Finish</span>${endNew ? '<span class="photo-new-dot" title="Unsaved local photo"></span>' : ''}`
+              : `+ Finish`}
+          </div>`;
+
+        html += `
+          <tr>
+            <td><input type="checkbox" ${checked} onchange="toggleRowSelect(${idx}, this.checked)" /></td>
+            <td>
+              <div class="ex-name" id="name-${idx}" onclick="startInlineRename(${idx})" title="Click to rename inline">${esc(ex.name)}</div>
+              <div class="ex-meta">${esc(ex.id)} • ${esc(ex.trackingType || "WEIGHT_REPS")}</div>
+              <div class="mini-chips">${flagChips}</div>
+            </td>
+            <td>
+              <select class="inline-select muscle-sel" onchange="quickUpdateMuscle(${idx}, this.value)">${mOptions}</select>
+              <div class="mini-chips">${secChips || '<span style="font-size:11px;color:#6b7280;">No secondary</span>'}</div>
+            </td>
+            <td>
+              <select class="inline-select equip-sel" onchange="quickUpdateEquip(${idx}, this.value)">${eOptions}</select>
+            </td>
+            <td>
+              <div class="photos">${startSlot}${endSlot}</div>
+            </td>
+            <td>
+              <button onclick="openEditModal(${idx})">Edit Full</button>
+            </td>
+          </tr>`;
+      });
+    });
+
+    tbody.innerHTML = html;
+  }
+
+  function quickUpdateMuscle(idx, val) {
+    if (exercises[idx].primaryMuscle !== val) {
+      exercises[idx].primaryMuscle = val;
+      exercises[idx].secondaryMuscles = (exercises[idx].secondaryMuscles || []).filter(m => m !== val);
+      dirtyCount++;
+      render();
+    }
+  }
+  function quickUpdateEquip(idx, val) {
+    if (exercises[idx].equipment !== val) {
+      exercises[idx].equipment = val;
+      dirtyCount++;
+      render();
+    }
+  }
+  function startInlineRename(idx) {
+    const el = document.getElementById(`name-${idx}`);
+    const cur = exercises[idx].name || "";
+    el.outerHTML = `<input class="inline-edit-input" id="rename-input-${idx}" type="text" value="${esc(cur)}"
+      onblur="commitInlineRename(${idx}, this.value)"
+      onkeydown="if(event.key==='Enter'){this.blur();} if(event.key==='Escape'){render();}" />`;
+    const inp = document.getElementById(`rename-input-${idx}`);
+    inp.focus();
+    inp.select();
+  }
+  function commitInlineRename(idx, newVal) {
+    const trimmed = newVal.trim();
+    const oldName = exercises[idx].name;
+    if (trimmed && trimmed !== oldName) {
+      exercises[idx].name = trimmed;
+      const aliases = exercises[idx].aliases || [];
+      if (oldName && !aliases.includes(oldName)) aliases.push(oldName);
+      exercises[idx].aliases = aliases;
+      dirtyCount++;
+    }
+    render();
+  }
+
+  function toggleRowSelect(idx, isChecked) {
+    if (isChecked) selectedIndices.add(idx);
+    else selectedIndices.delete(idx);
+    updateBulkBar();
+  }
+  function toggleSelectVisible(isChecked) {
+    getFiltered().forEach(({ idx }) => {
+      if (isChecked) selectedIndices.add(idx);
+      else selectedIndices.delete(idx);
+    });
+    updateBulkBar();
+    render();
+  }
+  function clearSelection() {
+    selectedIndices.clear();
+    document.getElementById("selectAllBox").checked = false;
+    updateBulkBar();
+    render();
+  }
+  function updateBulkBar() {
+    const bar = document.getElementById("bulkBar");
+    document.getElementById("bulkCount").textContent = `${selectedIndices.size} selected`;
+    bar.classList.toggle("visible", selectedIndices.size > 0);
+  }
+  function applyBulkMuscle() {
+    const val = document.getElementById("bulkMuscle").value;
+    selectedIndices.forEach(idx => {
+      exercises[idx].primaryMuscle = val;
+      exercises[idx].secondaryMuscles = (exercises[idx].secondaryMuscles || []).filter(m => m !== val);
+    });
+    dirtyCount += selectedIndices.size;
+    clearSelection();
+  }
+  function applyBulkEquip() {
+    const val = document.getElementById("bulkEquip").value;
+    selectedIndices.forEach(idx => { exercises[idx].equipment = val; });
+    dirtyCount += selectedIndices.size;
+    clearSelection();
+  }
+
+  function renderModalPills() {
+    document.getElementById("primaryMusclePills").innerHTML = MUSCLES.map(m =>
+      `<span class="pill-btn primary-pill ${modalPrimary === m ? 'active' : ''}" onclick="selectModalPrimary('${m}')">${m}</span>`
+    ).join("");
+    document.getElementById("secondaryMusclePills").innerHTML = MUSCLES.map(m =>
+      `<span class="pill-btn ${modalSecondary.has(m) ? 'active' : ''}" onclick="toggleModalSecondary('${m}')">${m}</span>`
+    ).join("");
+    document.getElementById("targetRegionPills").innerHTML = TARGET_REGIONS.map(r =>
+      `<span class="pill-btn region-pill ${modalRegions.has(r) ? 'active' : ''}" onclick="toggleModalRegion('${r}')">${r}</span>`
+    ).join("");
+  }
+  function selectModalPrimary(m) { modalPrimary = m; modalSecondary.delete(m); renderModalPills(); }
+  function toggleModalSecondary(m) {
+    if (m === modalPrimary) return;
+    if (modalSecondary.has(m)) modalSecondary.delete(m); else modalSecondary.add(m);
+    renderModalPills();
+  }
+  function toggleModalRegion(r) {
+    if (modalRegions.has(r)) modalRegions.delete(r); else modalRegions.add(r);
+    renderModalPills();
+  }
+
+  function updatePhotoPreviews() {
+    const s = document.getElementById("mStartImg").value.trim();
+    const e = document.getElementById("mEndImg").value.trim();
+    document.getElementById("previewStart").innerHTML = s
+      ? `<img src="${esc(resolveImgUrl(s))}" onerror="this.parentElement.innerHTML='Image not found — drop or click to replace'" />`
+      : "Drop Start photo here or click to browse";
+    document.getElementById("previewEnd").innerHTML = e
+      ? `<img src="${esc(resolveImgUrl(e))}" onerror="this.parentElement.innerHTML='Image not found — drop or click to replace'" />`
+      : "Drop Finish photo here or click to browse";
+  }
+
+  function openEditModal(idx) {
+    editIdx = idx;
+    const ex = exercises[idx];
+    document.getElementById("modalTitle").textContent = "Edit Exercise";
+    document.getElementById("modalIdBadge").textContent = ex.id;
+    document.getElementById("mName").value = ex.name || "";
+    document.getElementById("mId").value = ex.id || "";
+    document.getElementById("mId").disabled = true;
+
+    modalPrimary = ex.primaryMuscle || "CHEST";
+    modalSecondary = new Set(ex.secondaryMuscles || []);
+    modalRegions = new Set(ex.targetRegions || []);
+    renderModalPills();
+
+    document.getElementById("mEquip").value = ex.equipment || "BODYWEIGHT";
+    document.getElementById("mPattern").value = ex.movementPattern || "HORIZONTAL_PUSH";
+    document.getElementById("mTracking").value = ex.trackingType || "WEIGHT_REPS";
+    document.getElementById("mRest").value = ex.defaultRestSeconds ?? 90;
+
+    document.getElementById("fUnilateral").checked = !!ex.isUnilateral;
+    document.getElementById("fPt").checked = !!ex.isMobilityPt;
+    document.getElementById("fStretch").checked = !!ex.isStretch;
+    document.getElementById("fYoga").checked = !!ex.isYoga;
+    document.getElementById("fCardio").checked = !!ex.isCardio;
+
+    document.getElementById("mStartImg").value = ex.startImageUrl || "";
+    document.getElementById("mEndImg").value = ex.endImageUrl || "";
+    updatePhotoPreviews();
+
+    document.getElementById("mAliases").value = (ex.aliases || []).join(", ");
+    document.getElementById("mInstructions").value = (ex.instructions || []).join("\n");
+
+    document.getElementById("deleteBtn").style.display = "inline-flex";
+    document.getElementById("modalBg").classList.add("open");
+  }
+
+  function openAddModal() {
+    editIdx = null;
+    document.getElementById("modalTitle").textContent = "Add New Exercise";
+    document.getElementById("modalIdBadge").textContent = "new";
+    document.getElementById("mName").value = "";
+    document.getElementById("mId").value = "";
+    document.getElementById("mId").disabled = false;
+
+    modalPrimary = "CHEST";
+    modalSecondary = new Set();
+    modalRegions = new Set();
+    renderModalPills();
+
+    document.getElementById("mEquip").value = "DUMBBELL";
+    document.getElementById("mPattern").value = "HORIZONTAL_PUSH";
+    document.getElementById("mTracking").value = "WEIGHT_REPS";
+    document.getElementById("mRest").value = 90;
+
+    document.getElementById("fUnilateral").checked = false;
+    document.getElementById("fPt").checked = false;
+    document.getElementById("fStretch").checked = false;
+    document.getElementById("fYoga").checked = false;
+    document.getElementById("fCardio").checked = false;
+
+    document.getElementById("mStartImg").value = "";
+    document.getElementById("mEndImg").value = "";
+    updatePhotoPreviews();
+
+    document.getElementById("mAliases").value = "";
+    document.getElementById("mInstructions").value = "";
+
+    document.getElementById("deleteBtn").style.display = "none";
+    document.getElementById("modalBg").classList.add("open");
+  }
+
+  function closeModal() { document.getElementById("modalBg").classList.remove("open"); }
+
+  function deleteEditing() {
+    if (editIdx === null) return;
+    const name = exercises[editIdx].name;
+    if (!confirm(`Delete "${name}"? (Warning: deleting existing IDs can break past workout history links.)`)) return;
+    exercises.splice(editIdx, 1);
+    dirtyCount++;
+    closeModal();
+    render();
+  }
+
+  function saveModal() {
+    const name = document.getElementById("mName").value.trim();
+    if (!name) return alert("Exercise name is required.");
+
+    const startImg = document.getElementById("mStartImg").value.trim() || null;
+    const endImg = document.getElementById("mEndImg").value.trim() || null;
+    const aliases = document.getElementById("mAliases").value.split(",").map(s => s.trim()).filter(Boolean);
+    const instructions = document.getElementById("mInstructions").value.split("\n").map(s => s.trim()).filter(Boolean);
+
+    if (editIdx !== null) {
+      const ex = exercises[editIdx];
+      const oldName = ex.name;
+      if (oldName && oldName !== name && !aliases.includes(oldName)) aliases.push(oldName);
+      ex.name = name;
+      ex.primaryMuscle = modalPrimary;
+      ex.secondaryMuscles = [...modalSecondary];
+      ex.targetRegions = [...modalRegions];
+      ex.equipment = document.getElementById("mEquip").value;
+      ex.movementPattern = document.getElementById("mPattern").value;
+      ex.trackingType = document.getElementById("mTracking").value;
+      ex.defaultRestSeconds = parseInt(document.getElementById("mRest").value, 10) || 90;
+      ex.isUnilateral = document.getElementById("fUnilateral").checked;
+      ex.isMobilityPt = document.getElementById("fPt").checked;
+      ex.isStretch = document.getElementById("fStretch").checked;
+      ex.isYoga = document.getElementById("fYoga").checked;
+      ex.isCardio = document.getElementById("fCardio").checked;
+      ex.startImageUrl = startImg;
+      ex.endImageUrl = endImg;
+      ex.aliases = aliases;
+      ex.instructions = instructions;
+    } else {
+      const id = document.getElementById("mId").value.trim() || slugify(name);
+      if (exercises.some(e => e.id === id)) return alert(`ID "${id}" already exists. Choose a unique ID.`);
+      exercises.push({
+        id,
+        name,
+        primaryMuscle: modalPrimary,
+        secondaryMuscles: [...modalSecondary],
+        equipment: document.getElementById("mEquip").value,
+        movementPattern: document.getElementById("mPattern").value,
+        targetRegions: [...modalRegions],
+        instructions,
+        startImageUrl: startImg,
+        endImageUrl: endImg,
+        defaultRestSeconds: parseInt(document.getElementById("mRest").value, 10) || 90,
+        trackingType: document.getElementById("mTracking").value,
+        isMobilityPt: document.getElementById("fPt").checked,
+        isCardio: document.getElementById("fCardio").checked,
+        cardioEquipment: null,
+        isStretch: document.getElementById("fStretch").checked,
+        isYoga: document.getElementById("fYoga").checked,
+        aliases,
+        isUnilateral: document.getElementById("fUnilateral").checked,
+        mechanicalVectors: ["NeutralUnloadedStabilization"],
+        irritabilityTier: "Tier2_SubacuteControlledMotorControl",
+        sourceOrigin: "manual:web-manager"
+      });
+    }
+
+    dirtyCount++;
+    closeModal();
+    render();
+  }
+
+  function downloadJson() {
+    const blob = new Blob([JSON.stringify(exercises, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "exercises.json";
+    a.click();
+    URL.revokeObjectURL(url);
+    dirtyCount = 0;
+    render();
+  }
+
+  initStaticDropdowns();
+  loadFromGitHub();
+</script>
+</body>
+</html>
