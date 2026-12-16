@@ -206,8 +206,8 @@
       "Pull barbell toward the lower ribs by driving elbows back.",
       "Pause briefly at peak contraction and lower under full control."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_bent_row_start.jpg",
+    "endImageUrl": "images/barbell_bent_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2089,8 +2089,8 @@
     "instructions": [
       "Grip barbell underhand and pull toward lower abdomen keeping elbows close."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/reverse_grip_barbell_row_start.jpg",
+    "endImageUrl": "images/reverse_grip_barbell_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2126,8 +2126,8 @@
     "instructions": [
       "Hinge over landmine bar and drive chest proud as you row to upper abs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/t_bar_row_start.jpg",
+    "endImageUrl": "images/t_bar_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2163,8 +2163,8 @@
     "instructions": [
       "Reset barbell on floor each rep with torso parallel to floor and row explosively."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/pendlay_row_start.jpg",
+    "endImageUrl": "images/pendlay_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2313,8 +2313,8 @@
     "instructions": [
       "Keep body straight beneath rack bar and pull chest to bar."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/inverted_row_start.jpg",
+    "endImageUrl": "images/inverted_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4438,8 +4438,8 @@
     "instructions": [
       "Grip wide outside shoulders and row toward upper chest to target upper back and rear delts."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/wide_grip_barbell_row_start.jpg",
+    "endImageUrl": "images/wide_grip_barbell_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8184,8 +8184,8 @@
     "instructions": [
       "Kneel on the counterweight pad, drive elbows down to ribs, and control the lowering phase to full extension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_assisted_pullup_start.jpg",
+    "endImageUrl": "images/machine_assisted_pullup_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8511,8 +8511,8 @@
     "instructions": [
       "Hold band at shoulder width with straight arms and pull apart across your chest while squeezing shoulder blades."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_pull_apart_start.jpg",
+    "endImageUrl": "images/band_pull_apart_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15718,8 +15718,8 @@
     "instructions": [
       "Sit tall anchoring fingertips gently over the collarbone, tilt ear toward opposite shoulder, and rotate chin slightly upward for a mild front-side neck stretch."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/stretch_anterior_middle_scalene_stretch_start.jpg",
+    "endImageUrl": "images/stretch_anterior_middle_scalene_stretch_end.jpg",
     "defaultRestSeconds": 60,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -19553,8 +19553,8 @@
     "instructions": [
       "Loop a heavy band over the pull-up bar under one foot or knee and perform full-range strict pull-ups."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_assisted_pull_up_start.jpg",
+    "endImageUrl": "images/band_assisted_pull_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19767,8 +19767,8 @@
     "instructions": [
       "Lie chest-down on an elevated bench over a barbell and pull smoothly until bar contacts underside of bench."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_seal_row_start.jpg",
+    "endImageUrl": "images/barbell_seal_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20129,8 +20129,8 @@
     "instructions": [
       "Pull low-cable handles upward toward upper chest with flared elbows to hammer upper back and rear delts."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_low_to_high_seated_row_start.jpg",
+    "endImageUrl": "images/cable_low_to_high_seated_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20274,8 +20274,8 @@
     "instructions": [
       "Set an incline bench facing a dual cable stack, brace chest on pad, and row both handles smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_chest_supported_seated_row_start.jpg",
+    "endImageUrl": "images/cable_chest_supported_seated_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21063,8 +21063,8 @@
     "instructions": [
       "Hug a weight plate or dumbbell across chest on a 45-degree Roman chair and extend smoothly to neutral."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/45_degree_weighted_back_extension_start.jpg",
+    "endImageUrl": "images/45_degree_weighted_back_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30265,8 +30265,8 @@
     "instructions": [
       "Loop a light flat band around the back of your head holding ends in front and glide chin straight back against gentle tension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/pt_band_resisted_cervical_retraction_start.jpg",
+    "endImageUrl": "images/pt_band_resisted_cervical_retraction_end.jpg",
     "defaultRestSeconds": 60,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": true,
