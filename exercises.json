@@ -283,8 +283,8 @@
       "Pull V-bar toward navel while squeezing shoulder blades together.",
       "Avoid excessive torso rocking during the eccentric phase."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/seated_cable_row_start.jpg",
+    "endImageUrl": "images/seated_cable_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -322,8 +322,8 @@
       "Pull chest toward the bar while driving elbows down to your pockets.",
       "Lower all the way to a dead hang with control."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/pull_ups_start.jpg",
+    "endImageUrl": "images/pull_ups_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -639,8 +639,8 @@
       "Curl smoothly toward shoulders keeping wrists neutral.",
       "Lower cleanly to full extension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/hammer_curl_start.jpg",
+    "endImageUrl": "images/hammer_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1912,8 +1912,8 @@
     "instructions": [
       "Brace hand on bench and drive dumbbell back toward hip pocket for maximum lat stretch."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_dumbbell_row_start.jpg",
+    "endImageUrl": "images/single_arm_dumbbell_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1947,8 +1947,8 @@
     "instructions": [
       "Use parallel V-bar or MAG handle and drive elbows straight down along sides."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/neutral_grip_lat_pulldown_start.jpg",
+    "endImageUrl": "images/neutral_grip_lat_pulldown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8407,8 +8407,8 @@
     "instructions": [
       "Hold a wide-foot plank on hex dumbbells, keep hips square without rotating, and row one dumbbell to your hip."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_renegade_row_start.jpg",
+    "endImageUrl": "images/dumbbell_renegade_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14905,8 +14905,8 @@
     "instructions": [
       "Anchor upper arms on the preacher pad with thumbs pointing up and curl smoothly to target brachialis and forearms."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_dumbbell_hammer_preacher_curl_bilateral_start.jpg",
+    "endImageUrl": "images/sc_dumbbell_hammer_preacher_curl_bilateral_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22736,8 +22736,8 @@
     "instructions": [
       "Curl one neutral-grip dumbbell diagonally across torso toward the opposite shoulder to hammer brachialis."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_cross_body_hammer_curl_start.jpg",
+    "endImageUrl": "images/dumbbell_cross_body_hammer_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
