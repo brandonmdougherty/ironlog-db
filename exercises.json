@@ -1981,8 +1981,8 @@
     "instructions": [
       "Pull close-grip attachment to upper chest while keeping torso tall."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/close_grip_lat_pulldown_start.jpg",
+    "endImageUrl": "images/close_grip_lat_pulldown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8115,8 +8115,8 @@
     "instructions": [
       "Straddle the landmine bar with a V-handle, hinge with neutral spine, and drive elbows back toward ribs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/landmine_row_start.jpg",
+    "endImageUrl": "images/landmine_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14308,8 +14308,8 @@
     "instructions": [
       "Brace chest firmly against the angled pad, pull handles back driving elbows past ribs, and squeeze shoulder blades together."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/chest_supported_t_bar_row_machine_start.jpg",
+    "endImageUrl": "images/chest_supported_t_bar_row_machine_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19696,8 +19696,8 @@
     "instructions": [
       "Elevate heels on a bench beneath a bar, keep hips rigid, and pull chest smoothly to the bar."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/feet_elevated_inverted_row_start.jpg",
+    "endImageUrl": "images/feet_elevated_inverted_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19915,8 +19915,8 @@
     "instructions": [
       "Lie flat face-down on an elevated bench so dumbbells clear the floor and row cleanly to ribs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_chest_supported_seal_row_start.jpg",
+    "endImageUrl": "images/dumbbell_chest_supported_seal_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20625,8 +20625,8 @@
     "instructions": [
       "Hinge firmly to 45 degrees holding two kettlebells and row smoothly toward hip pockets."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_double_bent_over_row_start.jpg",
+    "endImageUrl": "images/kettlebell_double_bent_over_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20775,8 +20775,8 @@
     "instructions": [
       "Snap hips as in a one-arm swing, then pull elbow straight back at shoulder height before guiding down."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_high_pull_start.jpg",
+    "endImageUrl": "images/kettlebell_high_pull_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21083,9 +21083,8 @@
   {
     "id": "horizontal_back_extension_ghd",
     "name": "Horizontal Back Extension (GHD)",
-    "primaryMuscle": "BACK",
+    "primaryMuscle": "GLUTES",
     "secondaryMuscles": [
-      "GLUTES",
       "HAMSTRINGS"
     ],
     "equipment": "BODYWEIGHT",
@@ -21098,8 +21097,8 @@
     "instructions": [
       "Set hips cleanly past the GHD pad, lower torso vertically, and raise smoothly to parallel."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/horizontal_back_extension_ghd_start.jpg",
+    "endImageUrl": "images/horizontal_back_extension_ghd_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
