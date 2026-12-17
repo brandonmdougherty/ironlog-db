@@ -360,8 +360,8 @@
       "Pull handles back smoothly and squeeze mid-back.",
       "Extend arms fully to protract shoulder blades between reps."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/chest_supported_row_start.jpg",
+    "endImageUrl": "images/chest_supported_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2343,8 +2343,8 @@
     "instructions": [
       "Keep arms nearly locked and sweep bar from overhead down to thighs using pure lats."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/straight_arm_cable_pulldown_start.jpg",
+    "endImageUrl": "images/straight_arm_cable_pulldown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4511,8 +4511,8 @@
     "instructions": [
       "Lie chest-down on 30-degree incline bench and row dumbbells smoothly toward hips."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_seal_row_start.jpg",
+    "endImageUrl": "images/dumbbell_seal_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8042,8 +8042,8 @@
     "instructions": [
       "Hinge at the hips to 45 degrees with a flat back and row both dumbbells smoothly toward your lower ribs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_bent_over_row_start.jpg",
+    "endImageUrl": "images/dumbbell_bent_over_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20057,8 +20057,8 @@
     "instructions": [
       "Attach a rope to a high pulley, hinge slightly, and sweep hands down and apart past thighs using pure lats."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_rope_straight_arm_pulldown_start.jpg",
+    "endImageUrl": "images/cable_rope_straight_arm_pulldown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20165,8 +20165,8 @@
     "instructions": [
       "Pull a long rope attachment toward lower chest while splitting handles apart for full scapular retraction."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_rope_seated_row_start.jpg",
+    "endImageUrl": "images/cable_rope_seated_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20238,8 +20238,8 @@
     "instructions": [
       "Lie on a flat bench head-toward a low pulley and arc straight bar cleanly from overhead to hips."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_pullover_supine_bench_start.jpg",
+    "endImageUrl": "images/cable_pullover_supine_bench_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
