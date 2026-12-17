@@ -423,7 +423,7 @@
         <input type="file" accept=".json" onchange="loadLocalFile(event)" />
       </label>
       <button class="add-btn" onclick="openAddModal()">+ Add Exercise</button>
-      <button class="photo-dl-btn" id="downloadPhotosBtn" onclick="downloadPendingPhotosZip()">Download Photos ZIP (0)</button>
+      <button class="photo-dl-btn" id="downloadPhotosBtn" onclick="downloadPendingPhotosZip()">Download images.zip (0)</button>
       <button class="primary" onclick="downloadJson()">Download exercises.json</button>
     </div>
   </div>
@@ -581,7 +581,7 @@
           </div>
         </div>
       </div>
-      <div class="hint">Dropped images auto-resize to max 800px JPEG (~50 KB), auto-link to <code>images/{id}_start.jpg</code> / <code>_end.jpg</code>, and bundle into <strong>Download Photos ZIP</strong> for GitHub upload.</div>
+      <div class="hint">Dropped images auto-resize to max 800px JPEG (~50 KB), auto-link to <code>images/{id}_start.jpg</code> / <code>_end.jpg</code>, and bundle flat inside <strong>images.zip</strong> so extracting gives a clean <code>images/</code> folder for GitHub.</div>
     </div>
 
     <div class="field">
@@ -634,7 +634,7 @@
   let collapsedGroups = new Set();
   let selectedIndices = new Set();
 
-  // Pending dropped/picked images stored in memory until exported as ZIP
+  // Pending dropped/picked images stored in memory until exported as images.zip
   // key: "images/<id>_start.jpg", value: { bytes: Uint8Array, previewUrl: string }
   const pendingPhotos = new Map();
   let activePhotoPickerCallback = null;
@@ -669,7 +669,7 @@
   function updatePhotoZipButton() {
     const btn = document.getElementById("downloadPhotosBtn");
     const count = pendingPhotos.size;
-    btn.textContent = `Download Photos ZIP (${count})`;
+    btn.textContent = `Download images.zip (${count})`;
     btn.classList.toggle("visible", count > 0);
   }
 
@@ -875,12 +875,17 @@
 
   function downloadPendingPhotosZip() {
     if (!pendingPhotos.size) return;
-    const entries = [...pendingPhotos.entries()].map(([path, obj]) => [path, obj.bytes]);
+    // Strip "images/" prefix so files sit directly at the root of images.zip
+    // Extracting images.zip produces a clean "images" folder ready for GitHub upload
+    const entries = [...pendingPhotos.entries()].map(([path, obj]) => [
+      path.replace(/^images\//, ""),
+      obj.bytes
+    ]);
     const zipBlob = buildZipBlob(entries);
     const url = URL.createObjectURL(zipBlob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "ironlog_images.zip";
+    a.download = "images.zip";
     a.click();
     URL.revokeObjectURL(url);
   }
@@ -980,7 +985,7 @@
 
     document.getElementById("statusLine").innerHTML =
       `Showing <strong>${filtered.length}</strong> / ${exercises.length} exercises • With Photos: <strong>${withPhotos}</strong>` +
-      (pendingPhotos.size ? ` • <strong style="color:#c084fc;">${pendingPhotos.size} new photo(s) ready for ZIP</strong>` : "") +
+      (pendingPhotos.size ? ` • <strong style="color:#c084fc;">${pendingPhotos.size} new photo(s) ready for images.zip</strong>` : "") +
       (dirtyCount ? ` • <strong style="color:#10b981;">${dirtyCount} unsaved edit(s)</strong>` : "");
 
     const groups = {};
