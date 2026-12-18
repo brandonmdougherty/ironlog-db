@@ -1026,8 +1026,8 @@
       "Hinge hips backward with minimal knee bend until deep stretch.",
       "Drive glutes forward to return upright."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_rdl_start.jpg",
+    "endImageUrl": "images/dumbbell_rdl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -7757,8 +7757,8 @@
     "instructions": [
       "Press flat sides of two dumbbells firmly together with a neutral grip throughout the entire press."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_squeeze_press_start.jpg",
+    "endImageUrl": "images/dumbbell_squeeze_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -18156,8 +18156,8 @@
     "instructions": [
       "Set bench to 30 degrees, hold dumbbells palms-in with tucked elbows, lower to upper chest, and press cleanly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_neutral_grip_incline_press_start.jpg",
+    "endImageUrl": "images/dumbbell_neutral_grip_incline_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19986,8 +19986,8 @@
     "instructions": [
       "Hinge hips back keeping dumbbells close to shins, brace spine neutral, and drive smoothly to standing."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_deadlift_start.jpg",
+    "endImageUrl": "images/dumbbell_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
