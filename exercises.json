@@ -606,8 +606,8 @@
       "Curl dumbbells upward while keeping upper arms stationary.",
       "Feel the deep long-head bicep stretch at the bottom of each rep."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/incline_dumbbell_curl_start.jpg",
+    "endImageUrl": "images/incline_dumbbell_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2880,8 +2880,8 @@
     "instructions": [
       "Keep armpit anchored over preacher pad and curl smoothly with supinated wrist."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_single_arm_preacher_curl_start.jpg",
+    "endImageUrl": "images/dumbbell_single_arm_preacher_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2912,8 +2912,8 @@
     "instructions": [
       "Brace elbow firmly against inner thigh and curl cleanly with peak supination."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_concentration_curl_start.jpg",
+    "endImageUrl": "images/dumbbell_concentration_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2922,7 +2922,7 @@
     "isStretch": false,
     "isYoga": false,
     "aliases": [],
-    "isUnilateral": false,
+    "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
     ],
@@ -5061,8 +5061,8 @@
     "instructions": [
       "Rest dumbbells upright above knees with balls of feet on block and press high."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/seated_calf_raise_dumbbell_start.jpg",
+    "endImageUrl": "images/seated_calf_raise_dumbbell_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9135,8 +9135,8 @@
     "instructions": [
       "Stand tall with elbows pinned at sides, curl dumbbells smoothly with supinated palms, and lower on a 2-second count."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_bicep_curl_start.jpg",
+    "endImageUrl": "images/dumbbell_bicep_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9166,8 +9166,8 @@
     "instructions": [
       "Lie chest-down on an incline bench with arms hanging straight down and curl dumbbells with strict form."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_spider_curl_start.jpg",
+    "endImageUrl": "images/dumbbell_spider_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9433,11 +9433,10 @@
   {
     "id": "farmers_walk",
     "name": "Farmer's Carry",
-    "primaryMuscle": "BICEPS",
+    "primaryMuscle": "QUADS",
     "secondaryMuscles": [
       "BACK",
-      "CORE",
-      "QUADS"
+      "CORE"
     ],
     "equipment": "DUMBBELL",
     "movementPattern": "CORE_FLEXION",
@@ -14862,7 +14861,7 @@
   },
   {
     "id": "sc_dumbbell_preacher_curl_bilateral",
-    "name": "Dumbbell Seated Preacher Curl",
+    "name": "Dumbbell Preacher Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
     "equipment": "DUMBBELL",
@@ -14874,8 +14873,8 @@
     "instructions": [
       "Rest both upper arms flat against the preacher pad holding dumbbells palms-up, lower cleanly, and curl without lifting elbows."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_dumbbell_preacher_curl_bilateral_start.jpg",
+    "endImageUrl": "images/sc_dumbbell_preacher_curl_bilateral_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14883,7 +14882,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Seated Preacher Curl"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -14936,8 +14937,8 @@
     "instructions": [
       "Support one arm flat on the preacher pad with a neutral grip and curl smoothly under strict control."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_dumbbell_hammer_preacher_curl_unilateral_single_arm_start.jpg",
+    "endImageUrl": "images/sc_dumbbell_hammer_preacher_curl_unilateral_single_arm_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22767,8 +22768,8 @@
     "instructions": [
       "Sit upright against a bench with palms facing inward and curl cleanly without torso sway."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_seated_hammer_curl_start.jpg",
+    "endImageUrl": "images/dumbbell_seated_hammer_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22798,8 +22799,8 @@
     "instructions": [
       "Sit back on a 45-degree incline with neutral grip to stretch and load brachialis and long head."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_incline_hammer_curl_start.jpg",
+    "endImageUrl": "images/dumbbell_incline_hammer_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27981,8 +27982,8 @@
     "instructions": [
       "Sit tall with a heavy dumbbell upright over one knee and forefoot on a block, pressing smoothly high."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_seated_single_leg_calf_raise_start.jpg",
+    "endImageUrl": "images/dumbbell_seated_single_leg_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
