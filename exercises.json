@@ -57,8 +57,8 @@
       "Lower dumbbells smoothly outside the upper chest for a deep stretch.",
       "Press dumbbells up and slightly inward without clanking at the top."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/incline_dumbbell_press_start.jpg",
+    "endImageUrl": "images/incline_dumbbell_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1488,8 +1488,8 @@
     "instructions": [
       "Brace abs hard to prevent torso rotation while pressing one dumbbell on a 30-degree incline bench."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/db_incline_single_arm_bench_press_start.jpg",
+    "endImageUrl": "images/db_incline_single_arm_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -18193,8 +18193,8 @@
     "instructions": [
       "Brace glutes and abs to keep torso flat on bench while pressing one dumbbell straight over shoulder."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_single_arm_flat_bench_press_start.jpg",
+    "endImageUrl": "images/dumbbell_single_arm_flat_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -18264,8 +18264,8 @@
     "instructions": [
       "Lie on the floor with knees bent, brace core against rotation, touch upper arm softly to floor, and press straight up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_single_arm_floor_press_start.jpg",
+    "endImageUrl": "images/dumbbell_single_arm_floor_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
