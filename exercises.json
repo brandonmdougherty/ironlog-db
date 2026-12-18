@@ -1525,8 +1525,8 @@
     "instructions": [
       "Press dumbbells from lower pecs upward on a decline bench with full scapular stability."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_decline_bench_press_start.jpg",
+    "endImageUrl": "images/dumbbell_decline_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1558,8 +1558,8 @@
     "instructions": [
       "Maintain soft elbow bend and open arms wide until a deep pec stretch, then hug up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_flat_fly_start.jpg",
+    "endImageUrl": "images/dumbbell_flat_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1591,8 +1591,8 @@
     "instructions": [
       "Arc dumbbells wide on an incline bench to target upper clavicular pec fibers."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/incline_dumbbell_fly_start.jpg",
+    "endImageUrl": "images/incline_dumbbell_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4004,8 +4004,8 @@
     "instructions": [
       "Hold dumbbell in one hand, steady with the other, and raise through full ankle range."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_dumbbell_calf_raise_start.jpg",
+    "endImageUrl": "images/single_leg_dumbbell_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4402,8 +4402,8 @@
     "instructions": [
       "Keep hips low and arc dumbbell overhead until deep ribcage and lat stretch."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_pullover_start.jpg",
+    "endImageUrl": "images/dumbbell_pullover_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -7722,8 +7722,8 @@
     "instructions": [
       "Lie on the floor with elbows at 45 degrees; pause briefly when upper arms touch the floor before pressing."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_floor_press_start.jpg",
+    "endImageUrl": "images/dumbbell_floor_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11041,8 +11041,8 @@
     "instructions": [
       "Rest a dumbbell securely across hip crease, drive through heels to lockout, and control the lowering phase."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_glute_bridge_start.jpg",
+    "endImageUrl": "images/dumbbell_glute_bridge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -18121,8 +18121,8 @@
     "instructions": [
       "Press dumbbells with palms facing each other to reduce anterior shoulder torque while emphasizing inner chest and triceps."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_neutral_grip_flat_press_start.jpg",
+    "endImageUrl": "images/dumbbell_neutral_grip_flat_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -18228,8 +18228,8 @@
     "instructions": [
       "Lock feet on a decline bench, open arms in a wide soft-elbow arc to feel a lower pec stretch, and hug together."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_decline_fly_start.jpg",
+    "endImageUrl": "images/dumbbell_decline_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
