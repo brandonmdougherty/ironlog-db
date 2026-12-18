@@ -4475,8 +4475,8 @@
     "instructions": [
       "Use wide lat bar, keep elbows flared at 45 degrees, and squeeze shoulder blades."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/wide_grip_seated_cable_row_start.jpg",
+    "endImageUrl": "images/wide_grip_seated_cable_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8149,8 +8149,8 @@
     "instructions": [
       "Lock knees under pad, depress shoulder blades, and pull lever arms down toward upper chest."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_lat_pulldown_start.jpg",
+    "endImageUrl": "images/machine_lat_pulldown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8252,8 +8252,8 @@
     "instructions": [
       "Hold straight bar or handles from a low pulley and elevate shoulders straight up toward ears without rolling."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_shrug_start.jpg",
+    "endImageUrl": "images/cable_shrug_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8477,8 +8477,8 @@
     "instructions": [
       "Brace feet firmly, hinge forward under control, and extend torso smoothly back to neutral alignment."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_back_extension_start.jpg",
+    "endImageUrl": "images/machine_back_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19948,8 +19948,8 @@
     "instructions": [
       "Lie chest-down on a 45-degree incline bench and draw shoulder blades back and slightly up to target middle/lower traps."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_incline_shrug_start.jpg",
+    "endImageUrl": "images/dumbbell_incline_shrug_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20452,8 +20452,8 @@
     "instructions": [
       "Align shoulder joint with cam pivot, drive elbows smoothly downward along arc, and control full overhead stretch."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_pullover_start.jpg",
+    "endImageUrl": "images/machine_pullover_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
