@@ -573,8 +573,8 @@
       "Curl bar upward to shoulder level without swinging hips.",
       "Lower on a 2-3 second count to full arm extension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_bicep_curl_start.jpg",
+    "endImageUrl": "images/barbell_bicep_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3298,8 +3298,8 @@
     "instructions": [
       "Keep elbows high in front rack and torso upright while squatting to deep knee flexion."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_front_squat_start.jpg",
+    "endImageUrl": "images/barbell_front_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4993,8 +4993,8 @@
     "instructions": [
       "Step backward smoothly while keeping front shin near vertical and drive up cleanly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_reverse_lunge_start.jpg",
+    "endImageUrl": "images/barbell_reverse_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9228,8 +9228,8 @@
     "instructions": [
       "Rest upper arms flat on the preacher pad, lower bar smoothly without hyperextending elbows, and curl up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_preacher_curl_start.jpg",
+    "endImageUrl": "images/barbell_preacher_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10254,8 +10254,8 @@
     "instructions": [
       "Position barbell on upper back in a fixed split stance, drop straight down, and drive smoothly up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_split_squat_start.jpg",
+    "endImageUrl": "images/barbell_split_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10328,8 +10328,8 @@
     "instructions": [
       "Take a wide stance with toes angled out 30-45 degrees, track knees over toes, and drive through mid-foot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_sumo_squat_start.jpg",
+    "endImageUrl": "images/barbell_sumo_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14025,8 +14025,8 @@
     "instructions": [
       "Rest bar across upper traps with rear foot elevated on bench, lower under control keeping front knee tracking toes, and drive straight up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_bulgarian_split_squat_start.jpg",
+    "endImageUrl": "images/barbell_bulgarian_split_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14270,8 +14270,8 @@
     "instructions": [
       "Cradle barbell securely in the crooks of your elbows tight to the torso, brace your core, squat between your knees, and stand tall."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_zercher_squat_start.jpg",
+    "endImageUrl": "images/barbell_zercher_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22706,8 +22706,8 @@
     "instructions": [
       "Brace chest over the steep side of an incline bench and curl barbell straight up to full peak squeeze."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_spider_curl_start.jpg",
+    "endImageUrl": "images/barbell_spider_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24292,8 +24292,8 @@
     "instructions": [
       "Lock barbell wide overhead with active shoulders and squat smoothly to depth keeping bar stacked over midfoot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_overhead_squat_start.jpg",
+    "endImageUrl": "images/barbell_overhead_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24364,8 +24364,8 @@
     "instructions": [
       "Rest barbell across upper back, stride cleanly forward with upright chest, and push strongly back to start."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_forward_lunge_start.jpg",
+    "endImageUrl": "images/barbell_forward_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24436,8 +24436,8 @@
     "instructions": [
       "Place barbell securely on upper back, plant lead foot flat on a knee-high box, and drive upright cleanly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_step_up_start.jpg",
+    "endImageUrl": "images/barbell_step_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24692,8 +24692,8 @@
     "instructions": [
       "Use high handles on a hex bar with upright shin-forward setup to bias quads safely through full range."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/trap_bar_squat_start.jpg",
+    "endImageUrl": "images/trap_bar_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
