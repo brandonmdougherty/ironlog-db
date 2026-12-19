@@ -399,8 +399,8 @@
       "Press straight overhead, tucking chin slightly until bar clears face.",
       "Finish with biceps by ears and lower with elbows forward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/overhead_barbell_press_start.jpg",
+    "endImageUrl": "images/overhead_barbell_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -737,8 +737,8 @@
       "Bend elbows to lower bar behind forehead for maximal stretch.",
       "Extend triceps forcefully while keeping upper arms steady."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/ez_bar_skullcrusher_start.jpg",
+    "endImageUrl": "images/ez_bar_skullcrusher_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1381,8 +1381,8 @@
     "instructions": [
       "Grip inside shoulder width, tuck elbows tight along ribs, and press through triceps."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/close_grip_bench_press_start.jpg",
+    "endImageUrl": "images/close_grip_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8369,8 +8369,8 @@
     "instructions": [
       "Set pins just below knee height, lock lats down, and drive hips forward smoothly to lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/rack_pull_start.jpg",
+    "endImageUrl": "images/rack_pull_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8759,8 +8759,8 @@
     "instructions": [
       "Take a shoulder-width overhand grip and lead with elbows up to chest height without shrugging neck."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_upright_row_start.jpg",
+    "endImageUrl": "images/barbell_upright_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21205,8 +21205,8 @@
     "instructions": [
       "Sit braced against an upright bench, lower bar to upper chin level, and drive straight overhead without flaring ribs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/seated_barbell_overhead_press_start.jpg",
+    "endImageUrl": "images/seated_barbell_overhead_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23437,8 +23437,8 @@
     "instructions": [
       "Lie on a 30-degree incline bench, lower barbell cleanly behind crown of head, and extend to full lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_incline_skullcrusher_start.jpg",
+    "endImageUrl": "images/barbell_incline_skullcrusher_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23472,8 +23472,8 @@
     "instructions": [
       "Take a narrow shoulder-width grip lying on floor, pause elbows lightly on mat, and lock out triceps."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_close_grip_floor_press_start.jpg",
+    "endImageUrl": "images/barbell_close_grip_floor_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23507,8 +23507,8 @@
     "instructions": [
       "Grip inside shoulder width on a 30-degree incline bench keeping elbows tucked to load triceps and upper chest."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_close_grip_incline_press_start.jpg",
+    "endImageUrl": "images/barbell_close_grip_incline_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27052,8 +27052,8 @@
     "instructions": [
       "Brace upper back on bench with a light padded barbell across hips and drive smoothly through one heel."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_single_leg_hip_thrust_start.jpg",
+    "endImageUrl": "images/barbell_single_leg_hip_thrust_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27088,8 +27088,8 @@
     "instructions": [
       "Set one foot slightly forward on its heel as a kickstand to overload the working glute during hip thrusts."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_b_stance_hip_thrust_start.jpg",
+    "endImageUrl": "images/barbell_b_stance_hip_thrust_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
