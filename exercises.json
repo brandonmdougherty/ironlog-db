@@ -20,8 +20,8 @@
       "Lower the bar under control to the mid-sternum with elbows at ~45 degrees.",
       "Drive feet into the floor and press powerfully back to lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_bench_press_start.jpg",
+    "endImageUrl": "images/barbell_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1064,8 +1064,8 @@
       "Tuck chin slightly and drive through heels to full hip extension.",
       "Pause 1 second at top squeezing glutes without arching lower back."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_hip_thrust_start.jpg",
+    "endImageUrl": "images/barbell_hip_thrust_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1311,8 +1311,8 @@
     "instructions": [
       "Set bench to 30 degrees, lower bar to upper clavicle line, and press cleanly to lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_incline_bench_press_start.jpg",
+    "endImageUrl": "images/barbell_incline_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1346,8 +1346,8 @@
     "instructions": [
       "Lock legs under pads, lower bar to lower chest under control, and drive up over mid-chest."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_decline_bench_press_start.jpg",
+    "endImageUrl": "images/barbell_decline_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1416,8 +1416,8 @@
     "instructions": [
       "Use a wide grip outside rings to emphasize pectoral stretch while keeping shoulders packed."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/wide_grip_bench_press_start.jpg",
+    "endImageUrl": "images/wide_grip_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1735,8 +1735,8 @@
     "instructions": [
       "Elevate feet on bench to shift loading onto upper chest and anterior delts."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/decline_pushup_start.jpg",
+    "endImageUrl": "images/decline_pushup_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1772,8 +1772,8 @@
     "instructions": [
       "Lower chest within an inch of the floor with elbows at 45 degrees and press to full lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/standard_pushup_start.jpg",
+    "endImageUrl": "images/standard_pushup_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2239,8 +2239,8 @@
     "instructions": [
       "Pull slack out of barbell, brace lats and abs, and push floor away to standing lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/conventional_deadlift_start.jpg",
+    "endImageUrl": "images/conventional_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2785,8 +2785,8 @@
     "instructions": [
       "Lock upper arms flat on preacher pad, lower to near full stretch, and curl without lifting elbows."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/ez_bar_preacher_curl_start.jpg",
+    "endImageUrl": "images/ez_bar_preacher_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4704,8 +4704,8 @@
     "instructions": [
       "Grip angled inner camber to reduce wrist strain while curling to full bicep peak."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/ez_bar_bicep_curl_start.jpg",
+    "endImageUrl": "images/ez_bar_bicep_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -7687,8 +7687,8 @@
     "instructions": [
       "Lie on the floor with knees bent, lower the bar until triceps lightly touch the floor, pause, and press up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_floor_press_start.jpg",
+    "endImageUrl": "images/barbell_floor_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8291,8 +8291,8 @@
     "instructions": [
       "Step inside the hex bar, grip neutral handles, brace lats and core, and push the floor away to stand tall."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/trap_bar_deadlift_start.jpg",
+    "endImageUrl": "images/trap_bar_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8331,8 +8331,8 @@
     "instructions": [
       "Take a wide stance with toes turned out, grip bar inside knees, wedge hips close, and drive legs into the floor."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sumo_deadlift_start.jpg",
+    "endImageUrl": "images/sumo_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9197,8 +9197,8 @@
     "instructions": [
       "Brace chest against a 45-degree incline bench, hang arms vertically, and curl EZ-bar to peak contraction."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/ez_bar_spider_curl_start.jpg",
+    "endImageUrl": "images/ez_bar_spider_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10651,8 +10651,8 @@
     "instructions": [
       "Set bar across upper back, keep soft knees and rigid neutral spine, hinge hips back, and drive glutes forward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_good_morning_start.jpg",
+    "endImageUrl": "images/barbell_good_morning_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27018,8 +27018,8 @@
     "instructions": [
       "Lie flat on the floor with padded barbell across hip crease, drive heels hard, and lock hips into full extension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_glute_bridge_start.jpg",
+    "endImageUrl": "images/barbell_glute_bridge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
