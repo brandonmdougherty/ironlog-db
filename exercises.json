@@ -808,8 +808,8 @@
       "Break at knees and hips simultaneously, tracking knees over toes.",
       "Squat to parallel or below, then drive through mid-foot to stand."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_back_squat_start.jpg",
+    "endImageUrl": "images/barbell_back_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -953,8 +953,8 @@
       "Push hips straight backward while shaving barbell down thighs.",
       "Stop at mid-shin / peak hamstring stretch and snap hips forward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/romanian_deadlift_start.jpg",
+    "endImageUrl": "images/romanian_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10292,8 +10292,8 @@
     "instructions": [
       "Sit hips back under control to a parallel box, pause without relaxing core tension, and explode up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_box_squat_start.jpg",
+    "endImageUrl": "images/barbell_box_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10686,8 +10686,8 @@
     "instructions": [
       "Keep legs nearly straight with locked-in lats, hinge until peak hamstring tension, and snap hips through."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_stiff_leg_deadlift_start.jpg",
+    "endImageUrl": "images/barbell_stiff_leg_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19806,8 +19806,8 @@
     "instructions": [
       "Stand on a 1-2 inch plate or mat, wedge hips carefully with neutral spine, and drive legs through floor."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_deficit_deadlift_start.jpg",
+    "endImageUrl": "images/barbell_deficit_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26023,8 +26023,8 @@
     "instructions": [
       "Balance on one unlocked leg holding a barbell close to thigh, hinge pelvis square, and snap upright."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_single_leg_romanian_deadlift_start.jpg",
+    "endImageUrl": "images/barbell_single_leg_romanian_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26061,8 +26061,8 @@
     "instructions": [
       "Set back toe lightly on the floor as a kickstand so 85% of load stays on the front leg while hinging."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_b_stance_romanian_deadlift_start.jpg",
+    "endImageUrl": "images/barbell_b_stance_romanian_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26136,8 +26136,8 @@
     "instructions": [
       "Straddle a landmine sleeve holding a V-handle or end sleeve, push hips straight back, and snap through."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_landmine_romanian_deadlift_start.jpg",
+    "endImageUrl": "images/barbell_landmine_romanian_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26172,8 +26172,8 @@
     "instructions": [
       "Stand beside a landmine bar holding the sleeve in the opposite hand and hinge cleanly on one leg."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_landmine_single_leg_rdl_start.jpg",
+    "endImageUrl": "images/barbell_landmine_single_leg_rdl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26210,8 +26210,8 @@
     "instructions": [
       "Stand inside a hex bar with soft unlocked knees, push hips backward keeping handles aligned over midfoot, and stand."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/trap_bar_romanian_deadlift_start.jpg",
+    "endImageUrl": "images/trap_bar_romanian_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
