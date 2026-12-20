@@ -433,8 +433,8 @@
       "Sweep arms outward in the scapular plane to shoulder height.",
       "Control the descent for 2 seconds without swinging torso."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_lateral_raise_start.jpg",
+    "endImageUrl": "images/dumbbell_lateral_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -883,8 +883,8 @@
       "Drop hips down and slightly back until front thigh is parallel.",
       "Drive through front foot to stand tall."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bulgarian_split_squat_start.jpg",
+    "endImageUrl": "images/bulgarian_split_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3096,8 +3096,8 @@
     "instructions": [
       "Lower dumbbell behind neck for a full long-head stretch and press straight up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_single_arm_overhead_ext_start.jpg",
+    "endImageUrl": "images/dumbbell_single_arm_overhead_ext_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3438,8 +3438,8 @@
     "instructions": [
       "Hold dumbbell at chest and sink knees forward between hips with upright torso."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_goblet_squat_start.jpg",
+    "endImageUrl": "images/dumbbell_goblet_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3706,8 +3706,8 @@
     "instructions": [
       "Hinge cleanly on one planted leg while extending rear heel straight behind you."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_dumbbell_rdl_start.jpg",
+    "endImageUrl": "images/single_leg_dumbbell_rdl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4602,8 +4602,8 @@
     "instructions": [
       "Keep torso motionless and lift dumbbells to shoulder level with slight elbow bend."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_front_raise_start.jpg",
+    "endImageUrl": "images/dumbbell_front_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4855,8 +4855,8 @@
     "instructions": [
       "Keep upper arm horizontal alongside torso and extend elbow smoothly back."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_kickback_start.jpg",
+    "endImageUrl": "images/dumbbell_kickback_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8686,8 +8686,8 @@
     "instructions": [
       "Stand tall with glutes and abs braced, start dumbbells at ear height, and press overhead without arching back."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/standing_dumbbell_shoulder_press_start.jpg",
+    "endImageUrl": "images/standing_dumbbell_shoulder_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8877,7 +8877,7 @@
   },
   {
     "id": "dumbbell_bent_over_reverse_fly",
-    "name": "Bent-Over Dumbbell Reverse Fly",
+    "name": "Standing Bent-Over Dumbbell Reverse Fly",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
       "BACK"
@@ -8891,8 +8891,8 @@
     "instructions": [
       "Hinge torso nearly parallel to the floor and sweep dumbbells wide to target rear delts without swinging."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_bent_over_reverse_fly_start.jpg",
+    "endImageUrl": "images/dumbbell_bent_over_reverse_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8900,7 +8900,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Bent-Over Dumbbell Reverse Fly"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -9547,8 +9549,8 @@
     "instructions": [
       "Lie on a flat bench with neutral palms, hinge at elbows to lower dumbbells beside temples, and extend straight up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_skullcrusher_start.jpg",
+    "endImageUrl": "images/dumbbell_skullcrusher_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10042,8 +10044,8 @@
     "instructions": [
       "Hold dumbbells at sides, step onto sturdy box, drive through lead heel to stand tall, and control descent."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_step_up_start.jpg",
+    "endImageUrl": "images/dumbbell_step_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10077,8 +10079,8 @@
     "instructions": [
       "Take a long staggered stance holding dumbbells at sides, lower back knee near floor, and drive up smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_split_squat_start.jpg",
+    "endImageUrl": "images/dumbbell_split_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10112,8 +10114,8 @@
     "instructions": [
       "Hold dumbbells at sides or racked on shoulders, squat smoothly to parallel with proud chest, and stand strong."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_squat_start.jpg",
+    "endImageUrl": "images/dumbbell_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21619,8 +21621,8 @@
     "instructions": [
       "Lie face-down on a 30-degree incline bench and sweep dumbbells wide to isolate posterior deltoids."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/chest_supported_incline_rear_delt_fly_start.jpg",
+    "endImageUrl": "images/chest_supported_incline_rear_delt_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21638,7 +21640,7 @@
   },
   {
     "id": "dumbbell_rear_delt_row",
-    "name": "Dumbbell Rear Delt Row",
+    "name": "Standing Dumbbell Rear Delt Row",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
       "BACK"
@@ -21652,8 +21654,8 @@
     "instructions": [
       "Hinge forward or brace chest on an incline bench and row elbows high and wide perpendicular to torso."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_rear_delt_row_start.jpg",
+    "endImageUrl": "images/dumbbell_rear_delt_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21661,7 +21663,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Rear Delt Row"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -23600,8 +23604,8 @@
     "instructions": [
       "Stand braced cupping one heavy dumbbell overhead, lower deep behind head, and extend cleanly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_standing_two_hand_overhead_extension_start.jpg",
+    "endImageUrl": "images/dumbbell_standing_two_hand_overhead_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23666,8 +23670,8 @@
     "instructions": [
       "Hinge torso nearly parallel to floor, pin both upper arms along ribs, and extend elbows cleanly back."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_bilateral_tricep_kickback_start.jpg",
+    "endImageUrl": "images/dumbbell_bilateral_tricep_kickback_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24748,7 +24752,7 @@
   },
   {
     "id": "dumbbell_front_rack_squat",
-    "name": "Dumbbell Front-Rack Squat",
+    "name": "Dumbbell Front Squat",
     "primaryMuscle": "QUADS",
     "secondaryMuscles": [
       "GLUTES",
@@ -24764,8 +24768,8 @@
     "instructions": [
       "Rest two dumbbells neatly across front delts with elbows elevated and squat upright to full depth."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_front_rack_squat_start.jpg",
+    "endImageUrl": "images/dumbbell_front_rack_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24773,7 +24777,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Front-Rack Squat"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "DeepPatellofemoralShear"
@@ -24799,8 +24805,8 @@
     "instructions": [
       "Take a wide stance holding a heavy dumbbell vertically between hips and squat smoothly tracking knees out."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_sumo_squat_start.jpg",
+    "endImageUrl": "images/dumbbell_sumo_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24834,8 +24840,8 @@
     "instructions": [
       "Hold dumbbells at sides, step cleanly forward into 90/90 knee angles, and drive powerfully back to standing."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_forward_lunge_start.jpg",
+    "endImageUrl": "images/dumbbell_forward_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24904,8 +24910,8 @@
     "instructions": [
       "Hold a dumbbell goblet-style in a wide stance and sink deeply into one hip while keeping trail leg straight."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_cossack_squat_start.jpg",
+    "endImageUrl": "images/dumbbell_cossack_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26246,8 +26252,8 @@
     "instructions": [
       "Hold dumbbells in front of thighs with minimal knee bend, hinge until peak stretch, and squeeze glutes up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_stiff_leg_deadlift_start.jpg",
+    "endImageUrl": "images/dumbbell_stiff_leg_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
