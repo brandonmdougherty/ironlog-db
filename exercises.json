@@ -2680,8 +2680,8 @@
     "instructions": [
       "Lead with elbows out to chest height keeping bar close to body."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/ez_bar_upright_row_start.jpg",
+    "endImageUrl": "images/ez_bar_upright_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3066,8 +3066,8 @@
     "instructions": [
       "Lower EZ-bar deep behind head with elbows pointing up, then extend smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/ez_bar_overhead_tricep_ext_start.jpg",
+    "endImageUrl": "images/ez_bar_overhead_tricep_ext_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9580,8 +9580,8 @@
     "instructions": [
       "Grip EZ-bar on the inner angled grips, lower bar smoothly behind forehead, and lock out triceps."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/ez_bar_tricep_extension_start.jpg",
+    "endImageUrl": "images/ez_bar_tricep_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23542,8 +23542,8 @@
     "instructions": [
       "Set bench to 30 degrees, hold inner camber of EZ-bar, lower behind head for long-head stretch, and extend."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/ez_bar_incline_skullcrusher_start.jpg",
+    "endImageUrl": "images/ez_bar_incline_skullcrusher_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
