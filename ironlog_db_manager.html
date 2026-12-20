@@ -105,6 +105,8 @@
     button.photo-dl-btn.visible { display: inline-flex; }
     button.danger { color: #fca5a5; border-color: rgba(239, 68, 68, 0.45); }
     button.danger:hover { background: rgba(239, 68, 68, 0.15); }
+    .row-actions { display: flex; flex-direction: column; gap: 5px; }
+    button.mini-btn { padding: 4px 8px; font-size: 11.5px; }
     input[type="file"] { display: none; }
 
     /* Bulk Bar */
@@ -432,6 +434,7 @@
     <div class="controls">
       <input type="text" id="searchInput" placeholder="Search name, ID, alias, muscle..." oninput="render()" style="width:230px;" />
       <select id="muscleFilter" onchange="render()"></select>
+      <select id="regionFilter" onchange="render()"></select>
       <select id="equipFilter" onchange="render()"></select>
       <select id="catFilter" onchange="render()">
         <option value="ALL">All Categories</option>
@@ -495,16 +498,16 @@
     <div class="grid-2">
       <div class="field">
         <label>Exercise Name</label>
-        <input type="text" id="mName" placeholder="e.g., Single-Arm Dumbbell Hammer Curl" />
+        <input type="text" id="mName" placeholder="e.g., Single-Arm Dumbbell Hammer Curl" oninput="handleNameInputForId()" />
       </div>
       <div class="field">
-        <label>ID (locked on edit to protect Room DB history)</label>
-        <input type="text" id="mId" placeholder="auto_generated_slug" />
+        <label id="mIdLabel">ID (locked on edit to protect Room DB history)</label>
+        <input type="text" id="mId" placeholder="auto_generated_slug" oninput="handleIdManualInput()" />
       </div>
     </div>
 
     <div class="field">
-      <label>Primary Muscle (select one)</label>
+      <label>Primary Muscles (multi-select — first selected stays <code>primaryMuscle</code> for app compatibility)</label>
       <div class="pill-grid" id="primaryMusclePills"></div>
     </div>
 
@@ -595,8 +598,9 @@
     </div>
 
     <div class="modal-footer">
-      <div>
+      <div style="display:flex;gap:8px;">
         <button id="deleteBtn" class="danger" onclick="deleteEditing()" style="display:none;">Delete Exercise</button>
+        <button id="modalDupBtn" onclick="duplicateEditing()" style="display:none;">Duplicate / Copy</button>
       </div>
       <div class="modal-footer-right">
         <button onclick="closeModal()">Cancel</button>
@@ -639,8 +643,8 @@
   const pendingPhotos = new Map();
   let activePhotoPickerCallback = null;
 
-  // Modal multi-select state
-  let modalPrimary = "CHEST";
+  // Modal multi-select state (first selected in modalPrimary stays ex.primaryMuscle for app compatibility)
+  let modalPrimary = new Set(["CHEST"]);
   let modalSecondary = new Set();
   let modalRegions = new Set();
 
@@ -658,6 +662,65 @@
     if (/^https?:\/\//i.test(u) || u.startsWith("data:") || u.startsWith("blob:")) return u;
     return RAW_BASE + u.replace(/^\/+/, "");
   }
+  function getPrimaryList(ex) {
+    if (Array.isArray(ex.primaryMuscles) && ex.primaryMuscles.length) {
+      return [...new Set(ex.primaryMuscles.filter(m => MUSCLES.includes(m)))];
+    }
+    if (ex.primaryMuscle) return [ex.primaryMuscle];
+    return ["CHEST"];
+  }
+  let idAutoSync = false;
+  let idManualOverride = false;
+
+  function setModalIdMode(mode) {
+    const idInput = document.getElementById("mId");
+    const idLabel = document.getElementById("mIdLabel");
+    if (mode === "edit") {
+      idAutoSync = false;
+      idManualOverride = false;
+      idInput.disabled = true;
+      idLabel.textContent = "ID (locked on edit to protect Room DB history)";
+    } else {
+      idAutoSync = true;
+      idManualOverride = false;
+      idInput.disabled = false;
+      idLabel.textContent = "ID (auto-generated from name; edit to override)";
+    }
+  }
+
+  function handleNameInputForId() {
+    if (!idAutoSync || idManualOverride) return;
+    const rawName = document.getElementById("mName").value;
+    const baseSlug = slugify(rawName);
+    const idInput = document.getElementById("mId");
+    if (!baseSlug) {
+      idInput.value = "";
+      return;
+    }
+    let candidate = baseSlug;
+    let n = 2;
+    while (exercises.some((e, i) => i !== editIdx && e.id === candidate)) {
+      candidate = `${baseSlug}_${n}`;
+      n++;
+    }
+    idInput.value = candidate;
+    updatePhotoPreviews();
+  }
+
+  function handleIdManualInput() {
+    if (!idAutoSync) return;
+    const val = document.getElementById("mId").value.trim();
+    idManualOverride = val.length > 0;
+  }
+
+  function getUniqueId(baseId) {
+    let candidate = slugify(baseId) || "custom_exercise";
+    if (!exercises.some(e => e.id === candidate)) return candidate;
+    let n = 2;
+    while (exercises.some(e => e.id === `${candidate}_${n}`)) n++;
+    return `${candidate}_${n}`;
+  }
+
   function getCategory(ex) {
     if (ex.isCardio) return "CARDIO";
     if (ex.isYoga) return "YOGA";
@@ -895,7 +958,9 @@
     const eOpts = EQUIPMENTS.map(e => `<option value="${e}">${e}</option>`).join("");
     const pOpts = PATTERNS.map(p => `<option value="${p}">${p}</option>`).join("");
 
+    const rOpts = TARGET_REGIONS.map(r => `<option value="${r}">${r}</option>`).join("");
     document.getElementById("muscleFilter").innerHTML = `<option value="ALL">All Muscles (${MUSCLES.length})</option>` + mOpts;
+    document.getElementById("regionFilter").innerHTML = `<option value="ALL">All Target Regions (${TARGET_REGIONS.length})</option>` + rOpts;
     document.getElementById("equipFilter").innerHTML = `<option value="ALL">All Equipment (${EQUIPMENTS.length})</option>` + eOpts;
     document.getElementById("bulkMuscle").innerHTML = mOpts;
     document.getElementById("bulkEquip").innerHTML = eOpts;
@@ -938,6 +1003,7 @@
   function getFiltered() {
     const q = document.getElementById("searchInput").value.trim().toLowerCase();
     const mF = document.getElementById("muscleFilter").value;
+    const rF = document.getElementById("regionFilter").value;
     const eF = document.getElementById("equipFilter").value;
     const cF = document.getElementById("catFilter").value;
     const uF = document.getElementById("unilatFilter").value;
@@ -946,7 +1012,8 @@
     return exercises
       .map((ex, idx) => ({ ex, idx }))
       .filter(({ ex }) => {
-        if (mF !== "ALL" && ex.primaryMuscle !== mF) return false;
+        if (mF !== "ALL" && !getPrimaryList(ex).includes(mF)) return false;
+        if (rF !== "ALL" && !(ex.targetRegions || []).includes(rF)) return false;
         if (eF !== "ALL" && ex.equipment !== eF) return false;
         if (cF !== "ALL" && getCategory(ex) !== cF) return false;
         if (uF === "UNI" && !ex.isUnilateral) return false;
@@ -956,7 +1023,7 @@
         if (pF === "MISSING" && hasBoth) return false;
         if (q) {
           const hay = [
-            ex.name, ex.id, ex.primaryMuscle, ex.equipment,
+            ex.name, ex.id, ex.primaryMuscle, ...(ex.primaryMuscles || []), ex.equipment,
             ...(ex.secondaryMuscles || []),
             ...(ex.targetRegions || []),
             ...(ex.aliases || [])
@@ -1017,7 +1084,13 @@
         const mOptions = MUSCLES.map(m => `<option value="${m}" ${ex.primaryMuscle === m ? "selected" : ""}>${m}</option>`).join("");
         const eOptions = EQUIPMENTS.map(e => `<option value="${e}" ${ex.equipment === e ? "selected" : ""}>${e}</option>`).join("");
 
+        const priList = getPrimaryList(ex);
+        const priChips = priList.length > 1
+          ? `<div class="mini-chips">${priList.slice(1).map(p => `<span class="chip" style="background:rgba(37,99,235,0.22);color:#bfdbfe;border-color:rgba(96,165,250,0.45);">+${esc(p)}</span>`).join("")}</div>`
+          : "";
         const secChips = (ex.secondaryMuscles || []).map(s => `<span class="chip">${esc(s)}</span>`).join("");
+        const regChips = (ex.targetRegions || []).slice(0, 4).map(r => `<span class="chip region">${esc(r)}</span>`).join("")
+          + ((ex.targetRegions || []).length > 4 ? `<span class="chip region">+${(ex.targetRegions || []).length - 4}</span>` : "");
         const flagChips = [
           ex.isUnilateral ? `<span class="chip flag">UNILATERAL</span>` : "",
           ex.isMobilityPt ? `<span class="chip region">PT</span>` : "",
@@ -1063,7 +1136,9 @@
             </td>
             <td>
               <select class="inline-select muscle-sel" onchange="quickUpdateMuscle(${idx}, this.value)">${mOptions}</select>
+              ${priChips}
               <div class="mini-chips">${secChips || '<span style="font-size:11px;color:#6b7280;">No secondary</span>'}</div>
+              ${regChips ? `<div class="mini-chips">${regChips}</div>` : ""}
             </td>
             <td>
               <select class="inline-select equip-sel" onchange="quickUpdateEquip(${idx}, this.value)">${eOptions}</select>
@@ -1072,7 +1147,10 @@
               <div class="photos">${startSlot}${endSlot}</div>
             </td>
             <td>
-              <button onclick="openEditModal(${idx})">Edit Full</button>
+              <div class="row-actions">
+                <button class="mini-btn" onclick="openEditModal(${idx})">Edit Full</button>
+                <button class="mini-btn" onclick="duplicateExercise(${idx})" title="Clone exercise to create a new variant">Copy / Clone</button>
+              </div>
             </td>
           </tr>`;
       });
@@ -1083,7 +1161,9 @@
 
   function quickUpdateMuscle(idx, val) {
     if (exercises[idx].primaryMuscle !== val) {
+      const rest = getPrimaryList(exercises[idx]).filter(m => m !== val);
       exercises[idx].primaryMuscle = val;
+      exercises[idx].primaryMuscles = [val, ...rest];
       exercises[idx].secondaryMuscles = (exercises[idx].secondaryMuscles || []).filter(m => m !== val);
       dirtyCount++;
       render();
@@ -1147,6 +1227,7 @@
     const val = document.getElementById("bulkMuscle").value;
     selectedIndices.forEach(idx => {
       exercises[idx].primaryMuscle = val;
+      exercises[idx].primaryMuscles = [val];
       exercises[idx].secondaryMuscles = (exercises[idx].secondaryMuscles || []).filter(m => m !== val);
     });
     dirtyCount += selectedIndices.size;
@@ -1161,7 +1242,7 @@
 
   function renderModalPills() {
     document.getElementById("primaryMusclePills").innerHTML = MUSCLES.map(m =>
-      `<span class="pill-btn primary-pill ${modalPrimary === m ? 'active' : ''}" onclick="selectModalPrimary('${m}')">${m}</span>`
+      `<span class="pill-btn primary-pill ${modalPrimary.has(m) ? 'active' : ''}" onclick="toggleModalPrimary('${m}')">${m}</span>`
     ).join("");
     document.getElementById("secondaryMusclePills").innerHTML = MUSCLES.map(m =>
       `<span class="pill-btn ${modalSecondary.has(m) ? 'active' : ''}" onclick="toggleModalSecondary('${m}')">${m}</span>`
@@ -1170,9 +1251,18 @@
       `<span class="pill-btn region-pill ${modalRegions.has(r) ? 'active' : ''}" onclick="toggleModalRegion('${r}')">${r}</span>`
     ).join("");
   }
-  function selectModalPrimary(m) { modalPrimary = m; modalSecondary.delete(m); renderModalPills(); }
+  function toggleModalPrimary(m) {
+    if (modalPrimary.has(m)) {
+      if (modalPrimary.size === 1) return alert("At least one Primary Muscle is required.");
+      modalPrimary.delete(m);
+    } else {
+      modalPrimary.add(m);
+      modalSecondary.delete(m);
+    }
+    renderModalPills();
+  }
   function toggleModalSecondary(m) {
-    if (m === modalPrimary) return;
+    if (modalPrimary.has(m)) return;
     if (modalSecondary.has(m)) modalSecondary.delete(m); else modalSecondary.add(m);
     renderModalPills();
   }
@@ -1199,10 +1289,10 @@
     document.getElementById("modalIdBadge").textContent = ex.id;
     document.getElementById("mName").value = ex.name || "";
     document.getElementById("mId").value = ex.id || "";
-    document.getElementById("mId").disabled = true;
+    setModalIdMode("edit");
 
-    modalPrimary = ex.primaryMuscle || "CHEST";
-    modalSecondary = new Set(ex.secondaryMuscles || []);
+    modalPrimary = new Set(getPrimaryList(ex));
+    modalSecondary = new Set((ex.secondaryMuscles || []).filter(m => !modalPrimary.has(m)));
     modalRegions = new Set(ex.targetRegions || []);
     renderModalPills();
 
@@ -1225,6 +1315,7 @@
     document.getElementById("mInstructions").value = (ex.instructions || []).join("\n");
 
     document.getElementById("deleteBtn").style.display = "inline-flex";
+    document.getElementById("modalDupBtn").style.display = "inline-flex";
     document.getElementById("modalBg").classList.add("open");
   }
 
@@ -1234,9 +1325,9 @@
     document.getElementById("modalIdBadge").textContent = "new";
     document.getElementById("mName").value = "";
     document.getElementById("mId").value = "";
-    document.getElementById("mId").disabled = false;
+    setModalIdMode("create");
 
-    modalPrimary = "CHEST";
+    modalPrimary = new Set(["CHEST"]);
     modalSecondary = new Set();
     modalRegions = new Set();
     renderModalPills();
@@ -1260,7 +1351,34 @@
     document.getElementById("mInstructions").value = "";
 
     document.getElementById("deleteBtn").style.display = "none";
+    document.getElementById("modalDupBtn").style.display = "none";
     document.getElementById("modalBg").classList.add("open");
+  }
+
+  function duplicateExercise(idx) {
+    const srcEx = exercises[idx];
+    if (!srcEx) return;
+    const newName = `${srcEx.name} (Copy)`;
+    const newId = getUniqueId(`${srcEx.id}_copy`);
+    const priList = getPrimaryList(srcEx);
+    const clone = JSON.parse(JSON.stringify(srcEx));
+    clone.id = newId;
+    clone.name = newName;
+    clone.primaryMuscle = priList[0] || "CHEST";
+    clone.primaryMuscles = priList;
+    clone.startImageUrl = null;
+    clone.endImageUrl = null;
+    clone.aliases = [];
+    clone.sourceOrigin = "cloned:web-manager";
+    exercises.splice(idx + 1, 0, clone);
+    dirtyCount++;
+    render();
+    openEditModal(idx + 1);
+    setModalIdMode("create");
+  }
+  function duplicateEditing() {
+    if (editIdx === null) return;
+    duplicateExercise(editIdx);
   }
 
   function closeModal() { document.getElementById("modalBg").classList.remove("open"); }
@@ -1288,9 +1406,11 @@
       const ex = exercises[editIdx];
       const oldName = ex.name;
       if (oldName && oldName !== name && !aliases.includes(oldName)) aliases.push(oldName);
+      const priList = [...modalPrimary];
       ex.name = name;
-      ex.primaryMuscle = modalPrimary;
-      ex.secondaryMuscles = [...modalSecondary];
+      ex.primaryMuscle = priList[0];
+      ex.primaryMuscles = priList;
+      ex.secondaryMuscles = [...modalSecondary].filter(m => !modalPrimary.has(m));
       ex.targetRegions = [...modalRegions];
       ex.equipment = document.getElementById("mEquip").value;
       ex.movementPattern = document.getElementById("mPattern").value;
@@ -1308,11 +1428,13 @@
     } else {
       const id = document.getElementById("mId").value.trim() || slugify(name);
       if (exercises.some(e => e.id === id)) return alert(`ID "${id}" already exists. Choose a unique ID.`);
+      const priList = [...modalPrimary];
       exercises.push({
         id,
         name,
-        primaryMuscle: modalPrimary,
-        secondaryMuscles: [...modalSecondary],
+        primaryMuscle: priList[0],
+        primaryMuscles: priList,
+        secondaryMuscles: [...modalSecondary].filter(m => !modalPrimary.has(m)),
         equipment: document.getElementById("mEquip").value,
         movementPattern: document.getElementById("mPattern").value,
         targetRegions: [...modalRegions],
