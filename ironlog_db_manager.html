@@ -231,14 +231,22 @@
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
     }
     .inline-select {
-      padding: 4px 7px;
-      font-size: 12px;
+      padding: 4px 6px;
+      font-size: 11.5px;
       font-weight: 600;
       border-radius: 6px;
       background: #162032;
       border: 1px solid #334155;
       color: #e2e8f0;
-      max-width: 155px;
+      width: 100%;
+      max-width: 100%;
+    }
+    .photos { display: flex; gap: 4px; align-items: center; width: 100%; }
+    .photo-slot {
+      flex: 1 1 0;
+      min-width: 34px;
+      width: auto;
+      height: 52px;
     }
     .inline-select.muscle-sel { color: #7dd3fc; border-color: rgba(56, 189, 248, 0.35); }
     .inline-select.equip-sel { color: #6ee7b7; border-color: rgba(16, 185, 129, 0.35); }
@@ -270,10 +278,11 @@
       border-color: rgba(245, 158, 11, 0.3);
     }
 
-    .photos { display: flex; gap: 6px; align-items: center; }
+    .photos { display: flex; gap: 4px; align-items: center; width: 100%; }
     .photo-slot {
-      width: 86px;
-      height: 58px;
+      flex: 1 1 0;
+      min-width: 34px;
+      height: 52px;
       border-radius: 6px;
       border: 1.5px dashed #374151;
       background: #090d16;
@@ -1090,14 +1099,14 @@
 
   // === HORIZONTALLY MOVABLE (REORDERABLE) & RESIZABLE COLUMNS ===
   const DEFAULT_COLUMNS = [
-    { key: "select",   label: "",                                              width: 40,  fixed: true },
-    { key: "exercise", label: "Exercise (click name to rename)",               width: 280 },
-    { key: "muscles",  label: "Primary, Secondary & Regions",                  width: 210 },
-    { key: "equip",    label: "Equipment",                                     width: 145 },
-    { key: "photos",   label: "Start → Finish Photos",                         width: 196 },
-    { key: "edit",     label: "Actions",                                       width: 108 }
+    { key: "select",   label: "",            width: 34,  fixed: true },
+    { key: "exercise", label: "Exercise",    width: 195 },
+    { key: "muscles",  label: "Muscles",     width: 165 },
+    { key: "equip",    label: "Equipment",   width: 125 },
+    { key: "photos",   label: "Photos",      width: 184 },
+    { key: "edit",     label: "Actions",     width: 92 }
   ];
-  const COL_STORAGE_KEY = "ironlog_db_manager_columns_v1";
+  const COL_STORAGE_KEY = "ironlog_db_manager_columns_v2";
 
   function loadColumnPrefs() {
     try {
@@ -1131,19 +1140,45 @@
     render();
   }
 
+  function applyColWidthsDom() {
+    const table = document.querySelector("table");
+    let cg = document.getElementById("tableColGroup");
+    if (!cg && table) {
+      cg = document.createElement("colgroup");
+      cg.id = "tableColGroup";
+      table.insertBefore(cg, table.firstChild);
+    }
+    if (cg) {
+      cg.innerHTML = columns.map(c => `<col data-col="${c.key}" style="width:${c.width}px;" />`).join("");
+    }
+    const totalW = columns.reduce((s, c) => s + c.width, 0);
+    if (table) {
+      table.style.width = `${totalW}px`;
+      table.style.minWidth = `${totalW}px`;
+    }
+    columns.forEach(c => {
+      const th = document.querySelector(`thead th[data-col="${c.key}"]`);
+      if (th) {
+        th.style.width = `${c.width}px`;
+        th.style.minWidth = `${c.width}px`;
+        th.style.maxWidth = `${c.width}px`;
+      }
+    });
+  }
+
   function renderTableHead() {
     const thead = document.getElementById("tableHead");
     const allChecked = document.getElementById("selectAllBox")?.checked ? "checked" : "";
     let h = "<tr>";
     columns.forEach(col => {
       if (col.key === "select") {
-        h += `<th class="sticky-col" style="width:${col.width}px;min-width:${col.width}px;max-width:${col.width}px;">
+        h += `<th class="sticky-col" data-col="select" style="width:${col.width}px;min-width:${col.width}px;max-width:${col.width}px;">
           <input type="checkbox" id="selectAllBox" ${allChecked} onchange="toggleSelectVisible(this.checked)" />
         </th>`;
       } else {
         h += `<th draggable="true"
                   data-col="${col.key}"
-                  style="width:${col.width}px;min-width:${col.width}px;"
+                  style="width:${col.width}px;min-width:${col.width}px;max-width:${col.width}px;"
                   ondragstart="onColDragStart(event, '${col.key}')"
                   ondragover="onColDragOver(event, this)"
                   ondragleave="onColDragLeave(this)"
@@ -1157,6 +1192,7 @@
     });
     h += "</tr>";
     thead.innerHTML = h;
+    applyColWidthsDom();
   }
 
   function onColDragStart(ev, key) {
@@ -1207,13 +1243,9 @@
     document.body.style.cursor = "col-resize";
 
     function onMove(moveEv) {
-      const nextW = Math.max(90, Math.round(startW + (moveEv.clientX - startX)));
+      const nextW = Math.max(64, Math.round(startW + (moveEv.clientX - startX)));
       col.width = nextW;
-      const th = document.querySelector(`thead th[data-col="${key}"]`);
-      if (th) {
-        th.style.width = `${nextW}px`;
-        th.style.minWidth = `${nextW}px`;
-      }
+      applyColWidthsDom();
     }
     function onUp() {
       resizer.classList.remove("resizing");
