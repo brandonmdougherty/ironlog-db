@@ -122,9 +122,26 @@
     }
     .bulk-bar.visible { display: flex; }
 
-    /* Table */
-    .table-wrap { width: 100%; overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; text-align: left; }
+    /* Table — Horizontally Scrollable, Resizable & Drag-Reorderable Columns */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: auto;
+      scrollbar-color: #374151 #0b0f19;
+    }
+    .table-wrap::-webkit-scrollbar { height: 10px; }
+    .table-wrap::-webkit-scrollbar-track { background: #0b0f19; }
+    .table-wrap::-webkit-scrollbar-thumb { background: #374151; border-radius: 5px; }
+    .table-wrap::-webkit-scrollbar-thumb:hover { background: #4b5563; }
+
+    table {
+      width: max-content;
+      min-width: 100%;
+      table-layout: fixed;
+      border-collapse: collapse;
+      text-align: left;
+    }
     thead th {
       background: #0d1321;
       color: var(--muted);
@@ -134,6 +151,49 @@
       text-transform: uppercase;
       padding: 10px 12px;
       border-bottom: 1px solid var(--border);
+      border-right: 1px solid rgba(55, 65, 81, 0.35);
+      position: relative;
+      user-select: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    thead th[draggable="true"] { cursor: grab; }
+    thead th[draggable="true"]:active { cursor: grabbing; }
+    thead th.col-drag-over {
+      box-shadow: inset 3px 0 0 var(--cyan);
+      background: #162238;
+    }
+    .col-resizer {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 7px;
+      height: 100%;
+      cursor: col-resize;
+      z-index: 5;
+    }
+    .col-resizer:hover, .col-resizer.resizing {
+      background: rgba(56, 189, 248, 0.55);
+    }
+    tbody td {
+      overflow: hidden;
+      word-wrap: break-word;
+    }
+    .sticky-col {
+      position: sticky;
+      left: 0;
+      z-index: 2;
+      background: inherit;
+    }
+    thead th.sticky-col {
+      z-index: 4;
+      background: #0d1321;
+    }
+    .col-hint {
+      font-size: 11px;
+      color: var(--muted);
+      margin-left: auto;
     }
     tbody tr {
       background: var(--row);
@@ -455,6 +515,8 @@
         <option value="MISSING">Missing Photos</option>
       </select>
       <button onclick="toggleAllGroups()">Collapse / Expand All</button>
+      <button onclick="resetColumns()" title="Restore default column order and widths">Reset Columns</button>
+      <span class="col-hint">Drag column headers to reorder • Drag header edges to resize</span>
     </div>
   </div>
 </div>
@@ -473,16 +535,7 @@
 
 <div class="table-wrap">
   <table>
-    <thead>
-      <tr>
-        <th style="width:32px;"><input type="checkbox" id="selectAllBox" onchange="toggleSelectVisible(this.checked)" /></th>
-        <th style="width:31%;">Exercise (click name to rename inline)</th>
-        <th style="width:18%;">Primary & Secondary Muscles</th>
-        <th style="width:15%;">Equipment</th>
-        <th style="width:19%;">Start → Finish Photos (drag & drop or click)</th>
-        <th style="width:8%;">Edit</th>
-      </tr>
-    </thead>
+    <thead id="tableHead"></thead>
     <tbody id="tableBody"></tbody>
   </table>
 </div>
@@ -1034,6 +1087,145 @@
       });
   }
 
+
+  // === HORIZONTALLY MOVABLE (REORDERABLE) & RESIZABLE COLUMNS ===
+  const DEFAULT_COLUMNS = [
+    { key: "select",   label: "",                                              width: 40,  fixed: true },
+    { key: "exercise", label: "Exercise (click name to rename)",               width: 280 },
+    { key: "muscles",  label: "Primary, Secondary & Regions",                  width: 210 },
+    { key: "equip",    label: "Equipment",                                     width: 145 },
+    { key: "photos",   label: "Start → Finish Photos",                         width: 196 },
+    { key: "edit",     label: "Actions",                                       width: 108 }
+  ];
+  const COL_STORAGE_KEY = "ironlog_db_manager_columns_v1";
+
+  function loadColumnPrefs() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(COL_STORAGE_KEY) || "null");
+      if (Array.isArray(saved) && saved.length === DEFAULT_COLUMNS.length) {
+        const byKey = new Map(DEFAULT_COLUMNS.map(c => [c.key, c]));
+        const restored = saved
+          .filter(item => byKey.has(item.key))
+          .map(item => ({
+            ...byKey.get(item.key),
+            width: Math.max(byKey.get(item.key).fixed ? 40 : 80, Number(item.width) || byKey.get(item.key).width)
+          }));
+        if (restored.length === DEFAULT_COLUMNS.length) return restored;
+      }
+    } catch (_) {}
+    return DEFAULT_COLUMNS.map(c => ({ ...c }));
+  }
+
+  let columns = loadColumnPrefs();
+  let draggedColKey = null;
+
+  function saveColumnPrefs() {
+    try {
+      localStorage.setItem(COL_STORAGE_KEY, JSON.stringify(columns.map(c => ({ key: c.key, width: c.width }))));
+    } catch (_) {}
+  }
+
+  function resetColumns() {
+    columns = DEFAULT_COLUMNS.map(c => ({ ...c }));
+    try { localStorage.removeItem(COL_STORAGE_KEY); } catch (_) {}
+    render();
+  }
+
+  function renderTableHead() {
+    const thead = document.getElementById("tableHead");
+    const allChecked = document.getElementById("selectAllBox")?.checked ? "checked" : "";
+    let h = "<tr>";
+    columns.forEach(col => {
+      if (col.key === "select") {
+        h += `<th class="sticky-col" style="width:${col.width}px;min-width:${col.width}px;max-width:${col.width}px;">
+          <input type="checkbox" id="selectAllBox" ${allChecked} onchange="toggleSelectVisible(this.checked)" />
+        </th>`;
+      } else {
+        h += `<th draggable="true"
+                  data-col="${col.key}"
+                  style="width:${col.width}px;min-width:${col.width}px;"
+                  ondragstart="onColDragStart(event, '${col.key}')"
+                  ondragover="onColDragOver(event, this)"
+                  ondragleave="onColDragLeave(this)"
+                  ondrop="onColDrop(event, '${col.key}', this)"
+                  ondragend="onColDragEnd()"
+                  title="Drag header to reorder column • Drag right edge to resize">
+          ${esc(col.label)}
+          <span class="col-resizer" onmousedown="startColResize(event, '${col.key}')"></span>
+        </th>`;
+      }
+    });
+    h += "</tr>";
+    thead.innerHTML = h;
+  }
+
+  function onColDragStart(ev, key) {
+    if (ev.target.classList.contains("col-resizer")) {
+      ev.preventDefault();
+      return;
+    }
+    draggedColKey = key;
+    ev.dataTransfer.effectAllowed = "move";
+    ev.dataTransfer.setData("text/plain", key);
+  }
+  function onColDragOver(ev, th) {
+    if (!draggedColKey || th.dataset.col === draggedColKey) return;
+    ev.preventDefault();
+    ev.dataTransfer.dropEffect = "move";
+    th.classList.add("col-drag-over");
+  }
+  function onColDragLeave(th) {
+    th.classList.remove("col-drag-over");
+  }
+  function onColDrop(ev, targetKey, th) {
+    ev.preventDefault();
+    th.classList.remove("col-drag-over");
+    const srcKey = draggedColKey || ev.dataTransfer.getData("text/plain");
+    if (!srcKey || srcKey === targetKey) return;
+    const srcIdx = columns.findIndex(c => c.key === srcKey);
+    const dstIdx = columns.findIndex(c => c.key === targetKey);
+    if (srcIdx < 0 || dstIdx < 0 || columns[srcIdx].fixed || columns[dstIdx].fixed) return;
+    const [moved] = columns.splice(srcIdx, 1);
+    columns.splice(dstIdx, 0, moved);
+    saveColumnPrefs();
+    render();
+  }
+  function onColDragEnd() {
+    draggedColKey = null;
+    document.querySelectorAll("thead th.col-drag-over").forEach(el => el.classList.remove("col-drag-over"));
+  }
+
+  function startColResize(ev, key) {
+    ev.preventDefault();
+    ev.stopPropagation();
+    const col = columns.find(c => c.key === key);
+    if (!col) return;
+    const startX = ev.clientX;
+    const startW = col.width;
+    const resizer = ev.target;
+    resizer.classList.add("resizing");
+    document.body.style.cursor = "col-resize";
+
+    function onMove(moveEv) {
+      const nextW = Math.max(90, Math.round(startW + (moveEv.clientX - startX)));
+      col.width = nextW;
+      const th = document.querySelector(`thead th[data-col="${key}"]`);
+      if (th) {
+        th.style.width = `${nextW}px`;
+        th.style.minWidth = `${nextW}px`;
+      }
+    }
+    function onUp() {
+      resizer.classList.remove("resizing");
+      document.body.style.cursor = "";
+      window.removeEventListener("mousemove", onMove);
+      window.removeEventListener("mouseup", onUp);
+      saveColumnPrefs();
+    }
+    window.addEventListener("mousemove", onMove);
+    window.addEventListener("mouseup", onUp);
+  }
+
   function toggleGroup(muscle) {
     if (collapsedGroups.has(muscle)) collapsedGroups.delete(muscle);
     else collapsedGroups.add(muscle);
@@ -1047,6 +1239,7 @@
   }
 
   function render() {
+    renderTableHead();
     const filtered = getFiltered();
     const withPhotos = exercises.filter(e => e.startImageUrl || e.endImageUrl).length;
 
@@ -1126,33 +1319,34 @@
               : `+ Finish`}
           </div>`;
 
-        html += `
-          <tr>
-            <td><input type="checkbox" ${checked} onchange="toggleRowSelect(${idx}, this.checked)" /></td>
-            <td>
+        const cellMap = {
+          select: `<td class="sticky-col"><input type="checkbox" ${checked} onchange="toggleRowSelect(${idx}, this.checked)" /></td>`,
+          exercise: `<td>
               <div class="ex-name" id="name-${idx}" onclick="startInlineRename(${idx})" title="Click to rename inline">${esc(ex.name)}</div>
               <div class="ex-meta">${esc(ex.id)} • ${esc(ex.trackingType || "WEIGHT_REPS")}</div>
               <div class="mini-chips">${flagChips}</div>
-            </td>
-            <td>
+            </td>`,
+          muscles: `<td>
               <select class="inline-select muscle-sel" onchange="quickUpdateMuscle(${idx}, this.value)">${mOptions}</select>
               ${priChips}
               <div class="mini-chips">${secChips || '<span style="font-size:11px;color:#6b7280;">No secondary</span>'}</div>
               ${regChips ? `<div class="mini-chips">${regChips}</div>` : ""}
-            </td>
-            <td>
+            </td>`,
+          equip: `<td>
               <select class="inline-select equip-sel" onchange="quickUpdateEquip(${idx}, this.value)">${eOptions}</select>
-            </td>
-            <td>
+            </td>`,
+          photos: `<td>
               <div class="photos">${startSlot}${endSlot}</div>
-            </td>
-            <td>
+            </td>`,
+          edit: `<td>
               <div class="row-actions">
                 <button class="mini-btn" onclick="openEditModal(${idx})">Edit Full</button>
                 <button class="mini-btn" onclick="duplicateExercise(${idx})" title="Clone exercise to create a new variant">Copy / Clone</button>
               </div>
-            </td>
-          </tr>`;
+            </td>`
+        };
+
+        html += `<tr>${columns.map(c => cellMap[c.key]).join("")}</tr>`;
       });
     });
 
