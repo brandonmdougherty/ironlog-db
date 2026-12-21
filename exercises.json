@@ -1451,8 +1451,8 @@
     "instructions": [
       "Lower dumbbells slightly wider than chest level with neutral elbows, then press up in a slight arc."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_flat_bench_press_start.jpg",
+    "endImageUrl": "images/dumbbell_flat_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2612,8 +2612,8 @@
     "instructions": [
       "Hinge torso over thighs and sweep dumbbells wide with thumbs angled slightly down."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/seated_rear_delt_fly_start.jpg",
+    "endImageUrl": "images/seated_rear_delt_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8794,7 +8794,7 @@
     "instructions": [
       "Pull dumbbells upward close to torso leading with elbows to shoulder height and lower smoothly."
     ],
-    "startImageUrl": null,
+    "startImageUrl": "images/dumbbell_upright_row_start.jpg",
     "endImageUrl": null,
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
@@ -10009,8 +10009,8 @@
     "instructions": [
       "Hold dumbbells at sides, step cleanly backward into a deep lunge, and drive smoothly through front foot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_reverse_lunge_start.jpg",
+    "endImageUrl": "images/dumbbell_reverse_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11078,8 +11078,8 @@
     "instructions": [
       "Rest upper back on bench with dumbbell across hips, keep chin tucked, and thrust to full glute lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_hip_thrust_start.jpg",
+    "endImageUrl": "images/dumbbell_hip_thrust_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14342,8 +14342,8 @@
     "instructions": [
       "Set rear toes lightly back as a kickstand with ~80% weight on the front foot, hinge hips straight back keeping dumbbells close to thighs, and drive up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_b_stance_rdl_start.jpg",
+    "endImageUrl": "images/dumbbell_b_stance_rdl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27128,8 +27128,8 @@
     "instructions": [
       "Rest one dumbbell on the working hip on a bench and thrust smoothly through one planted heel."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_single_leg_hip_thrust_start.jpg",
+    "endImageUrl": "images/dumbbell_single_leg_hip_thrust_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27164,8 +27164,8 @@
     "instructions": [
       "Use a staggered kickstand foot placement with a dumbbell over hips to emphasize unilateral glute drive."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_b_stance_hip_thrust_start.jpg",
+    "endImageUrl": "images/dumbbell_b_stance_hip_thrust_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27198,8 +27198,8 @@
     "instructions": [
       "Hold a dumbbell across the working hip lying flat on the floor and bridge cleanly through one heel."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_single_leg_glute_bridge_start.jpg",
+    "endImageUrl": "images/dumbbell_single_leg_glute_bridge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
