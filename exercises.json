@@ -3857,8 +3857,8 @@
     "instructions": [
       "Drive through planted heel with opposite knee tucked to isolate one glute."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_glute_bridge_start.jpg",
+    "endImageUrl": "images/single_leg_glute_bridge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5385,8 +5385,8 @@
     "instructions": [
       "Drive through heels to lock hips in neutral extension without hyperextending lumbar spine, squeeze glutes firmly, and hold steady."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/glute_bridge_isometric_hold_start.jpg",
+    "endImageUrl": "images/glute_bridge_isometric_hold_end.jpg",
     "defaultRestSeconds": 60,
     "trackingType": "TIME",
     "isMobilityPt": true,
@@ -11095,8 +11095,8 @@
     "instructions": [
       "Lie supine with heels under knees, tuck pelvis slightly, drive hips to full extension, and squeeze glutes for 1 second."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/glute_bridge_start.jpg",
+    "endImageUrl": "images/glute_bridge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11296,8 +11296,8 @@
     "instructions": [
       "On hands and knees with ribs braced, abduct one bent knee smoothly out to the side without tilting pelvis."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/fire_hydrant_start.jpg",
+    "endImageUrl": "images/fire_hydrant_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11460,8 +11460,8 @@
     "instructions": [
       "Stand on the edge of a step, lower heels for a full 2-second stretch, and press smoothly onto balls of feet."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_calf_raise_start.jpg",
+    "endImageUrl": "images/bodyweight_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11476,6 +11476,41 @@
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
+  },
+  {
+    "id": "bodyweight_calf_raise_copy",
+    "name": "Single-Leg Standing Bodyweight Calf Raise",
+    "primaryMuscle": "CALVES",
+    "secondaryMuscles": [],
+    "equipment": "BODYWEIGHT",
+    "movementPattern": "CALF_RAISE",
+    "targetRegions": [
+      "CALVES"
+    ],
+    "instructions": [
+      "Stand on one leg with your knee straight, holding a wall lightly for balance. Push through the ball of your foot to lift your heel as high as possible, pause briefly, and slowly lower back down."
+    ],
+    "startImageUrl": "images/bodyweight_calf_raise_copy_start.jpg",
+    "endImageUrl": "images/bodyweight_calf_raise_copy_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Standing Bodyweight Calf Raise (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "HighAchillesTensileImpact"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CALVES"
+    ]
   },
   {
     "id": "dumbbell_standing_calf_raise",
@@ -11632,6 +11667,43 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
+    "id": "bicycle_crunch_copy",
+    "name": "Oblique Crunch",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": "BODYWEIGHT",
+    "movementPattern": "CORE_FLEXION",
+    "targetRegions": [
+      "OBLIQUES",
+      "UPPER_ABS",
+      "LOWER_ABS"
+    ],
+    "instructions": [
+      "Lie on your back with your knees bent and feet flat, keep your lower back pressed into the floor, exhale as you lift your shoulder blades and rotate one shoulder toward the opposite knee without pulling on your neck, and lower under control."
+    ],
+    "startImageUrl": "images/oblique_crunch_start.jpg",
+    "endImageUrl": "images/oblique_crunch_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Bicycle Crunch (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "LumbarFlexionEndRange"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CORE"
+    ]
+  },
+  {
     "id": "reverse_crunch",
     "name": "Reverse Crunch",
     "primaryMuscle": "CORE",
@@ -11645,8 +11717,8 @@
     "instructions": [
       "Lie supine and curl pelvis smoothly off the floor toward ribs without using leg momentum."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/reverse_crunch_start.jpg",
+    "endImageUrl": "images/reverse_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11774,8 +11846,8 @@
     "instructions": [
       "Sit leaned back at 45 degrees with neutral spine and rotate ribcage smoothly side to side."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/russian_twist_start.jpg",
+    "endImageUrl": "images/russian_twist_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11806,8 +11878,8 @@
     "instructions": [
       "Start extended flat and simultaneously lift straight legs and torso to reach hands toward toes."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/v_up_start.jpg",
+    "endImageUrl": "images/v_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11838,8 +11910,8 @@
     "instructions": [
       "Extend legs vertically toward ceiling and crunch shoulder blades upward reaching fingers toward toes."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/toe_touch_crunch_start.jpg",
+    "endImageUrl": "images/toe_touch_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11942,8 +12014,8 @@
     "instructions": [
       "Rest top inner leg on a bench in a side plank position and hold hips aligned for strong adductor & oblique stability."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/copenhagen_plank_start.jpg",
+    "endImageUrl": "images/copenhagen_plank_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -13623,8 +13695,8 @@
     "instructions": [
       "Hold a level glute bridge and slowly lift one foot an inch off the floor at a time without letting hips drop."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/pt_glute_bridge_march_start.jpg",
+    "endImageUrl": "images/pt_glute_bridge_march_end.jpg",
     "defaultRestSeconds": 60,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": true,
@@ -27728,8 +27800,8 @@
     "instructions": [
       "Brace shoulder blades on a bench with shins vertical at top and drive hips cleanly to full lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_hip_thrust_start.jpg",
+    "endImageUrl": "images/bodyweight_hip_thrust_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27762,8 +27834,8 @@
     "instructions": [
       "Rest shoulder blades on bench, tuck opposite knee, and thrust strongly through the planted heel."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_single_leg_hip_thrust_start.jpg",
+    "endImageUrl": "images/bodyweight_single_leg_hip_thrust_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27797,8 +27869,8 @@
     "instructions": [
       "Lie supine with soles pressed together and knees wide, tuck chin, and pump hips to peak glute squeeze."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_frog_pump_start.jpg",
+    "endImageUrl": "images/bodyweight_frog_pump_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29115,8 +29187,8 @@
     "instructions": [
       "Press tall through parallel bars or parallettes with depressed shoulders and hold straight legs horizontal."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/parallel_bar_l_sit_hold_start.jpg",
+    "endImageUrl": "images/parallel_bar_l_sit_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -29185,8 +29257,8 @@
     "instructions": [
       "Position hip sideways on a GHD pad with feet staggered, dip laterally under control, and pull upright with obliques."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/ghd_back_to_side_oblique_raise_start.jpg",
+    "endImageUrl": "images/ghd_back_to_side_oblique_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29248,8 +29320,8 @@
     "instructions": [
       "Lie supine with arms wide and legs vertical, lower legs smoothly side to side keeping shoulders anchored."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/lying_windshield_wiper_start.jpg",
+    "endImageUrl": "images/lying_windshield_wiper_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29387,8 +29459,8 @@
     "instructions": [
       "From a forearm side plank, lower bottom hip smoothly until tapping floor and drive back high."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/side_plank_with_hip_dip_start.jpg",
+    "endImageUrl": "images/side_plank_with_hip_dip_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29586,8 +29658,8 @@
     "instructions": [
       "Lie flat and curl up reaching opposite hand smoothly toward one raised straight foot, alternating cleanly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_v_up_alternating_jackknife_start.jpg",
+    "endImageUrl": "images/single_leg_v_up_alternating_jackknife_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
