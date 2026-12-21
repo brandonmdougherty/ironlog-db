@@ -166,8 +166,8 @@
       "Lower until upper arms reach parallel with the floor.",
       "Press back up smoothly without shrugging at the top."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/weighted_dips_start.jpg",
+    "endImageUrl": "images/weighted_dips_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -182,6 +182,48 @@
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
     "sourceOrigin": "kotlin:SeedData.kt"
+  },
+  {
+    "id": "weighted_dips_copy",
+    "name": "Weighted Chest Dips",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "equipment": "BODYWEIGHT",
+    "movementPattern": "HORIZONTAL_PUSH",
+    "targetRegions": [
+      "PECTORALS",
+      "TRICEPS",
+      "ANTERIOR_DELTOIDS"
+    ],
+    "instructions": [
+      "Lean torso slightly forward ~20 degrees on parallel bars.",
+      "Lower until upper arms reach parallel with the floor.",
+      "Press back up smoothly without shrugging at the top."
+    ],
+    "startImageUrl": "images/weighted_dips_copy_start.jpg",
+    "endImageUrl": "images/weighted_dips_copy_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Chest Dips (Copy)"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "HorizontalAbductionCapsularShear"
+    ],
+    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CHEST"
+    ]
   },
   {
     "id": "barbell_bent_row",
@@ -1201,8 +1243,8 @@
       "Curl pelvis upward toward ribs rather than just lifting legs.",
       "Lower slowly under full abdominal tension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/hanging_leg_raise_start.jpg",
+    "endImageUrl": "images/hanging_leg_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1277,8 +1319,8 @@
       "Extend arms forward as far as lower back stays flat.",
       "Pull back to start using lats and abs together."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/ab_wheel_rollout_start.jpg",
+    "endImageUrl": "images/ab_wheel_rollout_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1700,8 +1742,8 @@
     "instructions": [
       "Place hands on an elevated bench or bar, keep body in a rigid plank, and lower chest to edge."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/incline_pushup_start.jpg",
+    "endImageUrl": "images/incline_pushup_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2278,8 +2320,8 @@
     "instructions": [
       "Pull chin smoothly over bar with shoulder-width underhand grip and slow lowering."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/chin_ups_start.jpg",
+    "endImageUrl": "images/chin_ups_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4092,7 +4134,7 @@
   },
   {
     "id": "decline_weighted_crunch",
-    "name": "Decline Bench Sit-Up / Crunch",
+    "name": "Decline Bench Crunch",
     "primaryMuscle": "CORE",
     "secondaryMuscles": [],
     "equipment": "BODYWEIGHT",
@@ -4105,8 +4147,8 @@
     "instructions": [
       "Curl spine smoothly vertebra by vertebra without pulling on neck."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/decline_weighted_crunch_start.jpg",
+    "endImageUrl": "images/decline_weighted_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4114,13 +4156,55 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Decline Bench Sit-Up / Crunch"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "LumbarFlexionEndRange"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
+    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt",
+    "primaryMuscles": [
+      "CORE"
+    ]
+  },
+  {
+    "id": "decline_weighted_crunch_copy",
+    "name": "Decline Bench Sit-Up",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": "BODYWEIGHT",
+    "movementPattern": "CORE_FLEXION",
+    "targetRegions": [
+      "UPPER_ABS",
+      "MID_ABS",
+      "LOWER_ABS"
+    ],
+    "instructions": [
+      "Curl spine smoothly vertebra by vertebra without pulling on neck."
+    ],
+    "startImageUrl": "images/decline_weighted_crunch_copy_start.jpg",
+    "endImageUrl": "images/decline_weighted_crunch_copy_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Decline Bench Sit-Up / Crunch (Copy)"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "LumbarFlexionEndRange"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CORE"
+    ]
   },
   {
     "id": "machine_ab_crunch",
@@ -4232,8 +4316,8 @@
     "instructions": [
       "Tuck pelvis, squeeze glutes, and pull elbows toward toes to maximize tension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/plank_hold_start.jpg",
+    "endImageUrl": "images/plank_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -5095,8 +5179,8 @@
     "instructions": [
       "Hang dead-still and tuck knees toward chest while curling tailbone forward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/hanging_knee_raise_start.jpg",
+    "endImageUrl": "images/hanging_knee_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5162,8 +5246,8 @@
     "instructions": [
       "Stack elbow directly under shoulder, lift hips into a straight line, and brace obliques tightly without sagging."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/side_plank_hold_start.jpg",
+    "endImageUrl": "images/side_plank_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -5230,8 +5314,8 @@
     "instructions": [
       "Press lower back firmly into the floor, lift shoulder blades and extended legs slightly off ground, and hold tension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/hollow_body_hold_start.jpg",
+    "endImageUrl": "images/hollow_body_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -5266,8 +5350,8 @@
     "instructions": [
       "Grip pull-up bar shoulder-width with straight arms, decompress spine while keeping gentle scapular engagement, and hold."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dead_hang_hold_start.jpg",
+    "endImageUrl": "images/dead_hang_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -7831,8 +7915,8 @@
     "instructions": [
       "Place hands wider than shoulder width in a rigid plank, lower chest near floor, and drive back up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/pushup_wide_grip_start.jpg",
+    "endImageUrl": "images/pushup_wide_grip_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11498,8 +11582,8 @@
     "instructions": [
       "Lie supine with knees bent, exhale as you curl shoulder blades smoothly off the floor without pulling neck."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_crunch_start.jpg",
+    "endImageUrl": "images/bodyweight_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11530,8 +11614,8 @@
     "instructions": [
       "Keep lower back pressed down and rotate shoulder cleanly toward opposite knee in a controlled alternating cadence."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bicycle_crunch_start.jpg",
+    "endImageUrl": "images/bicycle_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11592,8 +11676,8 @@
     "instructions": [
       "Keep lower back glued to the floor, raise straight legs to vertical, and lower slowly under control."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/lying_leg_raise_start.jpg",
+    "endImageUrl": "images/lying_leg_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11624,8 +11708,8 @@
     "instructions": [
       "Press lower back flat into floor and perform brisk, small alternating leg kicks keeping core braced."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/flutter_kicks_start.jpg",
+    "endImageUrl": "images/flutter_kicks_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11822,8 +11906,8 @@
     "instructions": [
       "Brace forearms on pads, keep back flat against support, and curl pelvis and legs upward with control."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/captains_chair_leg_raise_start.jpg",
+    "endImageUrl": "images/captains_chair_leg_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -18756,8 +18840,8 @@
     "instructions": [
       "Elevate hands on dumbbells or push-up handles to descend past hand level for a deeper pectoral stretch."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/deficit_push_up_start.jpg",
+    "endImageUrl": "images/deficit_push_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19337,8 +19421,8 @@
     "instructions": [
       "Grip bar wider than shoulders with overhand palms, drive elbows down toward ribs, and clear chin smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/wide_grip_pull_up_start.jpg",
+    "endImageUrl": "images/wide_grip_pull_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19374,8 +19458,8 @@
     "instructions": [
       "Grip parallel handles palms-in, depress shoulder blades first, and pull upper chest cleanly toward handles."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/neutral_grip_pull_up_start.jpg",
+    "endImageUrl": "images/neutral_grip_pull_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19447,8 +19531,8 @@
     "instructions": [
       "Suspend weight from a dip belt or hold a dumbbell between feet, keep core tight, and pull cleanly to bar."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/weighted_pull_up_start.jpg",
+    "endImageUrl": "images/weighted_pull_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19464,6 +19548,48 @@
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
     "sourceOrigin": "curated:nsca_acsm"
+  },
+  {
+    "id": "weighted_pull_up_copy",
+    "name": "Weighted Neutral-Grip Pull-Up",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "BICEPS",
+      "CORE"
+    ],
+    "equipment": "BODYWEIGHT",
+    "movementPattern": "VERTICAL_PULL",
+    "targetRegions": [
+      "LATS",
+      "TRAPS",
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "instructions": [
+      "Suspend weight from a dip belt or hold a dumbbell between feet, keep core tight, and pull cleanly to bar."
+    ],
+    "startImageUrl": "images/weighted_neutral_grip_pull_up_start.jpg",
+    "endImageUrl": "images/weighted_neutral_grip_pull_up_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Weighted Pull-Up (Copy)"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "OverheadImpingementArc",
+      "HighGripWristExtensorTorque"
+    ],
+    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BACK"
+    ]
   },
   {
     "id": "weighted_chin_up",
@@ -19483,8 +19609,8 @@
     "instructions": [
       "Add dip-belt load with an underhand grip, pull chin clearly over bar, and lower under full eccentric control."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/weighted_chin_up_start.jpg",
+    "endImageUrl": "images/weighted_chin_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19592,8 +19718,8 @@
     "instructions": [
       "Hang with straight arms and pull shoulder blades smoothly down and together without bending elbows."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/scapular_pull_up_start.jpg",
+    "endImageUrl": "images/scapular_pull_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19628,8 +19754,8 @@
     "instructions": [
       "Hold chin steadily above the pull-up bar with shoulders packed down and lats tightly engaged."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/flexed_arm_hang_start.jpg",
+    "endImageUrl": "images/flexed_arm_hang_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -19663,8 +19789,8 @@
     "instructions": [
       "Hang securely from one hand with active scapular depression and square hips for unilateral grip endurance."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_dead_hang_start.jpg",
+    "endImageUrl": "images/single_arm_dead_hang_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -28875,8 +29001,8 @@
     "instructions": [
       "Hang actively from a pull-up bar, press bar down with lats, and curl toes cleanly up to touch the bar."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/hanging_toes_to_bar_start.jpg",
+    "endImageUrl": "images/hanging_toes_to_bar_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28911,8 +29037,8 @@
     "instructions": [
       "Hang dead-still and curl both knees alternately toward your left and right elbows."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/hanging_oblique_knee_raise_start.jpg",
+    "endImageUrl": "images/hanging_oblique_knee_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28950,8 +29076,8 @@
     "instructions": [
       "Hang from a bar with active shoulders and hold straight legs strictly horizontal at 90 degrees."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/hanging_l_sit_hold_start.jpg",
+    "endImageUrl": "images/hanging_l_sit_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -29090,8 +29216,8 @@
     "instructions": [
       "Lie head-up on an incline bench gripping top edge and curl hips smoothly off the pad toward chest."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/incline_bench_reverse_crunch_start.jpg",
+    "endImageUrl": "images/incline_bench_reverse_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29329,8 +29455,8 @@
     "instructions": [
       "Hold a high or forearm side plank while abducting the top leg and reaching top arm straight up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/star_side_plank_hold_start.jpg",
+    "endImageUrl": "images/star_side_plank_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -29361,8 +29487,8 @@
     "instructions": [
       "Lie supine with knees bent and curl torso smoothly upright without jerking neck."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_sit_up_start.jpg",
+    "endImageUrl": "images/bodyweight_sit_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
