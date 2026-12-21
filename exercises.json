@@ -2455,8 +2455,8 @@
     "instructions": [
       "Hold wide athletic hinge stance and alternate crisp rows from the floor."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_single_arm_row_start.jpg",
+    "endImageUrl": "images/kb_single_arm_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2476,7 +2476,7 @@
   },
   {
     "id": "back_extension",
-    "name": "Machine / Bodyweight Back Extension",
+    "name": "45-Degree Bodyweight Back Extension",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
       "GLUTES",
@@ -2492,8 +2492,8 @@
     "instructions": [
       "Hinge at hip pad and extend to neutral spine alignment without over-arching."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/back_extension_start.jpg",
+    "endImageUrl": "images/back_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2501,7 +2501,10 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Machine / Bodyweight Back Extension",
+      "45 Degree Bodyweight Back Extension"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "LumbarExtensionEndRange"
@@ -3000,38 +3003,6 @@
     "isUnilateral": false,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
-    ],
-    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
-  },
-  {
-    "id": "bayesian_cable_curl",
-    "name": "Single-Arm Behind-Back Cable Curl",
-    "primaryMuscle": "BICEPS",
-    "secondaryMuscles": [],
-    "equipment": "CABLE",
-    "movementPattern": "ISOLATION_CURL",
-    "targetRegions": [
-      "BICEPS"
-    ],
-    "instructions": [
-      "Step forward of low pulley so elbow stays behind torso for maximal biceps long-head stretch."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [
-      "Behind-Back Single-Arm Cable Curl"
-    ],
-    "isUnilateral": true,
-    "mechanicalVectors": [
-      "NeutralUnloadedStabilization"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
@@ -4867,6 +4838,41 @@
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
+  },
+  {
+    "id": "cable_high_pulley_curl_copy",
+    "name": "Single-Arm Cable Bicep High Pulley Curl",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [],
+    "equipment": "CABLE",
+    "movementPattern": "ISOLATION_CURL",
+    "targetRegions": [
+      "BICEPS"
+    ],
+    "instructions": [
+      "Stand centered between high pulleys and curl fist toward ears with elbow high."
+    ],
+    "startImageUrl": null,
+    "endImageUrl": null,
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Cable Double-Bicep High Pulley Curl (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
   },
   {
     "id": "barbell_reverse_wrist_curl",
@@ -8736,8 +8742,8 @@
     "instructions": [
       "Lean back in a straight body line gripping handles and pull chest smoothly to hands while retracting scapulae."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/trx_row_start.jpg",
+    "endImageUrl": "images/trx_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15128,8 +15134,8 @@
     "instructions": [
       "Set a preacher bench facing a low pulley with an EZ-bar or straight bar and curl under constant cable tension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_cable_preacher_curl_bilateral_start.jpg",
+    "endImageUrl": "images/sc_cable_preacher_curl_bilateral_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20224,8 +20230,8 @@
     "instructions": [
       "Kneel on one knee facing a high pulley, brace ribs down, and drive working elbow straight to hip."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_half_kneeling_single_arm_lat_pulldown_start.jpg",
+    "endImageUrl": "images/cable_half_kneeling_single_arm_lat_pulldown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20863,8 +20869,8 @@
     "instructions": [
       "Rest one hand on a bench and row a heavy kettlebell with the opposite arm through full scapular glide."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_supported_single_arm_row_start.jpg",
+    "endImageUrl": "images/kettlebell_supported_single_arm_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23271,7 +23277,7 @@
   },
   {
     "id": "kettlebell_hammer_curl",
-    "name": "Kettlebell Hammer Curl",
+    "name": "Kettlebell Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
     "equipment": "KETTLEBELL",
@@ -23283,8 +23289,8 @@
     "instructions": [
       "Hold kettlebells by the side horns with neutral wrists and curl cleanly to shoulders."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_hammer_curl_start.jpg",
+    "endImageUrl": "images/kettlebell_hammer_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23292,13 +23298,18 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Kettlebell Hammer Curl"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
   },
   {
     "id": "suspension_bicep_curl",
