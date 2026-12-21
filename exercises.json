@@ -92,8 +92,8 @@
       "Maintain a soft 15-degree bend in the elbows throughout the arc.",
       "Sweep hands together in front of the sternum and squeeze pecs for 1 second."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_chest_fly_start.jpg",
+    "endImageUrl": "images/cable_chest_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -452,7 +452,7 @@
   },
   {
     "id": "cable_face_pull",
-    "name": "Cable Face Pull",
+    "name": "Standing Cable Face Pull",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
       "BACK"
@@ -477,7 +477,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Cable Face Pull"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -504,8 +506,8 @@
       "Press dumbbells overhead smoothly without hyperextending lower back.",
       "Lower dumbbells to ear level under control."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/seated_dumbbell_press_start.jpg",
+    "endImageUrl": "images/seated_dumbbell_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -672,8 +674,8 @@
       "Keep elbows locked beside ribs and curl cleanly to peak flexion.",
       "Resist the cable pull all the way down."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_bicep_curl_start.jpg",
+    "endImageUrl": "images/cable_bicep_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2051,8 +2053,8 @@
     "instructions": [
       "Keep shoulders square and pull D-handle toward hip with zero torso twist."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_cable_row_start.jpg",
+    "endImageUrl": "images/single_arm_cable_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2516,8 +2518,8 @@
     "instructions": [
       "Start palms facing chest and rotate smoothly outward while pressing overhead."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/arnold_dumbbell_press_start.jpg",
+    "endImageUrl": "images/arnold_dumbbell_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2847,8 +2849,8 @@
     "instructions": [
       "Position preacher bench facing low pulley and curl single D-handle smoothly under constant tension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_single_arm_preacher_curl_start.jpg",
+    "endImageUrl": "images/cable_single_arm_preacher_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2943,8 +2945,8 @@
     "instructions": [
       "Hold rope neutral-grip from low pulley and curl thumbs toward shoulders."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_rope_hammer_curl_start.jpg",
+    "endImageUrl": "images/cable_rope_hammer_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4367,8 +4369,8 @@
     "instructions": [
       "Brace feet firmly and press dual cable handles forward in a converging arc."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_seated_chest_press_start.jpg",
+    "endImageUrl": "images/cable_seated_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -7652,8 +7654,8 @@
     "instructions": [
       "Take a staggered stance with cables at chest height, brace your core, and press smoothly forward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_standing_chest_press_start.jpg",
+    "endImageUrl": "images/cable_standing_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8795,7 +8797,7 @@
       "Pull dumbbells upward close to torso leading with elbows to shoulder height and lower smoothly."
     ],
     "startImageUrl": "images/dumbbell_upright_row_start.jpg",
-    "endImageUrl": null,
+    "endImageUrl": "images/dumbbell_upright_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8927,8 +8929,8 @@
     "instructions": [
       "Lie chest-down on a 30-degree incline bench and lift light dumbbells into a Y shape with thumbs up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_y_raise_start.jpg",
+    "endImageUrl": "images/dumbbell_y_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9354,8 +9356,8 @@
     "instructions": [
       "Stand tall holding a low-pulley D-handle and curl cleanly with constant cable tension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_single_arm_curl_start.jpg",
+    "endImageUrl": "images/cable_single_arm_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9519,8 +9521,8 @@
     "instructions": [
       "Hold one dumbbell overhead with both hands, keep elbows pointing forward, lower behind head, and extend cleanly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_overhead_tricep_extension_start.jpg",
+    "endImageUrl": "images/dumbbell_overhead_tricep_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -18334,8 +18336,8 @@
     "instructions": [
       "Place an upright bench between mid-height pulleys to stabilize torso and sweep handles together smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/seated_cable_chest_fly_start.jpg",
+    "endImageUrl": "images/seated_cable_chest_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21317,8 +21319,8 @@
     "instructions": [
       "Stand tall with braced obliques and press one dumbbell straight overhead without leaning laterally."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_single_arm_standing_press_start.jpg",
+    "endImageUrl": "images/dumbbell_single_arm_standing_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21339,7 +21341,7 @@
   },
   {
     "id": "dumbbell_neutral_grip_shoulder_press",
-    "name": "Dumbbell Neutral-Grip Shoulder Press",
+    "name": "Seated Dumbbell Neutral-Grip Shoulder Press",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
       "TRICEPS"
@@ -21363,7 +21365,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Neutral-Grip Shoulder Press"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -21461,8 +21465,8 @@
     "instructions": [
       "Sit tall on a bench to remove lower-body english and sweep dumbbells out in the scapular plane to shoulder height."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/seated_dumbbell_lateral_raise_start.jpg",
+    "endImageUrl": "images/seated_dumbbell_lateral_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22864,8 +22868,8 @@
     "instructions": [
       "Attach straight bar to low pulley, lock elbows beside ribs, and curl smoothly under constant resistance."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_straight_bar_bicep_curl_start.jpg",
+    "endImageUrl": "images/cable_straight_bar_bicep_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23572,8 +23576,8 @@
     "instructions": [
       "Lie on a 30-degree incline holding dumbbells palms-in, lower past ears, and extend straight up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_incline_skullcrusher_start.jpg",
+    "endImageUrl": "images/dumbbell_incline_skullcrusher_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23636,8 +23640,8 @@
     "instructions": [
       "Stand tall with ribs down, lower one dumbbell behind neck keeping elbow pointed up, and extend fully."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_standing_single_arm_overhead_extension_start.jpg",
+    "endImageUrl": "images/dumbbell_standing_single_arm_overhead_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23703,8 +23707,8 @@
     "instructions": [
       "Keep dumbbells tucked close along ribs palms-in on a flat bench and press straight up through triceps."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_close_grip_neutral_press_start.jpg",
+    "endImageUrl": "images/dumbbell_close_grip_neutral_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
