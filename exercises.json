@@ -3524,8 +3524,8 @@
     "instructions": [
       "Step forward smoothly, tap rear knee lightly, and drive through front heel."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/walking_dumbbell_lunge_start.jpg",
+    "endImageUrl": "images/walking_dumbbell_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3534,12 +3534,15 @@
     "isStretch": false,
     "isYoga": false,
     "aliases": [],
-    "isUnilateral": true,
+    "isUnilateral": false,
     "mechanicalVectors": [
       "DeepPatellofemoralShear"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
+    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt",
+    "primaryMuscles": [
+      "QUADS"
+    ]
   },
   {
     "id": "single_leg_bodyweight_pistol",
@@ -9961,8 +9964,8 @@
     "instructions": [
       "Step forward cleanly, lower back knee softly toward floor keeping front shin tall, and push back to standing."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_lunge_start.jpg",
+    "endImageUrl": "images/bodyweight_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9996,8 +9999,8 @@
     "instructions": [
       "Step one foot straight backward into a controlled lunge, keep front knee stacked over ankle, and drive through front heel."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_reverse_lunge_start.jpg",
+    "endImageUrl": "images/bodyweight_reverse_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10241,8 +10244,8 @@
     "instructions": [
       "Step wide laterally keeping trailing leg straight, sit hips back over lead heel, and push back to center."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_lateral_lunge_start.jpg",
+    "endImageUrl": "images/dumbbell_lateral_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10276,8 +10279,8 @@
     "instructions": [
       "Step wide to one side, sit hips back while keeping opposite leg extended, and drive powerfully back upright."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_lateral_lunge_start.jpg",
+    "endImageUrl": "images/bodyweight_lateral_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10312,8 +10315,8 @@
     "instructions": [
       "Rest barbell across upper traps, stride forward smoothly alternating legs while maintaining upright torso."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_walking_lunge_start.jpg",
+    "endImageUrl": "images/barbell_walking_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10322,13 +10325,16 @@
     "isStretch": false,
     "isYoga": false,
     "aliases": [],
-    "isUnilateral": true,
+    "isUnilateral": false,
     "mechanicalVectors": [
       "AxialCompression",
       "DeepPatellofemoralShear"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
+    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt",
+    "primaryMuscles": [
+      "QUADS"
+    ]
   },
   {
     "id": "barbell_split_squat",
@@ -10672,8 +10678,8 @@
     "instructions": [
       "Lean forward at 45 degrees with braced core and drive powerful piston-like strides through balls of feet."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sled_push_start.jpg",
+    "endImageUrl": "images/sled_push_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10710,8 +10716,8 @@
     "instructions": [
       "Sit back into an athletic quarter-squat and walk backward smoothly driving through each quad and heel."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sled_pull_start.jpg",
+    "endImageUrl": "images/sled_pull_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14227,8 +14233,8 @@
     "instructions": [
       "Set bar across upper back, step one leg backward into a controlled lunge until back knee hovers above the floor, and drive up through the front heel."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_reverse_lunge_start.jpg",
+    "endImageUrl": "images/smith_reverse_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14542,8 +14548,8 @@
     "instructions": [
       "Step one foot diagonally behind your lead leg while keeping hips squared forward, lower smoothly, and push through the front heel."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_curtsy_lunge_start.jpg",
+    "endImageUrl": "images/dumbbell_curtsy_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15554,8 +15560,8 @@
     "instructions": [
       "Push or drag a lightly to moderately loaded sled over repeated conditioning bouts with steady breathing and crisp footwork."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cardio_sled_pull_drag_start.jpg",
+    "endImageUrl": "images/cardio_sled_pull_drag_end.jpg",
     "defaultRestSeconds": 30,
     "trackingType": "CARDIO",
     "isMobilityPt": false,
@@ -21360,7 +21366,7 @@
   },
   {
     "id": "sled_hand_over_hand_rope_pull",
-    "name": "Sled Hand-Over-Hand Rope Pull",
+    "name": "Seated Sled Hand-Over-Hand Rope Pull",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
       "BICEPS",
@@ -21376,10 +21382,10 @@
       "FOREARMS"
     ],
     "instructions": [
-      "Sit or drop into a wide athletic stance and pull a weighted sled hand-over-hand with crisp lat strokes."
+      "Sit and pull a weighted sled hand-over-hand with crisp lat strokes."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sled_hand_over_hand_rope_pull_start.jpg",
+    "endImageUrl": "images/sled_hand_over_hand_rope_pull_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21387,13 +21393,60 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Sled Hand-Over-Hand Rope Pull"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "BACK"
+    ]
+  },
+  {
+    "id": "sled_hand_over_hand_rope_pull_copy",
+    "name": "Standing Sled Hand-Over-Hand Rope Pull",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "BICEPS",
+      "CORE",
+      "QUADS"
+    ],
+    "equipment": "SLED",
+    "movementPattern": "HORIZONTAL_PULL",
+    "targetRegions": [
+      "LATS",
+      "TRAPS",
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "instructions": [
+      "Squat into a wide athletic stance and pull a weighted sled hand-over-hand with crisp lat strokes."
+    ],
+    "startImageUrl": "images/sled_hand_over_hand_rope_pull_copy_start.jpg",
+    "endImageUrl": "images/sled_hand_over_hand_rope_pull_copy_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Sled Hand-Over-Hand Rope Pull (Copy)"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "HighGripWristExtensorTorque"
+    ],
+    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BACK"
+    ]
   },
   {
     "id": "seated_barbell_overhead_press",
@@ -24602,9 +24655,8 @@
   {
     "id": "barbell_curtsy_lunge",
     "name": "Barbell Curtsy Lunge",
-    "primaryMuscle": "QUADS",
+    "primaryMuscle": "GLUTES",
     "secondaryMuscles": [
-      "GLUTES",
       "HAMSTRINGS"
     ],
     "equipment": "BARBELL",
@@ -24617,8 +24669,8 @@
     "instructions": [
       "Step one foot diagonally behind the stance leg while keeping pelvis square and front knee aligned over toes."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_curtsy_lunge_start.jpg",
+    "endImageUrl": "images/barbell_curtsy_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24633,7 +24685,11 @@
       "DeepPatellofemoralShear"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "GLUTES",
+      "QUADS"
+    ]
   },
   {
     "id": "barbell_step_up",
@@ -24689,8 +24745,8 @@
     "instructions": [
       "Take a wide side step with barbell on upper traps, sit into lead hip keeping trail leg straight, and return."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_lateral_lunge_start.jpg",
+    "endImageUrl": "images/barbell_lateral_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25574,8 +25630,8 @@
     "instructions": [
       "Face a low pulley holding handle in goblet or ipsilateral grip and step cleanly back into a lunge."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_reverse_lunge_start.jpg",
+    "endImageUrl": "images/cable_reverse_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25674,8 +25730,8 @@
     "instructions": [
       "Hold kettlebell tight by horns at sternum and step cleanly back into a smooth lunge."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_goblet_reverse_lunge_start.jpg",
+    "endImageUrl": "images/kettlebell_goblet_reverse_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25907,7 +25963,7 @@
   },
   {
     "id": "bodyweight_alternating_jump_lunge",
-    "name": "Bodyweight Alternating Jump Lunge",
+    "name": "Bodyweight Jump Lunge",
     "primaryMuscle": "QUADS",
     "secondaryMuscles": [
       "GLUTES",
@@ -25923,8 +25979,8 @@
     "instructions": [
       "Drive explosively out of a split lunge to switch legs cleanly in midair, absorbing landing smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_alternating_jump_lunge_start.jpg",
+    "endImageUrl": "images/bodyweight_alternating_jump_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25932,7 +25988,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Bodyweight Alternating Jump Lunge"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
@@ -25940,7 +25998,10 @@
       "HighAchillesTensileImpact"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "QUADS"
+    ]
   },
   {
     "id": "bodyweight_broad_jump",
@@ -27742,8 +27803,8 @@
     "instructions": [
       "Step diagonally behind stance leg under Smith rails keeping hips square and front knee steady."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_machine_curtsy_lunge_start.jpg",
+    "endImageUrl": "images/smith_machine_curtsy_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27778,8 +27839,8 @@
     "instructions": [
       "Hold kettlebell goblet-style at chest and step smoothly behind the stance leg to load outer glute."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_curtsy_lunge_start.jpg",
+    "endImageUrl": "images/kettlebell_curtsy_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27949,8 +28010,8 @@
     "instructions": [
       "Step cleanly behind and across the stance leg keeping hips facing forward and drive through front glute."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_curtsy_lunge_start.jpg",
+    "endImageUrl": "images/bodyweight_curtsy_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -35157,7 +35218,7 @@
       "GLUTES",
       "CALVES"
     ],
-    "equipment": "SLED",
+    "equipment": "BODYWEIGHT",
     "movementPattern": "SQUAT",
     "targetRegions": [
       "QUADS",
@@ -35167,8 +35228,8 @@
     "instructions": [
       "Walk smoothly backward dragging a light sled or pushing an unpowered treadmill belt to pump blood and load the knee with minimal patellar shear."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/pt_standing_backward_walking_retro_sled_treadmill_dead_mill_start.jpg",
+    "endImageUrl": "images/pt_standing_backward_walking_retro_sled_treadmill_dead_mill_end.jpg",
     "defaultRestSeconds": 60,
     "trackingType": "TIME",
     "isMobilityPt": true,
