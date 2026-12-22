@@ -1670,8 +1670,8 @@
     "instructions": [
       "Align bench so bar touches mid-chest smoothly along the fixed Smith track."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_flat_bench_press_start.jpg",
+    "endImageUrl": "images/smith_flat_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1705,8 +1705,8 @@
     "instructions": [
       "Lower bar slowly to upper chest on a 30-degree incline and drive upward smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_incline_bench_press_start.jpg",
+    "endImageUrl": "images/smith_incline_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2243,8 +2243,8 @@
     "instructions": [
       "Hinge smoothly over bar and pull straight up along Smith rails to lower ribs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_bent_row_start.jpg",
+    "endImageUrl": "images/smith_bent_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2529,8 +2529,8 @@
     "instructions": [
       "Lower bar smoothly to chin height and drive straight up along the Smith guides."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_overhead_press_start.jpg",
+    "endImageUrl": "images/smith_overhead_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3348,8 +3348,8 @@
     "instructions": [
       "Set feet slightly ahead of bar line for deep upright quad-focused squats."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_machine_squat_start.jpg",
+    "endImageUrl": "images/smith_machine_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3686,8 +3686,8 @@
     "instructions": [
       "Push hips straight back keeping Smith bar skimming shins until deep hamstring tension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_rdl_start.jpg",
+    "endImageUrl": "images/smith_rdl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3794,8 +3794,8 @@
     "instructions": [
       "Brace upper back on bench, tuck chin, and lock hips up into full glute squeeze."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_hip_thrust_start.jpg",
+    "endImageUrl": "images/smith_hip_thrust_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5016,8 +5016,8 @@
     "instructions": [
       "Set split stance squarely under Smith bar and drop back knee vertically toward floor."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_split_squat_start.jpg",
+    "endImageUrl": "images/smith_split_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8311,8 +8311,8 @@
     "instructions": [
       "Use a single D-handle on a high pulley, lean slightly away, and drive your elbow cleanly down to your side."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_lat_pulldown_start.jpg",
+    "endImageUrl": "images/single_arm_lat_pulldown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -12187,8 +12187,8 @@
     "instructions": [
       "Reach ball tall overhead on toes, then drive powerfully down into the floor using lats and abs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/medicine_ball_slam_start.jpg",
+    "endImageUrl": "images/medicine_ball_slam_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -12218,8 +12218,8 @@
     "instructions": [
       "Hold medicine ball close to chest in a braced seated lean and rotate torso cleanly from side to side."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/medicine_ball_russian_twist_start.jpg",
+    "endImageUrl": "images/medicine_ball_russian_twist_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14263,8 +14263,8 @@
     "instructions": [
       "Align decline bench so the Smith bar tracks to the lower chest line, control the descent, and press smoothly to lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_decline_bench_press_start.jpg",
+    "endImageUrl": "images/smith_decline_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14364,8 +14364,8 @@
     "instructions": [
       "Take a shoulder-width overhand grip on the Smith bar and lead upward with elbows to mid-chest height without shrugging."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_upright_row_start.jpg",
+    "endImageUrl": "images/smith_upright_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19351,8 +19351,8 @@
     "instructions": [
       "Hold med ball at sternum in an athletic stance and explosively punch forward into a sturdy wall or partner."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/medicine_ball_chest_pass_start.jpg",
+    "endImageUrl": "images/medicine_ball_chest_pass_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19388,8 +19388,8 @@
     "instructions": [
       "Place one hand on a firm medicine ball and the other on the floor, lower smoothly, and press back up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/medicine_ball_single_hand_offset_push_up_start.jpg",
+    "endImageUrl": "images/medicine_ball_single_hand_offset_push_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20798,8 +20798,8 @@
     "instructions": [
       "Set Smith bar at waist height, hang underneath with straight body, and row sternum to bar."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_machine_inverted_row_start.jpg",
+    "endImageUrl": "images/smith_machine_inverted_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22363,8 +22363,8 @@
     "instructions": [
       "Brace glutes and abs standing under the Smith bar and press cleanly from clavicle to lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_machine_standing_overhead_press_start.jpg",
+    "endImageUrl": "images/smith_machine_standing_overhead_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25434,8 +25434,8 @@
     "instructions": [
       "Cross arms or clean-grip the Smith bar across front delts with feet slightly forward for upright quad squats."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_machine_front_squat_start.jpg",
+    "endImageUrl": "images/smith_machine_front_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26206,8 +26206,8 @@
     "instructions": [
       "Hold med ball at sternum, squat smoothly to parallel, and explode upward pressing ball overhead."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/medicine_ball_squat_to_press_start.jpg",
+    "endImageUrl": "images/medicine_ball_squat_to_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27672,8 +27672,8 @@
     "instructions": [
       "Position padded Smith bar across hips on a bench and thrust strictly through one planted foot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_machine_single_leg_hip_thrust_start.jpg",
+    "endImageUrl": "images/smith_machine_single_leg_hip_thrust_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27707,8 +27707,8 @@
     "instructions": [
       "Lie flat on the floor beneath the Smith bar with a pad over hips and drive straight to full extension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_machine_glute_bridge_start.jpg",
+    "endImageUrl": "images/smith_machine_glute_bridge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30010,8 +30010,8 @@
     "instructions": [
       "Stand sideways to a concrete wall, load back hip, and whip med ball explosively into wall via torso rotation."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/medicine_ball_rotational_wall_throw_start.jpg",
+    "endImageUrl": "images/medicine_ball_rotational_wall_throw_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -36981,8 +36981,8 @@
     "instructions": [
       "Hold a medicine ball at chest height facing a sturdy wall, drop into a full squat with upright torso, and drive explosively upward to toss the ball to a high wall target, catching smoothly into the next rep."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/medicine_ball_wall_ball_shot_start.jpg",
+    "endImageUrl": "images/medicine_ball_wall_ball_shot_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
