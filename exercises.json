@@ -2418,8 +2418,8 @@
     "instructions": [
       "Elevate shoulders straight toward ears, pause 1 second at top, and lower smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_shrug_start.jpg",
+    "endImageUrl": "images/barbell_shrug_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20054,8 +20054,8 @@
     "instructions": [
       "Stand centered inside a hex bar with neutral handles and elevate shoulders straight toward ears."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/trap_bar_shrug_start.jpg",
+    "endImageUrl": "images/trap_bar_shrug_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20092,8 +20092,8 @@
     "instructions": [
       "Stand alongside a landmine bar, brace free hand on knee, and row sleeve cleanly toward hip pocket."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/landmine_single_arm_row_start.jpg",
+    "endImageUrl": "images/landmine_single_arm_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22980,8 +22980,8 @@
     "instructions": [
       "Hold barbell palms-down at shoulder width and curl cleanly to train brachioradialis and wrist extensors."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_reverse_grip_curl_start.jpg",
+    "endImageUrl": "images/barbell_reverse_grip_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
