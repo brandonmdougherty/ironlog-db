@@ -3021,8 +3021,8 @@
     "instructions": [
       "Align elbows with machine pivot and curl smoothly without shrugging."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_bicep_curl_start.jpg",
+    "endImageUrl": "images/machine_bicep_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4194,8 +4194,8 @@
     "instructions": [
       "Focus on flexing ribs toward pelvis rather than pulling with arms."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_ab_crunch_start.jpg",
+    "endImageUrl": "images/machine_ab_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8173,8 +8173,8 @@
     "instructions": [
       "Stand perpendicular to a landmine bar, brace free hand on front thigh, and row the sleeve back toward your hip."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_meadows_row_start.jpg",
+    "endImageUrl": "images/barbell_meadows_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9356,8 +9356,8 @@
     "instructions": [
       "Align elbows with machine pivot, squeeze biceps smoothly to top, and control the full eccentric."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_preacher_curl_start.jpg",
+    "endImageUrl": "images/machine_preacher_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14579,8 +14579,8 @@
     "instructions": [
       "Lock lower body snugly against the pads and rotate smoothly through your obliques and ribcage without jerking."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/seated_torso_rotation_machine_start.jpg",
+    "endImageUrl": "images/seated_torso_rotation_machine_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20559,8 +20559,8 @@
     "instructions": [
       "Lock thighs under pads and pull independent lever arms down and back toward lower ribs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/plate_loaded_iso_lateral_high_row_start.jpg",
+    "endImageUrl": "images/plate_loaded_iso_lateral_high_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20575,6 +20575,46 @@
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "curated:nsca_acsm"
+  },
+  {
+    "id": "plate_loaded_iso_lateral_high_row_copy",
+    "name": "Single-Arm Plate-Loaded Iso-Lateral High Row",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "BICEPS",
+      "SHOULDERS"
+    ],
+    "equipment": "MACHINE",
+    "movementPattern": "VERTICAL_PULL",
+    "targetRegions": [
+      "LATS",
+      "TRAPS",
+      "BICEPS"
+    ],
+    "instructions": [
+      "Lock thighs under pads and pull only single lever arm down and back toward lower ribs."
+    ],
+    "startImageUrl": "images/single_arm_plate_loaded_iso_lateral_high_row_start.jpg",
+    "endImageUrl": "images/single_arm_plate_loaded_iso_lateral_high_row_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Plate-Loaded Iso-Lateral High Row (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "OverheadImpingementArc"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BACK"
+    ]
   },
   {
     "id": "plate_loaded_iso_lateral_low_row",
@@ -20595,8 +20635,8 @@
     "instructions": [
       "Brace chest solidly on pad and drive handles straight back to hip level squeezing lats."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/plate_loaded_iso_lateral_low_row_start.jpg",
+    "endImageUrl": "images/plate_loaded_iso_lateral_low_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20631,8 +20671,8 @@
     "instructions": [
       "Brace chest firmly against pad and row one lever arm at a time with full scapular protraction and retraction."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_chest_supported_machine_row_start.jpg",
+    "endImageUrl": "images/single_arm_chest_supported_machine_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20699,8 +20739,8 @@
     "instructions": [
       "Grip neutral handles on a standing shrug or calf machine and elevate traps cleanly without neck jutting."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_standing_shrug_start.jpg",
+    "endImageUrl": "images/machine_standing_shrug_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20734,8 +20774,8 @@
     "instructions": [
       "Use wide pronated handles on a chest-supported row machine to target rhomboids and rear deltoids."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_upper_back_wide_row_start.jpg",
+    "endImageUrl": "images/machine_upper_back_wide_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20767,8 +20807,8 @@
     "instructions": [
       "Pull one independent pulldown arm cleanly to shoulder level while keeping ribcage quiet."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_machine_lat_pulldown_start.jpg",
+    "endImageUrl": "images/single_arm_machine_lat_pulldown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23280,8 +23320,8 @@
     "instructions": [
       "Perform one arm at a time on a preacher curl machine aligning elbow strictly with the machine cam."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_machine_preacher_curl_start.jpg",
+    "endImageUrl": "images/single_arm_machine_preacher_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23311,8 +23351,8 @@
     "instructions": [
       "Isolate each bicep independently on a seated curl machine controlling a slow 2-second lowering phase."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_machine_bicep_curl_start.jpg",
+    "endImageUrl": "images/single_arm_machine_bicep_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
