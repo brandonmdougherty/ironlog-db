@@ -286,8 +286,8 @@
       "Initiate by depressing shoulder blades, then pull bar to upper chest.",
       "Control the return upward to a full lat stretch."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/lat_pulldown_start.jpg",
+    "endImageUrl": "images/lat_pulldown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2059,8 +2059,8 @@
     "instructions": [
       "Use shoulder-width underhand grip to load lower lats and biceps smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/reverse_grip_lat_pulldown_start.jpg",
+    "endImageUrl": "images/reverse_grip_lat_pulldown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4602,8 +4602,8 @@
     "instructions": [
       "Hold heavy dumbbells at sides, shrug traps upward without rolling shoulders, and pause 1s."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_shrug_start.jpg",
+    "endImageUrl": "images/dumbbell_shrug_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4825,8 +4825,8 @@
     "instructions": [
       "Stand centered between high pulleys and curl fists toward ears with elbows high."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_high_pulley_curl_start.jpg",
+    "endImageUrl": "images/cable_high_pulley_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4855,8 +4855,8 @@
     "instructions": [
       "Stand centered between high pulleys and curl fist toward ears with elbow high."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_high_pulley_curl_copy_start.jpg",
+    "endImageUrl": "images/cable_high_pulley_curl_copy_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8640,8 +8640,8 @@
     "instructions": [
       "Anchor band overhead, kneel or sit tall, and pull elbows down toward ribs with a 1-second lat squeeze."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_lat_pulldown_start.jpg",
+    "endImageUrl": "images/band_lat_pulldown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8676,8 +8676,8 @@
     "instructions": [
       "Loop band around feet or low anchor, sit tall, and row handles to lower ribs squeezing mid-back."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_seated_row_start.jpg",
+    "endImageUrl": "images/band_seated_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8709,8 +8709,8 @@
     "instructions": [
       "Anchor band at eye height, pull toward forehead while rotating thumbs backward into external rotation."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_face_pull_start.jpg",
+    "endImageUrl": "images/band_face_pull_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14301,8 +14301,8 @@
     "instructions": [
       "Stand tall holding the Smith bar at thigh level, elevate shoulders straight toward your ears, pause 1 second at top, and lower slowly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_shrug_start.jpg",
+    "endImageUrl": "images/smith_shrug_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20307,8 +20307,8 @@
     "instructions": [
       "Set pulley high in a half-kneeling stance and pull handle along the lower-lat fiber line toward hip."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_high_to_low_single_arm_row_start.jpg",
+    "endImageUrl": "images/cable_high_to_low_single_arm_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20416,8 +20416,8 @@
     "instructions": [
       "Kneel with inside leg forward facing a mid pulley, keep pelvis square, and row smoothly to hip."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_half_kneeling_single_arm_row_start.jpg",
+    "endImageUrl": "images/cable_half_kneeling_single_arm_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20522,8 +20522,8 @@
     "instructions": [
       "Use a single handle on a high pulley and arc straight arm cleanly from overhead to thigh."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_single_arm_straight_arm_pulldown_start.jpg",
+    "endImageUrl": "images/cable_single_arm_straight_arm_pulldown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21066,8 +21066,8 @@
     "instructions": [
       "Hold a single suspension handle with squared shoulders, brace core against twist, and pull chest to hand."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_single_arm_row_start.jpg",
+    "endImageUrl": "images/suspension_single_arm_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21176,8 +21176,8 @@
     "instructions": [
       "Stand on a heavy loop band in a 45-degree hinge and row hands firmly toward lower ribs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_bent_over_row_start.jpg",
+    "endImageUrl": "images/resistance_band_bent_over_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21248,8 +21248,8 @@
     "instructions": [
       "Anchor band high overhead, hinge slightly, and sweep straight arms down to thighs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_straight_arm_pulldown_start.jpg",
+    "endImageUrl": "images/resistance_band_straight_arm_pulldown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21283,8 +21283,8 @@
     "instructions": [
       "Pull band anchored at chest height toward collarbones with high elbows to load upper back."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_high_row_start.jpg",
+    "endImageUrl": "images/resistance_band_high_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21387,8 +21387,8 @@
     "instructions": [
       "Hook one ankle under the pad while resting the free leg back and hinge smoothly for unilateral posterior-chain work."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_45_degree_back_extension_start.jpg",
+    "endImageUrl": "images/single_leg_45_degree_back_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23227,8 +23227,8 @@
     "instructions": [
       "Hold a single rope end or neutral D-handle at a low pulley and curl thumb smoothly toward shoulder."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_single_arm_hammer_curl_start.jpg",
+    "endImageUrl": "images/cable_single_arm_hammer_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
