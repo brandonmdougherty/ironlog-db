@@ -3764,8 +3764,8 @@
     "instructions": [
       "Hinge hips crisply and snap glutes forward to float kettlebell to chest height."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_swing_start.jpg",
+    "endImageUrl": "images/kb_swing_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3779,7 +3779,10 @@
       "HighGripWristExtensorTorque"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
+    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt",
+    "primaryMuscles": [
+      "HAMSTRINGS"
+    ]
   },
   {
     "id": "smith_hip_thrust",
@@ -9143,7 +9146,7 @@
   },
   {
     "id": "kb_clean_and_press",
-    "name": "Kettlebell Clean and Press",
+    "name": "Single-Arm Kettlebell Clean and Press",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
       "HAMSTRINGS",
@@ -9163,8 +9166,8 @@
     "instructions": [
       "Snap hips to clean the kettlebell smoothly into the rack position, brace core, and press overhead."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_clean_and_press_start.jpg",
+    "endImageUrl": "images/kb_clean_and_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9172,14 +9175,64 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Kettlebell Clean and Press"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc",
       "HighGripWristExtensorTorque"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
+    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt",
+    "primaryMuscles": [
+      "SHOULDERS"
+    ]
+  },
+  {
+    "id": "kb_clean_and_press_copy",
+    "name": "Kettlebell Clean and Press",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [
+      "HAMSTRINGS",
+      "GLUTES",
+      "TRICEPS",
+      "CORE"
+    ],
+    "equipment": "KETTLEBELL",
+    "movementPattern": "VERTICAL_PUSH",
+    "targetRegions": [
+      "ANTERIOR_DELTOIDS",
+      "LATERAL_DELTOIDS",
+      "GLUTES",
+      "HAMSTRINGS",
+      "TRICEPS"
+    ],
+    "instructions": [
+      "Snap hips to clean the kettlebells smoothly into the rack position, brace core, and press overhead."
+    ],
+    "startImageUrl": "images/kettlebell_clean_and_press_start.jpg",
+    "endImageUrl": "images/kettlebell_clean_and_press_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Kettlebell Clean and Press (Copy)"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "OverheadImpingementArc",
+      "HighGripWristExtensorTorque"
+    ],
+    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "SHOULDERS"
+    ]
   },
   {
     "id": "handstand_pushup",
@@ -12342,8 +12395,8 @@
     "instructions": [
       "Carry a single kettlebell at one side keeping shoulders level and ribs stacked over pelvis."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_suitcase_carry_start.jpg",
+    "endImageUrl": "images/kb_suitcase_carry_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -12380,8 +12433,8 @@
     "instructions": [
       "Keep eyes locked on the overhead kettlebell and transition deliberately from supine to standing and back down."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_turkish_get_up_start.jpg",
+    "endImageUrl": "images/kb_turkish_get_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -18933,8 +18986,8 @@
     "instructions": [
       "Lie flat on a bench with kettlebells resting on forearms, keep wrists stacked, and press evenly to lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_flat_bench_press_start.jpg",
+    "endImageUrl": "images/kettlebell_flat_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -18949,6 +19002,46 @@
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "curated:nsca_acsm"
+  },
+  {
+    "id": "kettlebell_flat_bench_press_copy",
+    "name": "Single-Arm Kettlebell Flat Bench Press",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "equipment": "KETTLEBELL",
+    "movementPattern": "HORIZONTAL_PUSH",
+    "targetRegions": [
+      "PECTORALS",
+      "TRICEPS",
+      "ANTERIOR_DELTOIDS"
+    ],
+    "instructions": [
+      "Lie flat on a bench with kettlebell resting on forearms, keep wrist stacked, and press evenly to lockout."
+    ],
+    "startImageUrl": "images/single_arm_kettlebell_flat_bench_press_start.jpg",
+    "endImageUrl": "images/single_arm_kettlebell_flat_bench_press_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Kettlebell Flat Bench Press (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "HorizontalAbductionCapsularShear"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CHEST"
+    ]
   },
   {
     "id": "deficit_push_up",
@@ -21037,8 +21130,8 @@
     "instructions": [
       "Place kettlebell outside one foot, brace obliques to stay perfectly square, and stand tall."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_suitcase_deadlift_start.jpg",
+    "endImageUrl": "images/kettlebell_suitcase_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22595,6 +22688,49 @@
   },
   {
     "id": "kettlebell_push_press",
+    "name": "Single-Arm Kettlebell Push Press",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [
+      "QUADS",
+      "TRICEPS",
+      "CORE"
+    ],
+    "equipment": "KETTLEBELL",
+    "movementPattern": "VERTICAL_PUSH",
+    "targetRegions": [
+      "ANTERIOR_DELTOIDS",
+      "LATERAL_DELTOIDS",
+      "QUADS",
+      "TRICEPS"
+    ],
+    "instructions": [
+      "Start with the kettlebell in the front-rack position (elbow tucked to your ribs, wrist straight, bell resting on your forearm), brace your core, and dip straight down into a shallow quarter-squat with an upright torso. Explosively extend your knees and hips to launch the weight upward, seamlessly punching your arm to a vertical overhead lockout with your bicep aligned next to your ear and your glutes squeezed tight."
+    ],
+    "startImageUrl": "images/kettlebell_push_press_start.jpg",
+    "endImageUrl": "images/kettlebell_push_press_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Kettlebell Push Press"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "AxialCompression",
+      "OverheadImpingementArc"
+    ],
+    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "SHOULDERS"
+    ]
+  },
+  {
+    "id": "kettlebell_push_press_copy",
     "name": "Kettlebell Push Press",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
@@ -22611,10 +22747,10 @@
       "TRICEPS"
     ],
     "instructions": [
-      "Dip knees briskly from the rack position and drive kettlebell overhead with crisp leg transfer."
+      "Start with the kettlebells in the front-rack position (elbow tucked to your ribs, wrist straight, bell resting on your forearm), brace your core, and dip straight down into a shallow quarter-squat with an upright torso. Explosively extend your knees and hips to launch the weight upward, seamlessly punching your arm to a vertical overhead lockout with your bicep aligned next to your ear and your glutes squeezed tight."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_push_press_copy_start.jpg",
+    "endImageUrl": "images/kettlebell_push_press_copy_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22622,14 +22758,19 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
-    "isUnilateral": true,
+    "aliases": [
+      "Kettlebell Push Press (Copy)"
+    ],
+    "isUnilateral": false,
     "mechanicalVectors": [
       "AxialCompression",
       "OverheadImpingementArc"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "SHOULDERS"
+    ]
   },
   {
     "id": "kettlebell_windmill",
@@ -25850,8 +25991,8 @@
     "instructions": [
       "Rest rear foot on a bench holding kettlebell(s) at sides or goblet-style and drive smoothly up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_bulgarian_split_squat_start.jpg",
+    "endImageUrl": "images/kettlebell_bulgarian_split_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25923,8 +26064,8 @@
     "instructions": [
       "Drop into a front-racked squat and launch upward seamlessly into a crisp overhead lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_thruster_start.jpg",
+    "endImageUrl": "images/kettlebell_thruster_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27027,8 +27168,8 @@
     "instructions": [
       "Hinge briskly keeping shoulders square and snap hips forward to float kettlebell with one arm."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_single_arm_swing_start.jpg",
+    "endImageUrl": "images/kettlebell_single_arm_swing_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
