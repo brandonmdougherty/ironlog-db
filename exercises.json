@@ -23104,8 +23104,8 @@
     "instructions": [
       "Grip barbell wider than shoulder width to bias the short head of the biceps while keeping elbows pinned."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/wide_grip_barbell_curl_start.jpg",
+    "endImageUrl": "images/wide_grip_barbell_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23120,6 +23120,43 @@
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "curated:nsca_acsm"
+  },
+  {
+    "id": "wide_grip_barbell_curl_copy",
+    "name": "Wide-Grip EZ-Bar Curl",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [],
+    "equipment": "EZ_BAR",
+    "movementPattern": "ISOLATION_CURL",
+    "targetRegions": [
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "instructions": [
+      "Grip EZ-Bar wider than shoulder width to bias the short head of the biceps while keeping elbows pinned."
+    ],
+    "startImageUrl": "images/ez_bar_wide_grip_barbell_curl_start.jpg",
+    "endImageUrl": "images/ez_bar_wide_grip_barbell_curl_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Wide-Grip Barbell Curl (Copy)",
+      "EZ-Bar Wide-Grip Barbell Curl"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
   },
   {
     "id": "close_grip_barbell_curl",
