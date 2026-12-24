@@ -9471,8 +9471,8 @@
     "instructions": [
       "Grip dumbbells palms-down and curl smoothly while keeping wrists flat and elbows pinned."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_reverse_curl_start.jpg",
+    "endImageUrl": "images/dumbbell_reverse_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23382,8 +23382,8 @@
     "instructions": [
       "Grip straight bar palms-down from a low pulley and curl cleanly for forearm and brachioradialis tension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_reverse_grip_straight_bar_curl_start.jpg",
+    "endImageUrl": "images/cable_reverse_grip_straight_bar_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
