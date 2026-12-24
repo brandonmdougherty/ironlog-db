@@ -1917,8 +1917,8 @@
     "instructions": [
       "Pause triceps gently on the floor each rep and press kettlebell straight over shoulder."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_floor_press_start.jpg",
+    "endImageUrl": "images/kb_floor_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2763,8 +2763,8 @@
     "instructions": [
       "Press from front rack position straight overhead while bracing glutes and abs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_single_arm_press_start.jpg",
+    "endImageUrl": "images/kb_single_arm_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3489,8 +3489,8 @@
     "instructions": [
       "Cup kettlebell horns tight at sternum and squat deep with elbows inside knees."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_goblet_squat_start.jpg",
+    "endImageUrl": "images/kb_goblet_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8537,8 +8537,8 @@
     "instructions": [
       "Lie prone and gently lift chest, arms, and thighs a few inches off the floor while keeping neck neutral."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/superman_hold_start.jpg",
+    "endImageUrl": "images/superman_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -9124,8 +9124,8 @@
     "instructions": [
       "Hold kettlebell upside down by the horns and circle smoothly around your head keeping ribs stacked."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_halo_start.jpg",
+    "endImageUrl": "images/kb_halo_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9567,7 +9567,7 @@
   {
     "id": "kb_farmers_carry",
     "name": "Kettlebell Farmer's Carry",
-    "primaryMuscle": "BICEPS",
+    "primaryMuscle": "QUADS",
     "secondaryMuscles": [
       "BACK",
       "CORE"
@@ -9583,8 +9583,8 @@
     "instructions": [
       "Grip heavy kettlebells firmly at sides, stay tall without leaning, and walk controlled steps."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_farmers_carry_start.jpg",
+    "endImageUrl": "images/kb_farmers_carry_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9593,13 +9593,17 @@
     "isStretch": false,
     "isYoga": false,
     "aliases": [],
-    "isUnilateral": true,
+    "isUnilateral": false,
     "mechanicalVectors": [
       "AxialCompression",
       "HighGripWristExtensorTorque"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
+    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt",
+    "primaryMuscles": [
+      "QUADS",
+      "BICEPS"
+    ]
   },
   {
     "id": "dumbbell_overhead_tricep_extension",
@@ -10607,8 +10611,8 @@
     "instructions": [
       "Rack kettlebell(s) snugly against forearms and chest, keep torso tall, and squat to full depth."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_front_squat_start.jpg",
+    "endImageUrl": "images/kb_front_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10623,6 +10627,47 @@
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
+  },
+  {
+    "id": "kb_front_squat_copy",
+    "name": "Dumbbell Front Squat",
+    "primaryMuscle": "QUADS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "CORE"
+    ],
+    "equipment": "DUMBBELL",
+    "movementPattern": "SQUAT",
+    "targetRegions": [
+      "QUADS",
+      "GLUTES",
+      "UPPER_ABS",
+      "MID_ABS"
+    ],
+    "instructions": [
+      "Rest one end of each dumbbell on the front of your shoulders with your elbows lifted forward, brace your core, and sit down and back between your heels until your thighs are at least parallel before driving through your whole foot to stand with an upright chest."
+    ],
+    "startImageUrl": "images/dumbbell_front_squat_start.jpg",
+    "endImageUrl": "images/dumbbell_front_squat_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Kettlebell Front Squat (Copy)"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "DeepPatellofemoralShear"
+    ],
+    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "QUADS"
+    ]
   },
   {
     "id": "band_squat",
@@ -10965,8 +11010,8 @@
     "instructions": [
       "Hold kettlebell(s) close to thighs, push hips straight backward with flat back, and squeeze glutes to stand."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_rdl_start.jpg",
+    "endImageUrl": "images/kb_rdl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11001,8 +11046,8 @@
     "instructions": [
       "Balance on one softly bent leg, hinge hips backward keeping pelvis level, and return cleanly to standing."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_single_leg_rdl_start.jpg",
+    "endImageUrl": "images/kb_single_leg_rdl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11441,8 +11486,8 @@
     "instructions": [
       "Stand wide over a heavy kettlebell with toes angled out, hinge down with flat back, and snap hips to lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_sumo_deadlift_start.jpg",
+    "endImageUrl": "images/kb_sumo_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -18853,8 +18898,8 @@
     "instructions": [
       "Rack two kettlebells smoothly on the floor, rest upper arms briefly on mat, and press straight overhead with neutral wrists."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_double_floor_press_start.jpg",
+    "endImageUrl": "images/kettlebell_double_floor_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19578,8 +19623,8 @@
     "instructions": [
       "Use a narrow underhand grip inside shoulder width and pull smoothly to maximize bicep and lower-lat stretch."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/close_grip_chin_up_start.jpg",
+    "endImageUrl": "images/close_grip_chin_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19731,8 +19776,8 @@
     "instructions": [
       "Accelerate smoothly upward until the sternum contacts the bar while retracting shoulder blades tightly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/chest_to_bar_pull_up_start.jpg",
+    "endImageUrl": "images/chest_to_bar_pull_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19946,8 +19991,8 @@
     "instructions": [
       "Grip bar palms-up beneath rack pins and drive elbows straight back along ribs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/underhand_inverted_row_start.jpg",
+    "endImageUrl": "images/underhand_inverted_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20954,8 +20999,8 @@
     "instructions": [
       "Center kettlebell between mid-feet, pack lats tight, and push floor away cleanly to standing."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_deadlift_start.jpg",
+    "endImageUrl": "images/kettlebell_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21104,8 +21149,8 @@
     "instructions": [
       "Keep elbows high and wide as you pull handles toward shoulders to target rhomboids and rear delts."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_high_row_start.jpg",
+    "endImageUrl": "images/suspension_high_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21140,8 +21185,8 @@
     "instructions": [
       "Rotate torso smoothly away with free arm reaching down, then pull and reach high toward anchor point."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_power_pull_start.jpg",
+    "endImageUrl": "images/suspension_power_pull_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22493,8 +22538,8 @@
     "instructions": [
       "Rack two kettlebells smoothly at chest, brace glutes hard, and press both vertically to full lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_double_overhead_press_start.jpg",
+    "endImageUrl": "images/kettlebell_double_overhead_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22530,8 +22575,8 @@
     "instructions": [
       "Balance kettlebell inverted handle-down with crushing grip and press strictly overhead for rotator cuff stability."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_bottoms_up_press_start.jpg",
+    "endImageUrl": "images/kettlebell_bottoms_up_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22606,8 +22651,8 @@
     "instructions": [
       "Lock one kettlebell overhead, turn feet 45 degrees away, hinge hip back reaching free hand down shin, and stand."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_windmill_start.jpg",
+    "endImageUrl": "images/kettlebell_windmill_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24397,8 +24442,8 @@
     "instructions": [
       "Hold a kettlebell by the bell body overhead, lower deep behind neck with tight elbows, and extend cleanly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_overhead_tricep_extension_start.jpg",
+    "endImageUrl": "images/kettlebell_overhead_tricep_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
