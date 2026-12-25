@@ -668,8 +668,84 @@
     "sourceOrigin": "kotlin:SeedData.kt"
   },
   {
+    "id": "incline_dumbbell_curl_copy_2",
+    "name": "Single-Arm Incline Dumbbell Curl",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [],
+    "equipment": "DUMBBELL",
+    "movementPattern": "ISOLATION_CURL",
+    "targetRegions": [
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "instructions": [
+      "Set bench to 45 degrees and let arms hang straight down behind torso.",
+      "Curl dumbbell upward while keeping upper arms stationary.",
+      "Feel the deep long-head bicep stretch at the bottom of each rep."
+    ],
+    "startImageUrl": "images/single_arm_incline_dumbbell_curl_start.jpg",
+    "endImageUrl": "images/single_arm_incline_dumbbell_curl_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Incline Dumbbell Curl (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
+  },
+  {
+    "id": "incline_dumbbell_curl_copy",
+    "name": "Incline Alternating Dumbbell Curl",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [],
+    "equipment": "DUMBBELL",
+    "movementPattern": "ISOLATION_CURL",
+    "targetRegions": [
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "instructions": [
+      "Set bench to 45 degrees and let arms hang straight down behind torso.",
+      "Curl dumbbells upward while keeping upper arms stationary.",
+      "Feel the deep long-head bicep stretch at the bottom of each rep."
+    ],
+    "startImageUrl": "images/incline_dumbbell_curl_copy_start.jpg",
+    "endImageUrl": "images/incline_dumbbell_curl_copy_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Incline Dumbbell Curl (Copy)"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
+  },
+  {
     "id": "hammer_curl",
-    "name": "Dumbbell Hammer Curl",
+    "name": "Standing Dumbbell Hammer Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
     "equipment": "DUMBBELL",
@@ -692,13 +768,57 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Hammer Curl"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedData.kt"
+    "sourceOrigin": "kotlin:SeedData.kt",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
+  },
+  {
+    "id": "hammer_curl_copy",
+    "name": "Single-Arm Standing Dumbbell Hammer Curl",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [],
+    "equipment": "DUMBBELL",
+    "movementPattern": "ISOLATION_CURL",
+    "targetRegions": [
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "instructions": [
+      "Hold dumbbells with neutral palms-in grip.",
+      "Curl smoothly toward shoulders keeping wrists neutral.",
+      "Lower cleanly to full extension."
+    ],
+    "startImageUrl": null,
+    "endImageUrl": null,
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Dumbbell Hammer Curl",
+      "Single-Arm Dumbbell Hammer Curl"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "HighGripWristExtensorTorque"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
   },
   {
     "id": "cable_bicep_curl",
@@ -2863,8 +2983,8 @@
     "instructions": [
       "Use overhand pronated grip to hammer brachioradialis and forearm extensors."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/ez_bar_reverse_curl_start.jpg",
+    "endImageUrl": "images/ez_bar_reverse_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3051,8 +3171,8 @@
     "instructions": [
       "Rest forearms on bench and curl barbell smoothly through full wrist flexion."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_wrist_curl_start.jpg",
+    "endImageUrl": "images/barbell_wrist_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4798,8 +4918,8 @@
     "instructions": [
       "Sit upright with back braced and supinate pinky upward through each curl."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/seated_dumbbell_curl_start.jpg",
+    "endImageUrl": "images/seated_dumbbell_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4814,6 +4934,42 @@
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
+  },
+  {
+    "id": "seated_dumbbell_curl_copy",
+    "name": "Single-Arm Seated Dumbbell Curl",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [],
+    "equipment": "DUMBBELL",
+    "movementPattern": "ISOLATION_CURL",
+    "targetRegions": [
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "instructions": [
+      "Sit upright with back braced and supinate pinky upward through each curl."
+    ],
+    "startImageUrl": null,
+    "endImageUrl": null,
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Seated Alternating Dumbbell Curl (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
   },
   {
     "id": "cable_high_pulley_curl",
@@ -4909,6 +5065,41 @@
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
+  },
+  {
+    "id": "barbell_reverse_wrist_curl_copy",
+    "name": "Seated EZ-Bar Reverse Wrist Curl",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [],
+    "equipment": "EZ_BAR",
+    "movementPattern": "ISOLATION_CURL",
+    "targetRegions": [
+      "FOREARMS"
+    ],
+    "instructions": [
+      "Rest forearms palms-down on bench and extend wrists smoothly to build forearm extensors."
+    ],
+    "startImageUrl": null,
+    "endImageUrl": null,
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Seated Barbell Reverse Wrist Curl (Copy)"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "HighGripWristExtensorTorque"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
   },
   {
     "id": "cable_straight_bar_pushdown",
@@ -9303,6 +9494,42 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
+    "id": "dumbbell_bicep_curl_copy",
+    "name": "Single-Arm Standing Dumbbell Bicep Curl",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [],
+    "equipment": "DUMBBELL",
+    "movementPattern": "ISOLATION_CURL",
+    "targetRegions": [
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "instructions": [
+      "Stand tall with elbows pinned at sides, curl dumbbells smoothly with supinated palms, and lower on a 2-second count."
+    ],
+    "startImageUrl": null,
+    "endImageUrl": null,
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Standing Dumbbell Bicep Curl (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
+  },
+  {
     "id": "dumbbell_spider_curl",
     "name": "Dumbbell Spider Curl",
     "primaryMuscle": "BICEPS",
@@ -9440,8 +9667,8 @@
     "instructions": [
       "Curl dumbbells up palms-up, rotate to palms-down at the top, and lower slowly to work brachioradialis."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_zottman_curl_start.jpg",
+    "endImageUrl": "images/dumbbell_zottman_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9458,8 +9685,44 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
+    "id": "dumbbell_zottman_curl_copy",
+    "name": "Seated Zottman Curl",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [],
+    "equipment": "DUMBBELL",
+    "movementPattern": "ISOLATION_CURL",
+    "targetRegions": [
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "instructions": [
+      "Curl dumbbells up palms-up, rotate to palms-down at the top, and lower slowly to work brachioradialis."
+    ],
+    "startImageUrl": "images/seated_zottman_curl_start.jpg",
+    "endImageUrl": "images/seated_zottman_curl_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Zottman Curl (Copy)"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "HighGripWristExtensorTorque"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
+  },
+  {
     "id": "dumbbell_reverse_curl",
-    "name": "Dumbbell Reverse Curl",
+    "name": "Standing Dumbbell Reverse Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
     "equipment": "DUMBBELL",
@@ -9480,13 +9743,18 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Reverse Curl"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
+    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
   },
   {
     "id": "cable_single_arm_curl",
@@ -9533,8 +9801,8 @@
     "instructions": [
       "Stand on the band with elbows tucked to ribs and curl handles smoothly to shoulder height."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_bicep_curl_start.jpg",
+    "endImageUrl": "images/band_bicep_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23172,8 +23440,8 @@
     "instructions": [
       "Grip inside shoulder width to emphasize the long head of the biceps with zero lower-back swing."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/close_grip_barbell_curl_start.jpg",
+    "endImageUrl": "images/close_grip_barbell_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23188,6 +23456,42 @@
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "curated:nsca_acsm"
+  },
+  {
+    "id": "close_grip_barbell_curl_copy",
+    "name": "Close-Grip EZ-Bar Curl",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [],
+    "equipment": "EZ_BAR",
+    "movementPattern": "ISOLATION_CURL",
+    "targetRegions": [
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "instructions": [
+      "Grip inside shoulder width to emphasize the long head of the biceps with zero lower-back swing."
+    ],
+    "startImageUrl": "images/close_grip_ez_bar_curl_start.jpg",
+    "endImageUrl": "images/close_grip_ez_bar_curl_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Close-Grip Barbell Curl (Copy)"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
   },
   {
     "id": "barbell_reverse_grip_curl",
@@ -23253,7 +23557,7 @@
   },
   {
     "id": "dumbbell_cross_body_hammer_curl",
-    "name": "Dumbbell Cross-Body Hammer Curl",
+    "name": "Standing Dumbbell Cross-Body Hammer Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
     "equipment": "DUMBBELL",
@@ -23274,17 +23578,22 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Cross-Body Hammer Curl"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
   },
   {
     "id": "dumbbell_seated_hammer_curl",
-    "name": "Dumbbell Seated Hammer Curl",
+    "name": "Seated Dumbbell Hammer Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
     "equipment": "DUMBBELL",
@@ -23305,13 +23614,18 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Dumbbell Seated Hammer Curl"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
   },
   {
     "id": "dumbbell_incline_hammer_curl",
@@ -23644,8 +23958,8 @@
     "instructions": [
       "Lean back facing anchor with palms up and elbows kept high, curling hands cleanly toward temples."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_bicep_curl_start.jpg",
+    "endImageUrl": "images/suspension_bicep_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23675,10 +23989,10 @@
       "OBLIQUES"
     ],
     "instructions": [
-      "Face anchor holding one suspension handle palms-up and curl forehead smoothly toward hand."
+      "Stand with one arm extended laterally at shoulder height gripping a taut suspension strap underhand, keep your core braced and elbow pinned high, and bend your elbow to curl your hand toward your temple before slowly lowering back to the start."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_single_arm_bicep_curl_start.jpg",
+    "endImageUrl": "images/suspension_single_arm_bicep_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23694,7 +24008,10 @@
       "NeutralUnloadedStabilization"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
   },
   {
     "id": "suspension_hammer_curl",
@@ -23712,8 +24029,8 @@
     "instructions": [
       "Hold suspension handles palms-in keeping elbows elevated and curl thumbs toward shoulders."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_hammer_curl_start.jpg",
+    "endImageUrl": "images/suspension_hammer_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23743,8 +24060,8 @@
     "instructions": [
       "Stand on a loop band with neutral thumbs-up grip and curl cleanly to shoulder height."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_hammer_curl_start.jpg",
+    "endImageUrl": "images/resistance_band_hammer_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23774,8 +24091,8 @@
     "instructions": [
       "Anchor band beneath one foot and curl single handle with strict elbow position."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_single_arm_curl_start.jpg",
+    "endImageUrl": "images/resistance_band_single_arm_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23807,8 +24124,8 @@
     "instructions": [
       "Stand on band with pronated palms-down grip and curl smoothly to load brachioradialis."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_reverse_curl_start.jpg",
+    "endImageUrl": "images/resistance_band_reverse_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23820,37 +24137,6 @@
     "isUnilateral": false,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
-    ],
-    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
-    "id": "resistance_band_preacher_curl",
-    "name": "Resistance Band Preacher Curl",
-    "primaryMuscle": "BICEPS",
-    "secondaryMuscles": [],
-    "equipment": "RESISTANCE_BANDS",
-    "movementPattern": "ISOLATION_CURL",
-    "targetRegions": [
-      "BICEPS",
-      "FOREARMS"
-    ],
-    "instructions": [
-      "Anchor band low in front of an incline bench, brace upper arm over pad, and curl smoothly."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": true,
-    "mechanicalVectors": [
-      "NeutralUnloadedStabilization"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "curated:nsca_acsm"
@@ -23906,8 +24192,8 @@
     "instructions": [
       "Pinch two smooth-side-out weight plates tightly between thumb and fingers and hold upright at your side."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/plate_pinch_hold_start.jpg",
+    "endImageUrl": "images/plate_pinch_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
