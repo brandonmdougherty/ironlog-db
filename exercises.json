@@ -797,8 +797,8 @@
       "Curl smoothly toward shoulders keeping wrists neutral.",
       "Lower cleanly to full extension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/hammer_curl_copy_start.jpg",
+    "endImageUrl": "images/hammer_curl_copy_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2002,8 +2002,8 @@
     "instructions": [
       "Set pulleys low and sweep hands up and across upper chest."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_incline_fly_start.jpg",
+    "endImageUrl": "images/cable_incline_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4949,8 +4949,8 @@
     "instructions": [
       "Sit upright with back braced and supinate pinky upward through each curl."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/seated_dumbbell_curl_copy_start.jpg",
+    "endImageUrl": "images/seated_dumbbell_curl_copy_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4960,6 +4960,42 @@
     "isYoga": false,
     "aliases": [
       "Seated Alternating Dumbbell Curl (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "BICEPS"
+    ]
+  },
+  {
+    "id": "seated_dumbbell_curl_copy_copy",
+    "name": "Single-Arm Seated Dumbbell Hammer Curl",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [],
+    "equipment": "DUMBBELL",
+    "movementPattern": "ISOLATION_CURL",
+    "targetRegions": [
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "instructions": [
+      "Sit tall on a bench with your feet flat, elbow tucked to your side, and free hand on your opposite thigh. Keep your upper arm still as you curl the dumbbell toward your shoulder, rotating your palm up, then lower it slowly under control."
+    ],
+    "startImageUrl": "images/single_arm_seated_dumbbell_hammer_curl_start.jpg",
+    "endImageUrl": "images/single_arm_seated_dumbbell_hammer_curl_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Single-Arm Seated Dumbbell Curl (Copy)"
     ],
     "isUnilateral": true,
     "mechanicalVectors": [
@@ -5049,8 +5085,8 @@
     "instructions": [
       "Rest forearms palms-down on bench and extend wrists smoothly to build forearm extensors."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_reverse_wrist_curl_start.jpg",
+    "endImageUrl": "images/barbell_reverse_wrist_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5079,8 +5115,8 @@
     "instructions": [
       "Rest forearms palms-down on bench and extend wrists smoothly to build forearm extensors."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_reverse_wrist_curl_copy_start.jpg",
+    "endImageUrl": "images/barbell_reverse_wrist_curl_copy_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -7904,8 +7940,8 @@
     "instructions": [
       "Set pulleys overhead, maintain a slight elbow bend, and sweep handles down and together across the lower chest."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_high_to_low_fly_start.jpg",
+    "endImageUrl": "images/cable_high_to_low_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8154,8 +8190,8 @@
     "instructions": [
       "Take a wide hand stance and lower toward one hand while keeping the opposite arm straight."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/archer_pushup_start.jpg",
+    "endImageUrl": "images/archer_pushup_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8164,12 +8200,15 @@
     "isStretch": false,
     "isYoga": false,
     "aliases": [],
-    "isUnilateral": true,
+    "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
+    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt",
+    "primaryMuscles": [
+      "CHEST"
+    ]
   },
   {
     "id": "machine_assisted_dip",
@@ -8189,8 +8228,8 @@
     "instructions": [
       "Select counterbalance assistance, lean slightly forward, lower to 90 degrees at elbows, and press cleanly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_assisted_dip_start.jpg",
+    "endImageUrl": "images/machine_assisted_dip_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8224,8 +8263,8 @@
     "instructions": [
       "Anchor band at chest height behind you, brace core in a split stance, and press forward with control."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_chest_press_start.jpg",
+    "endImageUrl": "images/band_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9507,8 +9546,8 @@
     "instructions": [
       "Stand tall with elbows pinned at sides, curl dumbbells smoothly with supinated palms, and lower on a 2-second count."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_bicep_curl_copy_start.jpg",
+    "endImageUrl": "images/dumbbell_bicep_curl_copy_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9831,8 +9870,8 @@
     "instructions": [
       "Rest forearms palms-up on thighs or a bench and curl dumbbells smoothly through wrist flexion."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_wrist_curl_start.jpg",
+    "endImageUrl": "images/dumbbell_wrist_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15151,14 +15190,14 @@
   },
   {
     "id": "sc_plyometric_box_plyo_push_up",
-    "name": "Plyometric Box Push-Up",
+    "name": "Plyometric Push-Up",
     "primaryMuscle": "CHEST",
     "secondaryMuscles": [
       "TRICEPS",
       "SHOULDERS",
       "CORE"
     ],
-    "equipment": "PLYO_BOX",
+    "equipment": "BODYWEIGHT",
     "movementPattern": "HORIZONTAL_PUSH",
     "targetRegions": [
       "PECTORALS",
@@ -15166,10 +15205,10 @@
       "ANTERIOR_DELTOIDS"
     ],
     "instructions": [
-      "Place hands on a sturdy plyo box in a rigid plank, lower chest smoothly, and push explosively so hands leave the surface."
+      "Start in push-up position, lower chest smoothly, and push explosively so hands leave the surface."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_plyometric_box_plyo_push_up_start.jpg",
+    "endImageUrl": "images/sc_plyometric_box_plyo_push_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15177,13 +15216,18 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Plyometric Push-Up"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "v4.7:sc"
+    "sourceOrigin": "v4.7:sc",
+    "primaryMuscles": [
+      "CHEST"
+    ]
   },
   {
     "id": "sc_plyometric_box_explosive_step_up_knee_drive",
@@ -18822,39 +18866,6 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "standing_cable_crossover",
-    "name": "Standing Cable Crossover",
-    "primaryMuscle": "CHEST",
-    "secondaryMuscles": [
-      "SHOULDERS"
-    ],
-    "equipment": "CABLE",
-    "movementPattern": "HORIZONTAL_PUSH",
-    "targetRegions": [
-      "PECTORALS",
-      "ANTERIOR_DELTOIDS"
-    ],
-    "instructions": [
-      "Set pulleys high, hinge slightly forward in a split stance, and sweep hands down and across midline for peak pec contraction."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": false,
-    "mechanicalVectors": [
-      "HorizontalAbductionCapsularShear"
-    ],
-    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
     "id": "seated_cable_chest_fly",
     "name": "Seated Cable Chest Fly",
     "primaryMuscle": "CHEST",
@@ -18903,8 +18914,8 @@
     "instructions": [
       "Set an incline bench between low pulleys and sweep handles up and inward over the upper chest."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/incline_bench_cable_fly_start.jpg",
+    "endImageUrl": "images/incline_bench_cable_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -18940,8 +18951,8 @@
     "instructions": [
       "Take an athletic split stance facing away from a chest-height pulley and press one handle straight forward without twisting."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_cable_chest_press_start.jpg",
+    "endImageUrl": "images/single_arm_cable_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19010,8 +19021,8 @@
     "instructions": [
       "Sit on a 30-degree incline bench between low pulleys and press handles upward in a converging arc."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_incline_chest_press_start.jpg",
+    "endImageUrl": "images/cable_incline_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19367,8 +19378,8 @@
     "instructions": [
       "Load a weight vest or plate securely on upper back, maintain a rigid plank, and lower chest cleanly to the floor."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/weighted_push_up_start.jpg",
+    "endImageUrl": "images/weighted_push_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19440,8 +19451,8 @@
     "instructions": [
       "Lower swiftly under control, explode upward to clap briefly mid-air, and catch landing with soft elbows."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/clap_plyometric_push_up_start.jpg",
+    "endImageUrl": "images/clap_plyometric_push_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19622,8 +19633,8 @@
     "instructions": [
       "Drape a loop band across upper back anchored under palms to add accommodating resistance toward lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_push_up_start.jpg",
+    "endImageUrl": "images/resistance_band_push_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -21618,8 +21629,8 @@
     "instructions": [
       "Anchor band at waist height, take a staggered stance, and row one arm back squeezing lat tightly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_single_arm_row_start.jpg",
+    "endImageUrl": "images/resistance_band_single_arm_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23671,8 +23682,8 @@
     "instructions": [
       "Rest forearms palms-down across knees or a bench and extend wrists cleanly upward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_reverse_wrist_curl_start.jpg",
+    "endImageUrl": "images/dumbbell_reverse_wrist_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23796,8 +23807,8 @@
     "instructions": [
       "Kneel facing a low straight-bar pulley with forearms resting on a bench and curl wrists smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_wrist_curl_start.jpg",
+    "endImageUrl": "images/cable_wrist_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23826,8 +23837,8 @@
     "instructions": [
       "Rest forearms palms-down on a bench facing a low pulley and extend wrists cleanly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_reverse_wrist_curl_start.jpg",
+    "endImageUrl": "images/cable_reverse_wrist_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24144,11 +24155,10 @@
   {
     "id": "trap_bar_farmer_s_carry",
     "name": "Trap Bar Farmer's Carry",
-    "primaryMuscle": "BICEPS",
+    "primaryMuscle": "QUADS",
     "secondaryMuscles": [
       "BACK",
-      "CORE",
-      "QUADS"
+      "CORE"
     ],
     "equipment": "BARBELL",
     "movementPattern": "CORE_FLEXION",
@@ -24161,8 +24171,8 @@
     "instructions": [
       "Deadlift a loaded trap bar, keep shoulders packed down and back, and walk crisp brisk strides."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/trap_bar_farmer_s_carry_start.jpg",
+    "endImageUrl": "images/trap_bar_farmer_s_carry_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24177,7 +24187,11 @@
       "HighGripWristExtensorTorque"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "QUADS",
+      "BICEPS"
+    ]
   },
   {
     "id": "plate_pinch_hold",
@@ -24225,8 +24239,8 @@
     "instructions": [
       "Hold a weighted wrist roller straight in front at chest height and roll weight smoothly up and down both ways."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/wrist_roller_forearm_roll_start.jpg",
+    "endImageUrl": "images/wrist_roller_forearm_roll_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
