@@ -12221,6 +12221,78 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
+    "id": "lying_leg_raise_copy",
+    "name": "Dragon Flag Leg Raise",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": "BODYWEIGHT",
+    "movementPattern": "CORE_FLEXION",
+    "targetRegions": [
+      "LOWER_ABS",
+      "MID_ABS"
+    ],
+    "instructions": [
+      "Grip the bench firmly behind your head, press your legs and hips straight up onto your upper back, and lower your entire body as one rigid plank without letting your lower back arch."
+    ],
+    "startImageUrl": "images/dragon_flag_leg_raise_start.jpg",
+    "endImageUrl": "images/dragon_flag_leg_raise_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "candlestick"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "LumbarFlexionEndRange",
+      "PelvicAnteriorTorque"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CORE"
+    ]
+  },
+  {
+    "id": "lying_leg_raise_copy_copy",
+    "name": "Lying Leg Raise Hip Lift",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": "BODYWEIGHT",
+    "movementPattern": "CORE_FLEXION",
+    "targetRegions": [
+      "LOWER_ABS",
+      "MID_ABS"
+    ],
+    "instructions": [
+      "Lie flat on your back gripping the bench behind your head, raise your straight legs to 90 degrees, curl your pelvis and lower back slightly off the pad by pressing your heels toward the ceiling, and slowly lower your hips and legs back down with control."
+    ],
+    "startImageUrl": "images/lying_leg_raise_hip_lift_start.jpg",
+    "endImageUrl": "images/lying_leg_raise_hip_lift_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "LumbarFlexionEndRange",
+      "PelvicAnteriorTorque"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CORE"
+    ]
+  },
+  {
     "id": "flutter_kicks",
     "name": "Flutter Kicks",
     "primaryMuscle": "CORE",
@@ -12739,8 +12811,8 @@
     "instructions": [
       "Hold one heavy dumbbell at one side, resist side-bending by bracing obliques tall, and walk evenly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_suitcase_carry_start.jpg",
+    "endImageUrl": "images/dumbbell_suitcase_carry_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15427,8 +15499,8 @@
     "instructions": [
       "Place feet on a plyo box and forearms on the floor, tuck pelvis slightly, brace abs and glutes tightly, and hold a straight line."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_plyometric_box_plank_start.jpg",
+    "endImageUrl": "images/sc_plyometric_box_plank_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -29305,8 +29377,8 @@
     "instructions": [
       "Deadlift a barbell centered by one hand at your side and hold tall without leaning laterally."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_suitcase_hold_start.jpg",
+    "endImageUrl": "images/barbell_suitcase_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -29341,8 +29413,8 @@
     "instructions": [
       "Press one or two dumbbells cleanly overhead, lock ribs down, and walk crisp measured strides."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_overhead_carry_start.jpg",
+    "endImageUrl": "images/dumbbell_overhead_carry_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29373,10 +29445,10 @@
       "LOWER_ABS"
     ],
     "instructions": [
-      "Hold a dumbbell securely against upper chest or overhead and curl spine smoothly up to seated."
+      "Hold a dumbbell securely against upper chest and curl spine smoothly up to seated."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_weighted_sit_up_start.jpg",
+    "endImageUrl": "images/dumbbell_weighted_sit_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29390,7 +29462,47 @@
       "LumbarFlexionEndRange"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "CORE"
+    ]
+  },
+  {
+    "id": "dumbbell_weighted_sit_up_copy",
+    "name": "Dumbbell Weighted Overhead Sit-Up",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": "DUMBBELL",
+    "movementPattern": "CORE_FLEXION",
+    "targetRegions": [
+      "UPPER_ABS",
+      "MID_ABS",
+      "LOWER_ABS"
+    ],
+    "instructions": [
+      "Hold a dumbbell securely overhead and curl spine smoothly up to seated."
+    ],
+    "startImageUrl": "images/dumbbell_weighted_sit_up_copy_start.jpg",
+    "endImageUrl": "images/dumbbell_weighted_sit_up_copy_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Dumbbell Weighted Sit-Up (Copy)"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "LumbarFlexionEndRange"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CORE"
+    ]
   },
   {
     "id": "dumbbell_half_kneeling_chop",
@@ -29408,8 +29520,8 @@
     "instructions": [
       "Kneel tall on one knee and sweep a dumbbell diagonally from high shoulder down across outside hip."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_half_kneeling_chop_start.jpg",
+    "endImageUrl": "images/dumbbell_half_kneeling_chop_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29443,8 +29555,8 @@
     "instructions": [
       "Kneel tall keeping hips motionless and lift a dumbbell diagonally from low hip up across opposite shoulder."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_half_kneeling_lift_start.jpg",
+    "endImageUrl": "images/dumbbell_half_kneeling_lift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29638,8 +29750,8 @@
     "instructions": [
       "Hold two kettlebells snugly in front rack, brace trunk tall, and walk smooth controlled steps."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_front_rack_carry_start.jpg",
+    "endImageUrl": "images/kettlebell_front_rack_carry_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29674,8 +29786,8 @@
     "instructions": [
       "Carry one kettlebell in the front rack position keeping shoulders perfectly level while walking."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_single_arm_rack_carry_start.jpg",
+    "endImageUrl": "images/kettlebell_single_arm_rack_carry_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29712,8 +29824,8 @@
     "instructions": [
       "Lock one or two kettlebells overhead with ribs stacked and walk steady upright strides."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_overhead_carry_start.jpg",
+    "endImageUrl": "images/kettlebell_overhead_carry_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29934,8 +30046,8 @@
     "instructions": [
       "Lock feet in a GHD machine, lower smoothly to parallel or controlled extension, and snap thighs straight to sit up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/ghd_sit_up_start.jpg",
+    "endImageUrl": "images/ghd_sit_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30306,8 +30418,8 @@
     "instructions": [
       "Hold a rigid high plank and drive each knee cleanly toward the opposite elbow under control."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cross_body_mountain_climber_start.jpg",
+    "endImageUrl": "images/cross_body_mountain_climber_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30442,8 +30554,8 @@
     "instructions": [
       "Hook feet in low suspension cradles in a high plank and lift hips straight up into an inverted V."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_pike_start.jpg",
+    "endImageUrl": "images/suspension_pike_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30475,8 +30587,8 @@
     "instructions": [
       "Hold a high plank with feet suspended in straps and draw knees smoothly toward chest without sagging."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_knee_tuck_start.jpg",
+    "endImageUrl": "images/suspension_knee_tuck_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
