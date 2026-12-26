@@ -1401,8 +1401,8 @@
       "Flex spine forward bringing ribs toward pelvis.",
       "Return smoothly to upright spinal extension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_crunch_start.jpg",
+    "endImageUrl": "images/cable_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4210,8 +4210,8 @@
     "instructions": [
       "Rotate ribcage smoothly across body from high-to-low with arms straight."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_woodchopper_start.jpg",
+    "endImageUrl": "images/cable_woodchopper_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4378,8 +4378,8 @@
     "instructions": [
       "Lean back 45 degrees, brace abs, and rotate torso cleanly side to side."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kb_russian_twist_start.jpg",
+    "endImageUrl": "images/kb_russian_twist_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4447,8 +4447,8 @@
     "instructions": [
       "Pivot feet and resist rotation through obliques as bar arcs side to side."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_landmine_rotation_start.jpg",
+    "endImageUrl": "images/barbell_landmine_rotation_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5450,8 +5450,8 @@
     "instructions": [
       "Hold single D-handle beside hip and flex sideways cleanly without leaning forward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_oblique_crunch_start.jpg",
+    "endImageUrl": "images/cable_oblique_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5467,6 +5467,43 @@
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
+  },
+  {
+    "id": "cable_oblique_crunch_copy",
+    "name": "Standing Cable Reverse Side Bend / Oblique Crunch",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": "CABLE",
+    "movementPattern": "CORE_FLEXION",
+    "targetRegions": [
+      "OBLIQUES"
+    ],
+    "instructions": [
+      "Hold single D-handle at chest level from high pulley position and flex sideways cleanly without leaning forward."
+    ],
+    "startImageUrl": "images/cable_oblique_crunch_copy_start.jpg",
+    "endImageUrl": "images/cable_oblique_crunch_copy_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Standing Cable Side Bend / Oblique Crunch (Copy)",
+      "Standing Cable Reverse Side Bend / Oblique Crunch (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "LumbarFlexionEndRange",
+      "LumbarRotationShear"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CORE"
+    ]
   },
   {
     "id": "side_plank_hold",
@@ -12232,8 +12269,8 @@
     "instructions": [
       "Hold a crisp high plank and drive knees alternately toward chest while keeping hips level."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/mountain_climbers_start.jpg",
+    "endImageUrl": "images/mountain_climbers_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -12363,8 +12400,8 @@
     "instructions": [
       "Hover knees one inch off the floor with a tabletop back and crawl opposite hand and foot smoothly forward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bear_crawl_start.jpg",
+    "endImageUrl": "images/bear_crawl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -12463,8 +12500,8 @@
     "instructions": [
       "Stand perpendicular to a chest-height pulley, brace abs hard, and press handle straight out resisting rotation."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/pallof_press_cable_start.jpg",
+    "endImageUrl": "images/pallof_press_cable_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -12481,6 +12518,43 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
+    "id": "pallof_press_cable_copy",
+    "name": "Cable Standing Oblique Twist",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": "CABLE",
+    "movementPattern": "CORE_FLEXION",
+    "targetRegions": [
+      "OBLIQUES",
+      "MID_ABS",
+      "LOWER_ABS"
+    ],
+    "instructions": [
+      "Stand perpendicular to a chest-height cable with your feet shoulder-width apart and arms extended straight in front of your sternum, brace your core to rotate your torso away from the anchor while keeping your hips squared, then slowly control the return"
+    ],
+    "startImageUrl": "images/cable_standing_oblique_twist_start.jpg",
+    "endImageUrl": "images/cable_standing_oblique_twist_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Cable Pallof Press (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CORE"
+    ]
+  },
+  {
     "id": "pallof_press_band",
     "name": "Resistance Band Pallof Press",
     "primaryMuscle": "CORE",
@@ -12495,8 +12569,8 @@
     "instructions": [
       "Anchor band at chest height to your side, press straight forward, and hold anti-rotation tension cleanly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/pallof_press_band_start.jpg",
+    "endImageUrl": "images/pallof_press_band_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -12530,8 +12604,8 @@
     "instructions": [
       "Place forearms on stability ball in a rigid plank with glutes squeezed and ribs tucked."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/swiss_ball_plank_start.jpg",
+    "endImageUrl": "images/swiss_ball_plank_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -12561,8 +12635,8 @@
     "instructions": [
       "Position lower back over the ball, extend slightly over its contour, and crunch ribs smoothly toward pelvis."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/swiss_ball_crunch_start.jpg",
+    "endImageUrl": "images/swiss_ball_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29191,10 +29265,10 @@
       "ANTERIOR_DELTOIDS"
     ],
     "instructions": [
-      "Kneel on one knee arcing the barbell sleeve overhead side to side while keeping torso completely still."
+      "High/Tall-Kneel arcing the barbell sleeve overhead side to side while keeping torso completely still."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_landmine_rainbow_half_kneeling_start.jpg",
+    "endImageUrl": "images/barbell_landmine_rainbow_half_kneeling_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29203,12 +29277,15 @@
     "isStretch": false,
     "isYoga": false,
     "aliases": [],
-    "isUnilateral": true,
+    "isUnilateral": false,
     "mechanicalVectors": [
       "LumbarRotationShear"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "CORE"
+    ]
   },
   {
     "id": "barbell_suitcase_hold",
@@ -29399,8 +29476,8 @@
     "instructions": [
       "Stand sideways to a low pulley and rotate torso cleanly upward and across body with straight arms."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_low_to_high_woodchopper_start.jpg",
+    "endImageUrl": "images/cable_low_to_high_woodchopper_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29432,8 +29509,8 @@
     "instructions": [
       "Stand facing away from a high pulley holding rope at temples and flex thoracic/lumbar spine smoothly downward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_standing_rope_crunch_start.jpg",
+    "endImageUrl": "images/cable_standing_rope_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29464,8 +29541,8 @@
     "instructions": [
       "Kneel on the inside knee beside a chest-height pulley and press handle straight out resisting rotation."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_half_kneeling_pallof_press_start.jpg",
+    "endImageUrl": "images/cable_half_kneeling_pallof_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29495,8 +29572,8 @@
     "instructions": [
       "Lie supine facing a low pulley with ankle cuffs attached and curl knees and pelvis smoothly toward ribs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_reverse_crunch_start.jpg",
+    "endImageUrl": "images/cable_reverse_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29526,8 +29603,8 @@
     "instructions": [
       "Extend cable handle straight in front of sternum perpendicular to stack and hold anti-rotation tension steadily."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_pallof_isometric_hold_start.jpg",
+    "endImageUrl": "images/cable_pallof_isometric_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -30025,8 +30102,8 @@
     "instructions": [
       "Walk elbows 4-6 inches ahead of shoulders with posterior pelvic tilt to drastically increase anti-extension demand."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/long_lever_forearm_plank_start.jpg",
+    "endImageUrl": "images/long_lever_forearm_plank_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -30260,8 +30337,8 @@
     "instructions": [
       "Pin lower back flat to the floor and cross extended legs smoothly over and under one another."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/scissor_kicks_start.jpg",
+    "endImageUrl": "images/scissor_kicks_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30500,8 +30577,8 @@
     "instructions": [
       "Anchor band overhead to one side and rotate torso crisply downward across opposite hip."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_high_to_low_woodchopper_start.jpg",
+    "endImageUrl": "images/resistance_band_high_to_low_woodchopper_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30535,8 +30612,8 @@
     "instructions": [
       "Anchor band low to one side and sweep straight arms diagonally upward across opposite shoulder."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_low_to_high_woodchopper_start.jpg",
+    "endImageUrl": "images/resistance_band_low_to_high_woodchopper_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30568,8 +30645,8 @@
     "instructions": [
       "Anchor a heavy band overhead, kneel holding ends beside temples, and curl ribs down toward pelvis."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_kneeling_crunch_start.jpg",
+    "endImageUrl": "images/resistance_band_kneeling_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30599,8 +30676,8 @@
     "instructions": [
       "Stand sideways to a chest-height anchored band, press hands straight out, and hold steadily."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_anti_rotation_pallof_hold_start.jpg",
+    "endImageUrl": "images/resistance_band_anti_rotation_pallof_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -30670,8 +30747,8 @@
     "instructions": [
       "Hold a braced forearm plank on a stability ball and trace slow controlled circles with elbows keeping hips frozen."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/stability_ball_stir_the_pot_start.jpg",
+    "endImageUrl": "images/stability_ball_stir_the_pot_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30703,8 +30780,8 @@
     "instructions": [
       "Rest shins on a stability ball in a high plank and draw knees cleanly toward chest without dropping hips."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/stability_ball_jackknife_knee_tuck_start.jpg",
+    "endImageUrl": "images/stability_ball_jackknife_knee_tuck_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30738,8 +30815,8 @@
     "instructions": [
       "Start in a high plank with shins on a stability ball and lift hips vertically keeping legs straight."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/stability_ball_pike_start.jpg",
+    "endImageUrl": "images/stability_ball_pike_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30773,8 +30850,8 @@
     "instructions": [
       "Kneel with forearms on a stability ball, tuck pelvis, roll ball forward smoothly, and pull back using abs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/stability_ball_rollout_start.jpg",
+    "endImageUrl": "images/stability_ball_rollout_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
