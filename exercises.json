@@ -3397,8 +3397,8 @@
     "instructions": [
       "Grip inside shoulder width on Smith bar and drive straight up through triceps."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_close_grip_press_start.jpg",
+    "endImageUrl": "images/smith_close_grip_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4051,8 +4051,8 @@
     "instructions": [
       "Stand on edge of weight block on one foot under Smith bar, pause 2s at bottom stretch, and drive onto big toe."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_single_leg_calf_raise_start.jpg",
+    "endImageUrl": "images/smith_single_leg_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4084,8 +4084,8 @@
     "instructions": [
       "Use raised step under Smith bar for full ankle dorsiflexion and crisp top contraction."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_standing_calf_raise_start.jpg",
+    "endImageUrl": "images/smith_standing_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4177,8 +4177,8 @@
     "instructions": [
       "Lower heel completely below step edge and push smoothly onto forefoot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_single_leg_calf_raise_start.jpg",
+    "endImageUrl": "images/bodyweight_single_leg_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5556,8 +5556,8 @@
     "instructions": [
       "Slide down wall until thighs are parallel to floor with knees over ankles, keep lower back flush against wall, and hold."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/wall_sit_hold_start.jpg",
+    "endImageUrl": "images/wall_sit_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -10330,8 +10330,8 @@
     "instructions": [
       "Stand shoulder-width apart, brace core, sit hips back and down until thighs reach parallel, and drive through mid-foot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_squat_start.jpg",
+    "endImageUrl": "images/bodyweight_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10435,8 +10435,8 @@
     "instructions": [
       "Rest rear foot on a bench, drop hips straight down until front thigh is parallel, and drive up through front foot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_bulgarian_split_squat_start.jpg",
+    "endImageUrl": "images/bodyweight_bulgarian_split_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10470,8 +10470,8 @@
     "instructions": [
       "Plant entire lead foot on box or bench, drive straight up without pushing off rear toes, and lower slowly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_step_up_start.jpg",
+    "endImageUrl": "images/bodyweight_step_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -12040,8 +12040,8 @@
     "instructions": [
       "Lean back against a wall with heels 1-2 feet forward and pull toes forcefully toward shins for shin strength."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/tibialis_raise_start.jpg",
+    "endImageUrl": "images/tibialis_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14709,8 +14709,8 @@
     "instructions": [
       "Elevate rear foot laces on a bench behind you under the Smith bar, drop hips smoothly until front thigh is parallel, and drive through the front foot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_single_leg_split_squat_start.jpg",
+    "endImageUrl": "images/smith_single_leg_split_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14729,6 +14729,47 @@
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
+  },
+  {
+    "id": "smith_single_leg_split_squat_copy",
+    "name": "Smith Machine Bulgarian Split Squat",
+    "primaryMuscle": "QUADS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "equipment": "SMITH_MACHINE",
+    "movementPattern": "SQUAT",
+    "targetRegions": [
+      "QUADS",
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "instructions": [
+      "Rest the Smith machine bar across your upper traps with one foot planted forward and your back foot elevated on a bench behind you, brace your core, lower your back knee straight toward the floor while keeping most of your weight on your front leg, and drive through your front mid-foot and heel to stand."
+    ],
+    "startImageUrl": "images/smith_machine_bulgarian_split_squat_start.jpg",
+    "endImageUrl": "images/smith_machine_bulgarian_split_squat_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Single-Leg Smith Machine Split Squat (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "AxialCompression",
+      "DeepPatellofemoralShear"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "QUADS"
+    ]
   },
   {
     "id": "barbell_bulgarian_split_squat",
@@ -14887,8 +14928,8 @@
     "instructions": [
       "Position Smith bar across upper back with soft knees, hinge hips straight back keeping a neutral spine, and drive hips forward to lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_good_morning_start.jpg",
+    "endImageUrl": "images/smith_good_morning_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19561,8 +19602,8 @@
     "instructions": [
       "Place one hand slightly ahead and one near lower ribs, lower evenly, and press back up before switching sides."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/staggered_hand_push_up_start.jpg",
+    "endImageUrl": "images/staggered_hand_push_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26231,10 +26272,10 @@
       "GLUTES"
     ],
     "instructions": [
-      "Step feet noticeably ahead of the Smith bar line so torso stays upright as knees track cleanly forward."
+      "Step your feet 12–18 inches forward of the bar at shoulder width, lean your upper back into the bar with a braced core and upright torso, lower your hips straight down by driving your knees forward until your thighs reach parallel, and push evenly through your mid-foot and heels back to the start."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_machine_hack_squat_start.jpg",
+    "endImageUrl": "images/smith_machine_hack_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26248,7 +26289,10 @@
       "DeepPatellofemoralShear"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "QUADS"
+    ]
   },
   {
     "id": "smith_machine_step_up",
@@ -26268,8 +26312,8 @@
     "instructions": [
       "Place a sturdy box cleanly under the Smith bar, plant lead foot flat, and drive upright strictly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_machine_step_up_start.jpg",
+    "endImageUrl": "images/smith_machine_step_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26585,8 +26629,8 @@
     "instructions": [
       "Balance on one leg with free leg extended straight forward, descend all the way down, and drive upright."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_pistol_squat_start.jpg",
+    "endImageUrl": "images/bodyweight_pistol_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26619,8 +26663,8 @@
     "instructions": [
       "Extend arms forward for counterbalance, hover rear shin off the floor behind you, tap softly to a pad, and stand."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_skater_squat_start.jpg",
+    "endImageUrl": "images/bodyweight_skater_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26653,8 +26697,8 @@
     "instructions": [
       "Take a long staggered stance, drop back knee softly toward floor, and drive evenly through front foot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_split_squat_start.jpg",
+    "endImageUrl": "images/bodyweight_split_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26732,8 +26776,8 @@
     "instructions": [
       "Swing arms back in an athletic hinge, project powerfully forward, and stick a quiet half-squat landing."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_broad_jump_start.jpg",
+    "endImageUrl": "images/bodyweight_broad_jump_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26767,8 +26811,8 @@
     "instructions": [
       "Kneel tall with hips locked straight, lean torso smoothly backward under quad control, and pull upright."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_reverse_nordic_curl_start.jpg",
+    "endImageUrl": "images/bodyweight_reverse_nordic_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27480,8 +27524,8 @@
     "instructions": [
       "Use a B-stance or balanced single-leg position under the Smith bar and hinge cleanly along vertical rails."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_machine_single_leg_rdl_start.jpg",
+    "endImageUrl": "images/smith_machine_single_leg_rdl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29153,8 +29197,8 @@
     "instructions": [
       "Place a bench and block under the Smith bar, pad bar over knees, and press heels high."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/smith_machine_seated_calf_raise_start.jpg",
+    "endImageUrl": "images/smith_machine_seated_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29169,6 +29213,41 @@
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "curated:nsca_acsm"
+  },
+  {
+    "id": "smith_machine_seated_calf_raise_copy",
+    "name": "Single-Leg Smith Machine Seated Calf Raise",
+    "primaryMuscle": "CALVES",
+    "secondaryMuscles": [],
+    "equipment": "SMITH_MACHINE",
+    "movementPattern": "CALF_RAISE",
+    "targetRegions": [
+      "CALVES"
+    ],
+    "instructions": [
+      "Place a bench and block under the Smith bar, pad bar over knees, and press heels high."
+    ],
+    "startImageUrl": "images/smith_machine_seated_calf_raise_copy_start.jpg",
+    "endImageUrl": "images/smith_machine_seated_calf_raise_copy_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Smith Machine Seated Calf Raise (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "HighAchillesTensileImpact"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CALVES"
+    ]
   },
   {
     "id": "kettlebell_single_leg_calf_raise",
@@ -29215,8 +29294,8 @@
     "instructions": [
       "Hinge hands onto a sturdy bench with forefeet on a block to stretch gastrocnemius deeply and press high."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_donkey_calf_raise_start.jpg",
+    "endImageUrl": "images/bodyweight_donkey_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29228,36 +29307,6 @@
     "isUnilateral": false,
     "mechanicalVectors": [
       "HighAchillesTensileImpact"
-    ],
-    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
-    "id": "weighted_tibialis_bar_raise",
-    "name": "Weighted Tibialis Bar Raise",
-    "primaryMuscle": "CALVES",
-    "secondaryMuscles": [],
-    "equipment": "BODYWEIGHT",
-    "movementPattern": "CALF_RAISE",
-    "targetRegions": [
-      "CALVES"
-    ],
-    "instructions": [
-      "Sit on a bench with heels hanging past edge wearing a loaded tib bar and pull toes sharply toward shins."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": false,
-    "mechanicalVectors": [
-      "NeutralUnloadedStabilization"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "curated:nsca_acsm"
@@ -30249,8 +30298,8 @@
     "instructions": [
       "Hold a crisp push-up plank with feet hip-width and slowly tap opposite shoulders without rocking hips."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/high_plank_shoulder_tap_start.jpg",
+    "endImageUrl": "images/high_plank_shoulder_tap_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
