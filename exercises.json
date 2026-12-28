@@ -203,8 +203,8 @@
       "Lower until upper arms reach parallel with the floor.",
       "Press back up smoothly without shrugging at the top."
     ],
-    "startImageUrl": "images/weighted_dips_copy_start.jpg",
-    "endImageUrl": "images/weighted_dips_copy_end.jpg",
+    "startImageUrl": "images/weighted_chest_dips_start.jpg",
+    "endImageUrl": "images/weighted_chest_dips_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -717,8 +717,8 @@
       "Curl dumbbells upward while keeping upper arms stationary.",
       "Feel the deep long-head bicep stretch at the bottom of each rep."
     ],
-    "startImageUrl": "images/incline_dumbbell_curl_copy_start.jpg",
-    "endImageUrl": "images/incline_dumbbell_curl_copy_end.jpg",
+    "startImageUrl": "images/incline_alternating_dumbbell_curl_start.jpg",
+    "endImageUrl": "images/incline_alternating_dumbbell_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -791,8 +791,8 @@
       "Curl smoothly toward shoulders keeping wrists neutral.",
       "Lower cleanly to full extension."
     ],
-    "startImageUrl": "images/hammer_curl_copy_start.jpg",
-    "endImageUrl": "images/hammer_curl_copy_end.jpg",
+    "startImageUrl": "images/single_arm_standing_dumbbell_hammer_curl_start.jpg",
+    "endImageUrl": "images/single_arm_standing_dumbbell_hammer_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4279,8 +4279,8 @@
     "instructions": [
       "Curl spine smoothly vertebra by vertebra without pulling on neck."
     ],
-    "startImageUrl": "images/decline_weighted_crunch_copy_start.jpg",
-    "endImageUrl": "images/decline_weighted_crunch_copy_end.jpg",
+    "startImageUrl": "images/decline_bench_sit_up_start.jpg",
+    "endImageUrl": "images/decline_bench_sit_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4945,8 +4945,8 @@
     "instructions": [
       "Sit upright with back braced and supinate pinky upward through each curl."
     ],
-    "startImageUrl": "images/seated_dumbbell_curl_copy_start.jpg",
-    "endImageUrl": "images/seated_dumbbell_curl_copy_end.jpg",
+    "startImageUrl": "images/single_arm_seated_dumbbell_curl_start.jpg",
+    "endImageUrl": "images/single_arm_seated_dumbbell_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5042,8 +5042,8 @@
     "instructions": [
       "Stand centered between high pulleys and curl fist toward ears with elbow high."
     ],
-    "startImageUrl": "images/cable_high_pulley_curl_copy_start.jpg",
-    "endImageUrl": "images/cable_high_pulley_curl_copy_end.jpg",
+    "startImageUrl": "images/single_arm_cable_bicep_high_pulley_curl_start.jpg",
+    "endImageUrl": "images/single_arm_cable_bicep_high_pulley_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5105,8 +5105,8 @@
     "instructions": [
       "Rest forearms palms-down on bench and extend wrists smoothly to build forearm extensors."
     ],
-    "startImageUrl": "images/barbell_reverse_wrist_curl_copy_start.jpg",
-    "endImageUrl": "images/barbell_reverse_wrist_curl_copy_end.jpg",
+    "startImageUrl": "images/seated_ez_bar_reverse_wrist_curl_start.jpg",
+    "endImageUrl": "images/seated_ez_bar_reverse_wrist_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5474,8 +5474,8 @@
     "instructions": [
       "Hold single D-handle at chest level from high pulley position and flex sideways cleanly without leaning forward."
     ],
-    "startImageUrl": "images/cable_oblique_crunch_copy_start.jpg",
-    "endImageUrl": "images/cable_oblique_crunch_copy_end.jpg",
+    "startImageUrl": "images/standing_cable_reverse_side_bend_oblique_crunch_start.jpg",
+    "endImageUrl": "images/standing_cable_reverse_side_bend_oblique_crunch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9574,8 +9574,8 @@
     "instructions": [
       "Stand tall with elbows pinned at sides, curl dumbbells smoothly with supinated palms, and lower on a 2-second count."
     ],
-    "startImageUrl": "images/dumbbell_bicep_curl_copy_start.jpg",
-    "endImageUrl": "images/dumbbell_bicep_curl_copy_end.jpg",
+    "startImageUrl": "images/single_arm_standing_dumbbell_bicep_curl_start.jpg",
+    "endImageUrl": "images/single_arm_standing_dumbbell_bicep_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11862,8 +11862,8 @@
     "instructions": [
       "Stand on one leg with your knee straight, holding a wall lightly for balance. Push through the ball of your foot to lift your heel as high as possible, pause briefly, and slowly lower back down."
     ],
-    "startImageUrl": "images/bodyweight_calf_raise_copy_start.jpg",
-    "endImageUrl": "images/bodyweight_calf_raise_copy_end.jpg",
+    "startImageUrl": "images/single_leg_standing_bodyweight_calf_raise_start.jpg",
+    "endImageUrl": "images/single_leg_standing_bodyweight_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22019,8 +22019,8 @@
     "instructions": [
       "Squat into a wide athletic stance and pull a weighted sled hand-over-hand with crisp lat strokes."
     ],
-    "startImageUrl": "images/sled_hand_over_hand_rope_pull_copy_start.jpg",
-    "endImageUrl": "images/sled_hand_over_hand_rope_pull_copy_end.jpg",
+    "startImageUrl": "images/standing_sled_hand_over_hand_rope_pull_start.jpg",
+    "endImageUrl": "images/standing_sled_hand_over_hand_rope_pull_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23162,8 +23162,8 @@
     "instructions": [
       "Start with the kettlebells in the front-rack position (elbow tucked to your ribs, wrist straight, bell resting on your forearm), brace your core, and dip straight down into a shallow quarter-squat with an upright torso. Explosively extend your knees and hips to launch the weight upward, seamlessly punching your arm to a vertical overhead lockout with your bicep aligned next to your ear and your glutes squeezed tight."
     ],
-    "startImageUrl": "images/kettlebell_push_press_copy_start.jpg",
-    "endImageUrl": "images/kettlebell_push_press_copy_end.jpg",
+    "startImageUrl": "images/kettlebell_push_press_bilateral_start.jpg",
+    "endImageUrl": "images/kettlebell_push_press_bilateral_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29001,8 +29001,8 @@
     "instructions": [
       "Place a bench and block under the Smith bar, pad bar over knees, and press heels high."
     ],
-    "startImageUrl": "images/smith_machine_seated_calf_raise_copy_start.jpg",
-    "endImageUrl": "images/smith_machine_seated_calf_raise_copy_end.jpg",
+    "startImageUrl": "images/single_leg_smith_machine_seated_calf_raise_start.jpg",
+    "endImageUrl": "images/single_leg_smith_machine_seated_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29303,8 +29303,8 @@
     "instructions": [
       "Hold a dumbbell securely overhead and curl spine smoothly up to seated."
     ],
-    "startImageUrl": "images/dumbbell_weighted_sit_up_copy_start.jpg",
-    "endImageUrl": "images/dumbbell_weighted_sit_up_copy_end.jpg",
+    "startImageUrl": "images/dumbbell_weighted_overhead_sit_up_start.jpg",
+    "endImageUrl": "images/dumbbell_weighted_overhead_sit_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30551,8 +30551,8 @@
     "instructions": [
       "With both feet suspended in the straps and your bottom hand stacked directly under your shoulder, brace your core and lift your hips from a slight dip until your head, torso, and heels form one straight line without letting your pelvis rotate."
     ],
-    "startImageUrl": "images/suspension_side_plank_hold_copy_start.jpg",
-    "endImageUrl": "images/suspension_side_plank_hold_copy_end.jpg",
+    "startImageUrl": "images/suspension_side_bridge_start.jpg",
+    "endImageUrl": "images/suspension_side_bridge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
