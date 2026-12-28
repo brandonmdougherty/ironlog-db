@@ -184,7 +184,7 @@
     "sourceOrigin": "kotlin:SeedData.kt"
   },
   {
-    "id": "weighted_dips_copy",
+    "id": "weighted_chest_dips",
     "name": "Weighted Chest Dips",
     "primaryMuscle": "CHEST",
     "secondaryMuscles": [
@@ -212,9 +212,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Chest Dips (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
       "HorizontalAbductionCapsularShear"
@@ -668,7 +666,7 @@
     "sourceOrigin": "kotlin:SeedData.kt"
   },
   {
-    "id": "incline_dumbbell_curl_copy_2",
+    "id": "single_arm_incline_dumbbell_curl",
     "name": "Single-Arm Incline Dumbbell Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
@@ -692,9 +690,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Incline Dumbbell Curl (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -706,7 +702,7 @@
     ]
   },
   {
-    "id": "incline_dumbbell_curl_copy",
+    "id": "incline_alternating_dumbbell_curl",
     "name": "Incline Alternating Dumbbell Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
@@ -730,9 +726,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Incline Dumbbell Curl (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -782,7 +776,7 @@
     ]
   },
   {
-    "id": "hammer_curl_copy",
+    "id": "single_arm_standing_dumbbell_hammer_curl",
     "name": "Single-Arm Standing Dumbbell Hammer Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
@@ -807,7 +801,6 @@
     "isStretch": false,
     "isYoga": false,
     "aliases": [
-      "Dumbbell Hammer Curl",
       "Single-Arm Dumbbell Hammer Curl"
     ],
     "isUnilateral": true,
@@ -4272,7 +4265,7 @@
     ]
   },
   {
-    "id": "decline_weighted_crunch_copy",
+    "id": "decline_bench_sit_up",
     "name": "Decline Bench Sit-Up",
     "primaryMuscle": "CORE",
     "secondaryMuscles": [],
@@ -4295,9 +4288,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Decline Bench Sit-Up / Crunch (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
       "LumbarFlexionEndRange"
@@ -4941,7 +4932,7 @@
     "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
   },
   {
-    "id": "seated_dumbbell_curl_copy",
+    "id": "single_arm_seated_dumbbell_curl",
     "name": "Single-Arm Seated Dumbbell Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
@@ -4963,9 +4954,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Seated Alternating Dumbbell Curl (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -4977,7 +4966,7 @@
     ]
   },
   {
-    "id": "seated_dumbbell_curl_copy_copy",
+    "id": "single_arm_seated_dumbbell_hammer_curl",
     "name": "Single-Arm Seated Dumbbell Hammer Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
@@ -4999,9 +4988,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Single-Arm Seated Dumbbell Curl (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -5043,7 +5030,7 @@
     "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
   },
   {
-    "id": "cable_high_pulley_curl_copy",
+    "id": "single_arm_cable_bicep_high_pulley_curl",
     "name": "Single-Arm Cable Bicep High Pulley Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
@@ -5064,9 +5051,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Cable Double-Bicep High Pulley Curl (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -5108,7 +5093,7 @@
     "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
   },
   {
-    "id": "barbell_reverse_wrist_curl_copy",
+    "id": "seated_ez_bar_reverse_wrist_curl",
     "name": "Seated EZ-Bar Reverse Wrist Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
@@ -5129,9 +5114,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Seated Barbell Reverse Wrist Curl (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
@@ -5479,7 +5462,7 @@
     "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
   },
   {
-    "id": "cable_oblique_crunch_copy",
+    "id": "standing_cable_reverse_side_bend_oblique_crunch",
     "name": "Standing Cable Reverse Side Bend / Oblique Crunch",
     "primaryMuscle": "CORE",
     "secondaryMuscles": [],
@@ -5500,10 +5483,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Standing Cable Side Bend / Oblique Crunch (Copy)",
-      "Standing Cable Reverse Side Bend / Oblique Crunch (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "LumbarFlexionEndRange",
@@ -9470,7 +9450,7 @@
     ]
   },
   {
-    "id": "kb_clean_and_press_copy",
+    "id": "kettlebell_clean_and_press",
     "name": "Kettlebell Clean and Press",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
@@ -9500,9 +9480,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Kettlebell Clean and Press (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
       "OverheadImpingementArc",
@@ -9583,7 +9561,7 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
-    "id": "dumbbell_bicep_curl_copy",
+    "id": "single_arm_standing_dumbbell_bicep_curl",
     "name": "Single-Arm Standing Dumbbell Bicep Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
@@ -9605,9 +9583,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Standing Dumbbell Bicep Curl (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -9774,7 +9750,7 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
-    "id": "dumbbell_zottman_curl_copy",
+    "id": "seated_zottman_curl",
     "name": "Seated Zottman Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
@@ -9796,9 +9772,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Zottman Curl (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
@@ -10972,7 +10946,7 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
-    "id": "kb_front_squat_copy",
+    "id": "dumbbell_front_squat",
     "name": "Dumbbell Front Squat",
     "primaryMuscle": "QUADS",
     "secondaryMuscles": [
@@ -10999,9 +10973,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Kettlebell Front Squat (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
       "DeepPatellofemoralShear"
@@ -11878,7 +11850,7 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
-    "id": "bodyweight_calf_raise_copy",
+    "id": "single_leg_standing_bodyweight_calf_raise",
     "name": "Single-Leg Standing Bodyweight Calf Raise",
     "primaryMuscle": "CALVES",
     "secondaryMuscles": [],
@@ -11899,9 +11871,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Standing Bodyweight Calf Raise (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HighAchillesTensileImpact"
@@ -12067,7 +12037,7 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
-    "id": "bicycle_crunch_copy",
+    "id": "oblique_crunch",
     "name": "Oblique Crunch",
     "primaryMuscle": "CORE",
     "secondaryMuscles": [],
@@ -12090,9 +12060,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Bicycle Crunch (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "LumbarFlexionEndRange"
@@ -12167,7 +12135,7 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
-    "id": "lying_leg_raise_copy",
+    "id": "dragon_flag_leg_raise",
     "name": "Dragon Flag Leg Raise",
     "primaryMuscle": "CORE",
     "secondaryMuscles": [],
@@ -12204,7 +12172,7 @@
     ]
   },
   {
-    "id": "lying_leg_raise_copy_copy",
+    "id": "lying_leg_raise_hip_lift",
     "name": "Lying Leg Raise Hip Lift",
     "primaryMuscle": "CORE",
     "secondaryMuscles": [],
@@ -12536,7 +12504,7 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
-    "id": "pallof_press_cable_copy",
+    "id": "cable_standing_oblique_twist",
     "name": "Cable Standing Oblique Twist",
     "primaryMuscle": "CORE",
     "secondaryMuscles": [],
@@ -12559,9 +12527,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Cable Pallof Press (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -14677,7 +14643,7 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
-    "id": "smith_single_leg_split_squat_copy",
+    "id": "smith_machine_bulgarian_split_squat",
     "name": "Smith Machine Bulgarian Split Squat",
     "primaryMuscle": "QUADS",
     "secondaryMuscles": [
@@ -14703,9 +14669,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Single-Leg Smith Machine Split Squat (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
@@ -19416,7 +19380,7 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "kettlebell_flat_bench_press_copy",
+    "id": "single_arm_kettlebell_flat_bench_press",
     "name": "Single-Arm Kettlebell Flat Bench Press",
     "primaryMuscle": "CHEST",
     "secondaryMuscles": [
@@ -19442,9 +19406,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Kettlebell Flat Bench Press (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HorizontalAbductionCapsularShear"
@@ -19715,7 +19677,7 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "suspension_atomic_push_up_copy",
+    "id": "suspension_push_up",
     "name": "Suspension Push-Up",
     "primaryMuscle": "CHEST",
     "secondaryMuscles": [
@@ -19743,9 +19705,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Suspension Atomic Push-Up (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -20231,7 +20191,7 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "weighted_pull_up_copy",
+    "id": "weighted_neutral_grip_pull_up",
     "name": "Weighted Neutral-Grip Pull-Up",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
@@ -20258,9 +20218,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Weighted Pull-Up (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
       "OverheadImpingementArc",
@@ -21174,7 +21132,7 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "plate_loaded_iso_lateral_high_row_copy",
+    "id": "single_arm_plate_loaded_iso_lateral_high_row",
     "name": "Single-Arm Plate-Loaded Iso-Lateral High Row",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
@@ -21200,9 +21158,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Plate-Loaded Iso-Lateral High Row (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "OverheadImpingementArc"
@@ -22044,7 +22000,7 @@
     ]
   },
   {
-    "id": "sled_hand_over_hand_rope_pull_copy",
+    "id": "standing_sled_hand_over_hand_rope_pull",
     "name": "Standing Sled Hand-Over-Hand Rope Pull",
     "primaryMuscle": "BACK",
     "secondaryMuscles": [
@@ -22072,9 +22028,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Sled Hand-Over-Hand Rope Pull (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
@@ -23189,7 +23143,7 @@
     ]
   },
   {
-    "id": "kettlebell_push_press_copy",
+    "id": "kettlebell_push_press_bilateral",
     "name": "Kettlebell Push Press",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
@@ -23217,9 +23171,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Kettlebell Push Press (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
       "AxialCompression",
@@ -23581,7 +23533,7 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "wide_grip_barbell_curl_copy",
+    "id": "wide_grip_ez_bar_curl",
     "name": "Wide-Grip EZ-Bar Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
@@ -23604,8 +23556,7 @@
     "isStretch": false,
     "isYoga": false,
     "aliases": [
-      "Wide-Grip Barbell Curl (Copy)",
-      "EZ-Bar Wide-Grip Barbell Curl"
+      "EZ-Bar Wide-Grip Curl"
     ],
     "isUnilateral": false,
     "mechanicalVectors": [
@@ -23649,7 +23600,7 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "close_grip_barbell_curl_copy",
+    "id": "close_grip_ez_bar_curl",
     "name": "Close-Grip EZ-Bar Curl",
     "primaryMuscle": "BICEPS",
     "secondaryMuscles": [],
@@ -23671,9 +23622,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Close-Grip Barbell Curl (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -27639,7 +27588,7 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "kettlebell_clean_copy",
+    "id": "kettlebell_clean_and_press_unilateral",
     "name": "Kettlebell Clean and Press",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [
@@ -27667,9 +27616,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Kettlebell Clean (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HighGripWristExtensorTorque"
@@ -29042,7 +28989,7 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "smith_machine_seated_calf_raise_copy",
+    "id": "single_leg_smith_machine_seated_calf_raise",
     "name": "Single-Leg Smith Machine Seated Calf Raise",
     "primaryMuscle": "CALVES",
     "secondaryMuscles": [],
@@ -29063,9 +29010,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Smith Machine Seated Calf Raise (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HighAchillesTensileImpact"
@@ -29344,7 +29289,7 @@
     ]
   },
   {
-    "id": "dumbbell_weighted_sit_up_copy",
+    "id": "dumbbell_weighted_overhead_sit_up",
     "name": "Dumbbell Weighted Overhead Sit-Up",
     "primaryMuscle": "CORE",
     "secondaryMuscles": [],
@@ -29367,9 +29312,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Dumbbell Weighted Sit-Up (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
       "LumbarFlexionEndRange"
@@ -30555,7 +30498,7 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "suspension_side_plank_hold_copy_2",
+    "id": "suspension_plank_hold",
     "name": "Suspension Plank Hold",
     "primaryMuscle": "CORE",
     "secondaryMuscles": [
@@ -30580,9 +30523,7 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [
-      "Suspension Side Plank Hold (Copy)"
-    ],
+    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -30594,7 +30535,7 @@
     ]
   },
   {
-    "id": "suspension_side_plank_hold_copy",
+    "id": "suspension_side_bridge",
     "name": "Suspension Side Bridge",
     "primaryMuscle": "CORE",
     "secondaryMuscles": [
@@ -30620,7 +30561,6 @@
     "isStretch": false,
     "isYoga": false,
     "aliases": [
-      "Suspension Side Plank Hold (Copy)",
       "Suspension Side Plank Dips"
     ],
     "isUnilateral": true,
