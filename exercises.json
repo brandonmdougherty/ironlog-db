@@ -4487,8 +4487,8 @@
     "instructions": [
       "Adjust seat height so handles align with upper chest and press smoothly to near lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_incline_chest_press_start.jpg",
+    "endImageUrl": "images/machine_incline_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4520,8 +4520,8 @@
     "instructions": [
       "Keep shoulders depressed and press downward across lower pectorals."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_decline_chest_press_start.jpg",
+    "endImageUrl": "images/machine_decline_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8383,8 +8383,8 @@
     "instructions": [
       "Face away from anchor in a braced plank, lower chest between handles, and press back smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/trx_chest_press_start.jpg",
+    "endImageUrl": "images/trx_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19189,8 +19189,8 @@
     "instructions": [
       "Adjust seat so handles track mid-pec line and drive handles smoothly along the converging arc to peak chest squeeze."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/plate_loaded_converging_chest_press_start.jpg",
+    "endImageUrl": "images/plate_loaded_converging_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19224,8 +19224,8 @@
     "instructions": [
       "Brace upper back firmly against the incline pad and press handles cleanly upward to target upper pectorals."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/plate_loaded_incline_chest_press_start.jpg",
+    "endImageUrl": "images/plate_loaded_incline_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19259,8 +19259,8 @@
     "instructions": [
       "Keep shoulder blades pinned down and press handles downward across lower pecs without rolling shoulders forward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/plate_loaded_decline_chest_press_start.jpg",
+    "endImageUrl": "images/plate_loaded_decline_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19603,7 +19603,7 @@
   },
   {
     "id": "ring_parallel_bar_chest_dip",
-    "name": "Ring / Parallel-Bar Chest Dip",
+    "name": "Ring / Straps Chest Dip",
     "primaryMuscle": "CHEST",
     "secondaryMuscles": [
       "TRICEPS",
@@ -19620,8 +19620,8 @@
     "instructions": [
       "Support body cleanly on gymnastics rings or suspension handles, lean slightly forward, lower to 90 degrees, and lock out."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/ring_parallel_bar_chest_dip_start.jpg",
+    "endImageUrl": "images/ring_parallel_bar_chest_dip_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19629,13 +19629,18 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Ring / Parallel-Bar Chest Dip"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "HorizontalAbductionCapsularShear"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "CHEST"
+    ]
   },
   {
     "id": "suspension_chest_fly",
@@ -19655,8 +19660,8 @@
     "instructions": [
       "Face away from anchor in a braced lean, open straight arms wide with soft elbows, and squeeze chest to return."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_chest_fly_start.jpg",
+    "endImageUrl": "images/suspension_chest_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19692,8 +19697,8 @@
     "instructions": [
       "Hook feet in suspension cradles, perform a clean push-up, then tuck knees sharply toward chest before extending."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_atomic_push_up_start.jpg",
+    "endImageUrl": "images/suspension_atomic_push_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19708,6 +19713,48 @@
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "curated:nsca_acsm"
+  },
+  {
+    "id": "suspension_atomic_push_up_copy",
+    "name": "Suspension Push-Up",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "CORE",
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "equipment": "SUSPENSION_TRAINER",
+    "movementPattern": "HORIZONTAL_PUSH",
+    "targetRegions": [
+      "PECTORALS",
+      "LOWER_ABS",
+      "MID_ABS",
+      "TRICEPS"
+    ],
+    "instructions": [
+      "Hook feet in suspension cradles and perform a clean push-up"
+    ],
+    "startImageUrl": "images/suspension_push_up_start.jpg",
+    "endImageUrl": "images/suspension_push_up_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Suspension Atomic Push-Up (Copy)"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CHEST"
+    ]
   },
   {
     "id": "suspension_single_arm_chest_press",
@@ -19728,8 +19775,8 @@
     "instructions": [
       "Set a wide foot stance facing away from anchor, brace obliques against twist, and press one handle cleanly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_single_arm_chest_press_start.jpg",
+    "endImageUrl": "images/suspension_single_arm_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28827,8 +28874,8 @@
     "instructions": [
       "Hinge smoothly under the lumbar pad with straight unlocked knees, drop heels deep, and drive high onto toes."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_donkey_calf_raise_start.jpg",
+    "endImageUrl": "images/machine_donkey_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28947,8 +28994,8 @@
     "instructions": [
       "Stand on the bottom edge of a hack squat footplate facing in or out and drive powerfully onto big toes."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/hack_squat_machine_calf_raise_start.jpg",
+    "endImageUrl": "images/hack_squat_machine_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30353,8 +30400,8 @@
     "instructions": [
       "Face away from anchor gripping handles, lean forward extending arms overhead keeping ribs tucked, and pull back."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_fallout_start.jpg",
+    "endImageUrl": "images/suspension_fallout_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30490,8 +30537,8 @@
     "instructions": [
       "Place staggered feet in suspension cradles and hold a crisp forearm side plank without dropping hips."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_side_plank_hold_start.jpg",
+    "endImageUrl": "images/suspension_side_plank_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -30506,6 +30553,85 @@
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "curated:nsca_acsm"
+  },
+  {
+    "id": "suspension_side_plank_hold_copy_2",
+    "name": "Suspension Plank Hold",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "GLUTES"
+    ],
+    "equipment": "SUSPENSION_TRAINER",
+    "movementPattern": "CORE_FLEXION",
+    "targetRegions": [
+      "OBLIQUES",
+      "MID_ABS"
+    ],
+    "instructions": [
+      "Place feet in suspension cradles and hold a crisp forearm plank without dropping hips."
+    ],
+    "startImageUrl": null,
+    "endImageUrl": null,
+    "defaultRestSeconds": 90,
+    "trackingType": "TIME",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Suspension Side Plank Hold (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CORE"
+    ]
+  },
+  {
+    "id": "suspension_side_plank_hold_copy",
+    "name": "Suspension Side Bridge",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "GLUTES"
+    ],
+    "equipment": "SUSPENSION_TRAINER",
+    "movementPattern": "CORE_FLEXION",
+    "targetRegions": [
+      "OBLIQUES",
+      "MID_ABS"
+    ],
+    "instructions": [
+      "With both feet suspended in the straps and your bottom hand stacked directly under your shoulder, brace your core and lift your hips from a slight dip until your head, torso, and heels form one straight line without letting your pelvis rotate."
+    ],
+    "startImageUrl": "images/suspension_side_plank_hold_copy_start.jpg",
+    "endImageUrl": "images/suspension_side_plank_hold_copy_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Suspension Side Plank Hold (Copy)",
+      "Suspension Side Plank Dips"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "CORE"
+    ]
   },
   {
     "id": "resistance_band_high_to_low_woodchopper",
