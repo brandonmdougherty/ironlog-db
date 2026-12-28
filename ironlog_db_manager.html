@@ -1630,8 +1630,22 @@
 
     if (editIdx !== null) {
       const ex = exercises[editIdx];
+      const idInput = document.getElementById("mId");
+
+      // Save the new ID if the ID field was unlocked (e.g., freshly cloned exercise)
+      if (!idInput.disabled) {
+        const newId = slugify(idInput.value.trim() || name);
+        if (!newId) return alert("A valid ID is required.");
+        if (exercises.some((e, i) => i !== editIdx && e.id === newId)) {
+          return alert(`ID "${newId}" already exists. Choose a unique ID.`);
+        }
+        ex.id = newId;
+      }
+
       const oldName = ex.name;
-      if (oldName && oldName !== name && !aliases.includes(oldName)) aliases.push(oldName);
+      if (oldName && oldName !== name && !oldName.endsWith(" (Copy)") && !aliases.includes(oldName)) {
+        aliases.push(oldName);
+      }
       const priList = [...modalPrimary];
       ex.name = name;
       ex.primaryMuscle = priList[0];
