@@ -952,7 +952,7 @@
   },
   {
     "id": "barbell_back_squat",
-    "name": "Barbell Back Squat",
+    "name": "Barbell Squat",
     "primaryMuscle": "QUADS",
     "secondaryMuscles": [
       "GLUTES",
@@ -968,7 +968,7 @@
       "MID_ABS"
     ],
     "instructions": [
-      "Set bar securely across upper traps/rear delts and brace 360-degree core.",
+      "Set bar securely across upper traps/rear delts and brace core.",
       "Break at knees and hips simultaneously, tracking knees over toes.",
       "Squat to parallel or below, then drive through mid-foot to stand."
     ],
@@ -981,14 +981,19 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Barbell Back Squat"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "AxialCompression",
       "DeepPatellofemoralShear"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "kotlin:SeedData.kt"
+    "sourceOrigin": "kotlin:SeedData.kt",
+    "primaryMuscles": [
+      "QUADS"
+    ]
   },
   {
     "id": "leg_press",
@@ -2921,8 +2926,8 @@
     "instructions": [
       "Hinge hips high into inverted V and lower crown of head smoothly toward hands."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/pike_pushup_start.jpg",
+    "endImageUrl": "images/pike_pushup_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3364,8 +3369,8 @@
     "instructions": [
       "Form a tight diamond beneath chest and keep elbows tucked along sides."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/diamond_pushup_start.jpg",
+    "endImageUrl": "images/diamond_pushup_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4855,8 +4860,8 @@
     "instructions": [
       "Dip knees shallowly, drive forcefully through heels, and punch barbell overhead."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_push_press_start.jpg",
+    "endImageUrl": "images/barbell_push_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5199,7 +5204,7 @@
   },
   {
     "id": "bench_dip",
-    "name": "Weighted / Bodyweight Bench Dip",
+    "name": "Weighted Bench Dip",
     "primaryMuscle": "TRICEPS",
     "secondaryMuscles": [
       "CHEST",
@@ -5215,8 +5220,8 @@
     "instructions": [
       "Slide hips tight along bench edge, lower to 90 degrees, and lock out triceps."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bench_dip_start.jpg",
+    "endImageUrl": "images/bench_dip_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5224,13 +5229,18 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Weighted / Bodyweight Bench Dip"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "HorizontalAbductionCapsularShear"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
+    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt",
+    "primaryMuscles": [
+      "TRICEPS"
+    ]
   },
   {
     "id": "smith_split_squat",
@@ -8153,10 +8163,10 @@
       "TRICEPS"
     ],
     "instructions": [
-      "Hold the barbell sleeve with both hands at chest height and press upward along the arc while squeezing pecs."
+      "In tall-kneeling position, hold the barbell sleeve with both hands at chest height and press upward along the arc while squeezing pecs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/landmine_chest_press_start.jpg",
+    "endImageUrl": "images/landmine_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8170,7 +8180,10 @@
       "HorizontalAbductionCapsularShear"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
+    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt",
+    "primaryMuscles": [
+      "CHEST"
+    ]
   },
   {
     "id": "pushup_wide_grip",
@@ -9089,8 +9102,8 @@
     "instructions": [
       "Half-kneel or stand holding the barbell sleeve at shoulder height and press smoothly upward along the natural arc."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_landmine_press_start.jpg",
+    "endImageUrl": "images/single_arm_landmine_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9520,8 +9533,8 @@
     "instructions": [
       "Kick up against a wall with braced core, lower head gently toward mat, and press strongly back to lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/handstand_pushup_start.jpg",
+    "endImageUrl": "images/handstand_pushup_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10184,41 +10197,6 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
-    "id": "tricep_dip_parallel_bars",
-    "name": "Tricep Dips",
-    "primaryMuscle": "TRICEPS",
-    "secondaryMuscles": [
-      "CHEST",
-      "SHOULDERS"
-    ],
-    "equipment": "BODYWEIGHT",
-    "movementPattern": "HORIZONTAL_PUSH",
-    "targetRegions": [
-      "TRICEPS",
-      "PECTORALS",
-      "ANTERIOR_DELTOIDS"
-    ],
-    "instructions": [
-      "Stay upright on parallel bars with elbows tucked close to ribs, lower to 90 degrees, and press back up."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": false,
-    "mechanicalVectors": [
-      "HorizontalAbductionCapsularShear"
-    ],
-    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
-  },
-  {
     "id": "band_tricep_pushdown",
     "name": "Resistance Band Tricep Pushdown",
     "primaryMuscle": "TRICEPS",
@@ -10295,8 +10273,8 @@
     "instructions": [
       "Take a narrow bench grip, lower bar toward neck/chin with elbows forward in a hybrid skullcrusher-press, and lock out."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/jm_press_start.jpg",
+    "endImageUrl": "images/jm_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10884,38 +10862,6 @@
     "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
   },
   {
-    "id": "sissy_squat",
-    "name": "Sissy Squat",
-    "primaryMuscle": "QUADS",
-    "secondaryMuscles": [
-      "CORE"
-    ],
-    "equipment": "BODYWEIGHT",
-    "movementPattern": "SQUAT",
-    "targetRegions": [
-      "QUADS"
-    ],
-    "instructions": [
-      "Keep hips extended as you lean torso back and drive knees forward on balls of feet for maximal quad stretch."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": false,
-    "mechanicalVectors": [
-      "DeepPatellofemoralShear"
-    ],
-    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
-  },
-  {
     "id": "jump_squat",
     "name": "Jump Squat",
     "primaryMuscle": "QUADS",
@@ -10933,8 +10879,8 @@
     "instructions": [
       "Drop into a crisp quarter-to-half squat, explode vertically, and absorb landing softly through mid-foot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/jump_squat_start.jpg",
+    "endImageUrl": "images/jump_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11267,8 +11213,8 @@
     "instructions": [
       "Drive powerfully through the floor into triple extension, pull under bar swiftly, and catch in a crisp quarter-squat."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_power_clean_start.jpg",
+    "endImageUrl": "images/barbell_power_clean_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11718,8 +11664,8 @@
     "instructions": [
       "Start on all fours with neutral spine and drive one heel upward toward the ceiling keeping knee at 90 degrees."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/donkey_kick_start.jpg",
+    "endImageUrl": "images/donkey_kick_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -12009,8 +11955,8 @@
     "instructions": [
       "Rest barbell across upper back, lower heels fully on a block, and drive strongly to peak calf contraction."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_standing_calf_raise_start.jpg",
+    "endImageUrl": "images/barbell_standing_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -18855,8 +18801,8 @@
     "instructions": [
       "Grip bar underhand slightly wider than shoulders, tuck elbows in smoothly, lower to lower chest, and press to lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_reverse_grip_bench_press_start.jpg",
+    "endImageUrl": "images/barbell_reverse_grip_bench_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22146,8 +22092,8 @@
     "instructions": [
       "Sit flat on the floor with straight legs extended in a V and press barbell strictly overhead with tall posture."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_z_press_start.jpg",
+    "endImageUrl": "images/barbell_z_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22184,8 +22130,8 @@
     "instructions": [
       "Kneel on the pressing-side knee, squeeze glute and ribs down, and press landmine sleeve smoothly up and forward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/half_kneeling_landmine_press_start.jpg",
+    "endImageUrl": "images/half_kneeling_landmine_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23296,8 +23242,8 @@
     "instructions": [
       "Snap hips explosively to float kettlebell upward and punch hand smoothly through the handle at lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_snatch_start.jpg",
+    "endImageUrl": "images/kettlebell_snatch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23538,8 +23484,8 @@
     "instructions": [
       "Hold a braced vertical handstand facing or backed against a wall pushing tall through shoulders."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/wall_handstand_hold_start.jpg",
+    "endImageUrl": "images/wall_handstand_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -25006,8 +24952,8 @@
     "instructions": [
       "Wear a dip belt keeping torso upright and elbows tight to ribs, lower to 90 degrees, and lock out."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/weighted_parallel_bar_tricep_dip_start.jpg",
+    "endImageUrl": "images/weighted_parallel_bar_tricep_dip_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25025,7 +24971,7 @@
   },
   {
     "id": "bodyweight_tricep_extension_bar_bench",
-    "name": "Bodyweight Tricep Extension (Bar / Bench)",
+    "name": "Bodyweight Bench Dip",
     "primaryMuscle": "TRICEPS",
     "secondaryMuscles": [
       "CORE"
@@ -25039,8 +24985,8 @@
     "instructions": [
       "Grip a waist-high bar or bench edge in a straight plank, bend elbows lowering forehead under bar, and press back."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_tricep_extension_bar_bench_start.jpg",
+    "endImageUrl": "images/bodyweight_tricep_extension_bar_bench_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25048,13 +24994,18 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Bodyweight Tricep Extension (Bar / Bench)"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "TRICEPS"
+    ]
   },
   {
     "id": "close_grip_push_up",
@@ -25075,8 +25026,8 @@
     "instructions": [
       "Place hands just inside shoulder width keeping elbows brushing ribs throughout every rep."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/close_grip_push_up_start.jpg",
+    "endImageUrl": "images/close_grip_push_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25255,44 +25206,6 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "barbell_low_bar_back_squat",
-    "name": "Barbell Low-Bar Back Squat",
-    "primaryMuscle": "QUADS",
-    "secondaryMuscles": [
-      "GLUTES",
-      "HAMSTRINGS",
-      "BACK"
-    ],
-    "equipment": "BARBELL",
-    "movementPattern": "SQUAT",
-    "targetRegions": [
-      "QUADS",
-      "GLUTES",
-      "HAMSTRINGS",
-      "LOWER_BACK"
-    ],
-    "instructions": [
-      "Shelf barbell across rear delts, brace trunk hard, hinge hips back smoothly, and drive out of the hole."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": false,
-    "mechanicalVectors": [
-      "AxialCompression",
-      "DeepPatellofemoralShear"
-    ],
-    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
     "id": "barbell_overhead_squat",
     "name": "Barbell Overhead Squat",
     "primaryMuscle": "QUADS",
@@ -25348,8 +25261,8 @@
     "instructions": [
       "Elevate heels on a squat wedge or plates to maximize upright torso and knee flexion for quad emphasis."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_heel_elevated_squat_start.jpg",
+    "endImageUrl": "images/barbell_heel_elevated_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25531,8 +25444,8 @@
     "instructions": [
       "Hold the barbell sleeve tight at sternum facing the landmine anchor and squat upright along the natural arc."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_landmine_squat_start.jpg",
+    "endImageUrl": "images/barbell_landmine_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25542,42 +25455,6 @@
     "isYoga": false,
     "aliases": [],
     "isUnilateral": false,
-    "mechanicalVectors": [
-      "AxialCompression",
-      "DeepPatellofemoralShear"
-    ],
-    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
-    "id": "barbell_landmine_split_squat",
-    "name": "Barbell Landmine Split Squat",
-    "primaryMuscle": "QUADS",
-    "secondaryMuscles": [
-      "GLUTES",
-      "CORE"
-    ],
-    "equipment": "BARBELL",
-    "movementPattern": "SQUAT",
-    "targetRegions": [
-      "QUADS",
-      "GLUTES",
-      "MID_ABS"
-    ],
-    "instructions": [
-      "Hold landmine sleeve at chest or front-leg shoulder in a split stance and drop straight down smoothly."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
       "DeepPatellofemoralShear"
@@ -25603,44 +25480,8 @@
     "instructions": [
       "Hold landmine barbell sleeve at chest and step smoothly backward into a deep controlled lunge."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": true,
-    "mechanicalVectors": [
-      "AxialCompression",
-      "DeepPatellofemoralShear"
-    ],
-    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
-    "id": "barbell_landmine_lateral_squat",
-    "name": "Barbell Landmine Lateral Squat",
-    "primaryMuscle": "QUADS",
-    "secondaryMuscles": [
-      "GLUTES",
-      "HAMSTRINGS"
-    ],
-    "equipment": "BARBELL",
-    "movementPattern": "SQUAT",
-    "targetRegions": [
-      "QUADS",
-      "ADDUCTORS",
-      "GLUTES"
-    ],
-    "instructions": [
-      "Hold landmine sleeve at sternum in a wide stance and shift laterally from hip to hip cleanly."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_landmine_reverse_lunge_start.jpg",
+    "endImageUrl": "images/barbell_landmine_reverse_lunge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25678,8 +25519,8 @@
     "instructions": [
       "Squat cleanly in the front rack and transfer upward leg drive seamlessly into an overhead barbell press."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_thruster_start.jpg",
+    "endImageUrl": "images/barbell_thruster_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25726,42 +25567,6 @@
     "isYoga": false,
     "aliases": [],
     "isUnilateral": false,
-    "mechanicalVectors": [
-      "AxialCompression",
-      "DeepPatellofemoralShear"
-    ],
-    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
-    "id": "trap_bar_split_squat",
-    "name": "Trap Bar Split Squat",
-    "primaryMuscle": "QUADS",
-    "secondaryMuscles": [
-      "GLUTES",
-      "HAMSTRINGS"
-    ],
-    "equipment": "BARBELL",
-    "movementPattern": "SQUAT",
-    "targetRegions": [
-      "QUADS",
-      "GLUTES",
-      "HAMSTRINGS"
-    ],
-    "instructions": [
-      "Set a long staggered stance centered inside a trap bar and drive smoothly upward through the front foot."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": true,
     "mechanicalVectors": [
       "AxialCompression",
       "DeepPatellofemoralShear"
@@ -26448,8 +26253,8 @@
     "instructions": [
       "Rack one kettlebell on one shoulder while keeping torso completely upright and square throughout the squat."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_offset_single_rack_squat_start.jpg",
+    "endImageUrl": "images/kettlebell_offset_single_rack_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26553,8 +26358,8 @@
     "instructions": [
       "Cup kettlebell at chest in a wide stance and glide deeply into one hip keeping opposite heel down."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_cossack_squat_start.jpg",
+    "endImageUrl": "images/kettlebell_cossack_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27133,8 +26938,8 @@
     "instructions": [
       "Hinge barbell cleanly above knees, explode into triple extension, and catch crisply in front rack."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_hang_power_clean_start.jpg",
+    "endImageUrl": "images/barbell_hang_power_clean_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27732,8 +27537,8 @@
     "instructions": [
       "Place rear foot on toes as a kickstand and hinge cleanly over front leg holding kettlebell(s)."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_b_stance_rdl_start.jpg",
+    "endImageUrl": "images/kettlebell_b_stance_rdl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27769,8 +27574,8 @@
     "instructions": [
       "Drive kettlebell smoothly from between legs via hip snap into a soft vertical-forearm rack catch."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_clean_start.jpg",
+    "endImageUrl": "images/kettlebell_clean_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27785,6 +27590,48 @@
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
     "sourceOrigin": "curated:nsca_acsm"
+  },
+  {
+    "id": "kettlebell_clean_copy",
+    "name": "Kettlebell Clean and Press",
+    "primaryMuscle": "HAMSTRINGS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "BACK",
+      "CORE"
+    ],
+    "equipment": "KETTLEBELL",
+    "movementPattern": "HINGE",
+    "targetRegions": [
+      "HAMSTRINGS",
+      "GLUTES",
+      "TRAPS",
+      "FOREARMS"
+    ],
+    "instructions": [
+      "Hike the kettlebell back between your thighs, then snap your hips forward while keeping your elbow tucked close to your ribs to punch your hand smoothly through the handle into the front rack position. Brace your core and squeeze your glutes to keep your rib cage down as you press the bell straight overhead to full elbow lockout, then pull it back down into the rack before hinging into the next rep."
+    ],
+    "startImageUrl": "images/kettlebell_clean_and_press_start.jpg",
+    "endImageUrl": "images/kettlebell_clean_and_press_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Kettlebell Clean (Copy)"
+    ],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "HighGripWristExtensorTorque"
+    ],
+    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "HAMSTRINGS"
+    ]
   },
   {
     "id": "suspension_hamstring_curl",
@@ -28712,40 +28559,6 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "bodyweight_side_lying_hip_raise_star_plank_raise",
-    "name": "Bodyweight Side-Lying Hip Raise (Star Plank Raise)",
-    "primaryMuscle": "GLUTES",
-    "secondaryMuscles": [
-      "CORE",
-      "SHOULDERS"
-    ],
-    "equipment": "BODYWEIGHT",
-    "movementPattern": "HINGE",
-    "targetRegions": [
-      "GLUTES",
-      "OBLIQUES"
-    ],
-    "instructions": [
-      "Start in a bent-knee side plank, lower bottom hip smoothly to floor, and drive hips up while abducting top leg."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": true,
-    "mechanicalVectors": [
-      "NeutralUnloadedStabilization"
-    ],
-    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
     "id": "bodyweight_curtsy_lunge",
     "name": "Bodyweight Curtsy Lunge",
     "primaryMuscle": "GLUTES",
@@ -28952,8 +28765,8 @@
     "instructions": [
       "Sit on a bench with balls of feet on a raised block and a padded barbell over knees, pressing smoothly up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/barbell_seated_calf_raise_start.jpg",
+    "endImageUrl": "images/barbell_seated_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28964,39 +28777,6 @@
     "aliases": [],
     "isUnilateral": false,
     "mechanicalVectors": [
-      "HighAchillesTensileImpact"
-    ],
-    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
-    "id": "barbell_single_leg_standing_calf_raise",
-    "name": "Single-Leg Barbell Standing Calf Raise",
-    "primaryMuscle": "CALVES",
-    "secondaryMuscles": [],
-    "equipment": "BARBELL",
-    "movementPattern": "CALF_RAISE",
-    "targetRegions": [
-      "CALVES"
-    ],
-    "instructions": [
-      "Hold a barbell across upper back in a rack standing on one foot over a block and press through full ankle range."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [
-      "Barbell Single-Leg Standing Calf Raise"
-    ],
-    "isUnilateral": true,
-    "mechanicalVectors": [
-      "AxialCompression",
       "HighAchillesTensileImpact"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
@@ -29262,8 +29042,8 @@
     "instructions": [
       "Hold a kettlebell in the working-side hand standing on a step edge and press smoothly to full height."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_single_leg_calf_raise_start.jpg",
+    "endImageUrl": "images/kettlebell_single_leg_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29910,8 +29690,8 @@
     "instructions": [
       "Hold a braced wide-stance plank and drag kettlebell steadily side-to-side under torso without twisting."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kettlebell_plank_drag_start.jpg",
+    "endImageUrl": "images/kettlebell_plank_drag_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30227,8 +30007,8 @@
     "instructions": [
       "Lock a tight hollow body shape with lower back rounded into mat and rock smoothly without breaking form."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/hollow_body_rock_start.jpg",
+    "endImageUrl": "images/hollow_body_rock_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30317,7 +30097,7 @@
   },
   {
     "id": "side_plank_with_hip_dip",
-    "name": "Side Plank with Hip Dip",
+    "name": "Side-Lying Hip Dip",
     "primaryMuscle": "CORE",
     "secondaryMuscles": [
       "SHOULDERS",
@@ -30341,13 +30121,18 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Side Plank with Hip Dip"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "HorizontalAbductionCapsularShear"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "CORE"
+    ]
   },
   {
     "id": "side_plank_rotation_thread_through",
@@ -30365,8 +30150,8 @@
     "instructions": [
       "Hold a side plank and smoothly reach top arm underneath torso before opening cleanly back to ceiling."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/side_plank_rotation_thread_through_start.jpg",
+    "endImageUrl": "images/side_plank_rotation_thread_through_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -37884,8 +37669,8 @@
     "instructions": [
       "Push off laterally from your outside leg to bound side-to-side, landing softly on the opposite foot with knee tracking over middle toes and trailing leg sweeping cleanly behind."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_skater_hops_start.jpg",
+    "endImageUrl": "images/bodyweight_skater_hops_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
