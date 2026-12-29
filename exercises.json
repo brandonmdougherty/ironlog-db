@@ -11602,8 +11602,8 @@
     "instructions": [
       "Brace core against pad and press footplate backward to full glute squeeze without overarching lower back."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_glute_kickback_start.jpg",
+    "endImageUrl": "images/machine_glute_kickback_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28097,40 +28097,6 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "dumbbell_glute_biased_step_up",
-    "name": "Dumbbell Glute-Biased Step-Up",
-    "primaryMuscle": "GLUTES",
-    "secondaryMuscles": [
-      "QUADS",
-      "HAMSTRINGS"
-    ],
-    "equipment": "DUMBBELL",
-    "movementPattern": "SQUAT",
-    "targetRegions": [
-      "GLUTES",
-      "QUADS"
-    ],
-    "instructions": [
-      "Lean torso forward ~20 degrees over a knee-high box holding dumbbells and drive strictly through lead glute."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": true,
-    "mechanicalVectors": [
-      "DeepPatellofemoralShear"
-    ],
-    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
     "id": "cable_bent_over_glute_kickback",
     "name": "Cable Bent-Over Glute Kickback",
     "primaryMuscle": "GLUTES",
@@ -28176,8 +28142,8 @@
     "instructions": [
       "Sit on a bench perpendicular to a low pulley with an ankle/knee cuff and abduct thigh smoothly outward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_seated_hip_abduction_start.jpg",
+    "endImageUrl": "images/cable_seated_hip_abduction_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28239,8 +28205,8 @@
     "instructions": [
       "Stand upright in a multi-hip station with pad against outer thigh and sweep leg cleanly outward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/standing_machine_hip_abduction_start.jpg",
+    "endImageUrl": "images/standing_machine_hip_abduction_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28305,8 +28271,8 @@
     "instructions": [
       "Brace torso on pad, place midfoot squarely on footplate, and drive smoothly back to hip extension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/plate_loaded_standing_glute_kickback_start.jpg",
+    "endImageUrl": "images/plate_loaded_standing_glute_kickback_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28614,8 +28580,8 @@
     "instructions": [
       "Anchor a heavy band across hips under feet or dumbbells and thrust cleanly on a bench."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_hip_thrust_start.jpg",
+    "endImageUrl": "images/resistance_band_hip_thrust_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28740,8 +28706,8 @@
     "instructions": [
       "Sit on a bench with a heavy mini-band above knees and drive knees forcefully outward holding 1 second."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_seated_hip_abduction_start.jpg",
+    "endImageUrl": "images/resistance_band_seated_hip_abduction_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
