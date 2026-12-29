@@ -9316,8 +9316,8 @@
     "instructions": [
       "Stand on the center of the band and raise arms smoothly to shoulder height in the scapular plane."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_lateral_raise_start.jpg",
+    "endImageUrl": "images/band_lateral_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9351,8 +9351,8 @@
     "instructions": [
       "Stand on band with handles racked at shoulders, brace core, and press overhead with full control."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_overhead_press_start.jpg",
+    "endImageUrl": "images/band_overhead_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10183,8 +10183,8 @@
     "instructions": [
       "Anchor band overhead, pin elbows tightly to sides, and extend hands downward to full lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_tricep_pushdown_start.jpg",
+    "endImageUrl": "images/band_tricep_pushdown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -10213,8 +10213,8 @@
     "instructions": [
       "Anchor band under back foot, bring hands overhead with elbows tucked, and extend straight up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_overhead_tricep_extension_start.jpg",
+    "endImageUrl": "images/band_overhead_tricep_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11001,8 +11001,8 @@
     "instructions": [
       "Stand on band and loop top over shoulders, sit back to parallel, and accelerate upward against band tension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_squat_start.jpg",
+    "endImageUrl": "images/band_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11256,8 +11256,8 @@
     "instructions": [
       "Bridge hips up with heels on stability ball, curl ball smoothly toward glutes while keeping hips high."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/swiss_ball_hamstring_curl_start.jpg",
+    "endImageUrl": "images/swiss_ball_hamstring_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11395,10 +11395,10 @@
       "CALVES"
     ],
     "instructions": [
-      "Loop band around low anchor and ankles while lying prone, keep hips flat, and curl heels toward glutes."
+      "Loop band around low anchor and ankle sitting edge of bench, keep hips flat, and curl heel toward glutes."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_leg_curl_start.jpg",
+    "endImageUrl": "images/band_leg_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11407,12 +11407,15 @@
     "isStretch": false,
     "isYoga": false,
     "aliases": [],
-    "isUnilateral": false,
+    "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
+    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt",
+    "primaryMuscles": [
+      "HAMSTRINGS"
+    ]
   },
   {
     "id": "band_good_morning",
@@ -11432,8 +11435,8 @@
     "instructions": [
       "Stand on band looped behind neck/upper traps, push hips back with neutral spine, and drive upright."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_good_morning_start.jpg",
+    "endImageUrl": "images/band_good_morning_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23284,8 +23287,8 @@
     "instructions": [
       "Stand on band holding handles overhand and raise straight arms smoothly to shoulder height."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_front_raise_start.jpg",
+    "endImageUrl": "images/resistance_band_front_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23317,8 +23320,8 @@
     "instructions": [
       "Stand centered on loop band and pull elbows out and up to upper-chest height."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_upright_row_start.jpg",
+    "endImageUrl": "images/resistance_band_upright_row_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23353,8 +23356,8 @@
     "instructions": [
       "Anchor band under same-side foot and press handle straight overhead with braced ribs."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_single_arm_overhead_press_start.jpg",
+    "endImageUrl": "images/resistance_band_single_arm_overhead_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25163,8 +25166,8 @@
     "instructions": [
       "Anchor band overhead, lock upper arm to side, and press single handle cleanly down to lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_single_arm_pushdown_start.jpg",
+    "endImageUrl": "images/resistance_band_single_arm_pushdown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25195,8 +25198,8 @@
     "instructions": [
       "Anchor band low in front, hinge torso forward pinning elbow at ribs, and extend forearm back smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_tricep_kickback_start.jpg",
+    "endImageUrl": "images/resistance_band_tricep_kickback_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26794,8 +26797,8 @@
     "instructions": [
       "Anchor a heavy loop band under the lead foot and over shoulders, dropping smoothly and driving up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_split_squat_start.jpg",
+    "endImageUrl": "images/resistance_band_split_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27107,39 +27110,6 @@
       "HighGripWristExtensorTorque"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
-    "id": "dumbbell_lying_leg_curl",
-    "name": "Dumbbell Lying Leg Curl",
-    "primaryMuscle": "HAMSTRINGS",
-    "secondaryMuscles": [
-      "CALVES"
-    ],
-    "equipment": "DUMBBELL",
-    "movementPattern": "HINGE",
-    "targetRegions": [
-      "HAMSTRINGS",
-      "CALVES"
-    ],
-    "instructions": [
-      "Lie prone on a flat bench gripping a dumbbell snugly between feet and curl smoothly toward glutes."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": false,
-    "mechanicalVectors": [
-      "NeutralUnloadedStabilization"
-    ],
-    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
@@ -27762,8 +27732,8 @@
     "instructions": [
       "Elevate hips with one heel centered on a stability ball and curl ball smoothly toward glutes."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_stability_ball_hamstring_curl_start.jpg",
+    "endImageUrl": "images/single_leg_stability_ball_hamstring_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27832,8 +27802,8 @@
     "instructions": [
       "Anchor a loop band beneath the stance foot, hinge hips straight back keeping spine flat, and stand tall."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_single_leg_rdl_start.jpg",
+    "endImageUrl": "images/resistance_band_single_leg_rdl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27869,8 +27839,8 @@
     "instructions": [
       "Anchor a heavy band low behind you, step forward to load tension, hinge hips back, and snap glutes through."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_pull_through_start.jpg",
+    "endImageUrl": "images/resistance_band_pull_through_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28676,8 +28646,8 @@
     "instructions": [
       "Place a mini-band around ankles holding a support and sweep one straight leg smoothly out to the side."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_standing_hip_abduction_start.jpg",
+    "endImageUrl": "images/resistance_band_standing_hip_abduction_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29073,8 +29043,8 @@
     "instructions": [
       "Sit with leg straight and heavy band looped around ball of foot, pressing smoothly into full plantarflexion."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_seated_calf_press_start.jpg",
+    "endImageUrl": "images/resistance_band_seated_calf_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -29103,8 +29073,8 @@
     "instructions": [
       "Anchor band low in front of forefoot while seated and pull toes forcefully back toward shin."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_seated_tibialis_dorsiflexion_start.jpg",
+    "endImageUrl": "images/resistance_band_seated_tibialis_dorsiflexion_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
