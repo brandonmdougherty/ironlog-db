@@ -10890,8 +10890,8 @@
     "instructions": [
       "Swing arms back, jump explosively onto the box landing softly in an athletic half-squat, and step down safely."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/box_jump_start.jpg",
+    "endImageUrl": "images/box_jump_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15116,8 +15116,8 @@
     "instructions": [
       "Step off a low box, absorb impact briefly through mid-foot, and immediately rebound vertically for maximal height."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_plyometric_box_depth_jump_start.jpg",
+    "endImageUrl": "images/sc_plyometric_box_depth_jump_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15151,10 +15151,10 @@
       "CALVES"
     ],
     "instructions": [
-      "Stand beside a plyo box in an athletic stance, jump laterally onto the box landing softly with knees aligned, and step down."
+      "Stand beside a plyo box/bench in an athletic stance, jump laterally onto the box landing softly with knees aligned, and step down."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_plyometric_box_lateral_jump_start.jpg",
+    "endImageUrl": "images/sc_plyometric_box_lateral_jump_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15170,7 +15170,10 @@
       "HighAchillesTensileImpact"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "v4.7:sc"
+    "sourceOrigin": "v4.7:sc",
+    "primaryMuscles": [
+      "QUADS"
+    ]
   },
   {
     "id": "sc_plyometric_box_lateral_step_up_to_jump",
@@ -15190,8 +15193,8 @@
     "instructions": [
       "Stand sideways to a plyo box with inside foot planted on top; drive powerfully through that leg into a vertical hop and land softly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_plyometric_box_lateral_step_up_to_jump_start.jpg",
+    "endImageUrl": "images/sc_plyometric_box_lateral_step_up_to_jump_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15208,6 +15211,46 @@
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
     "sourceOrigin": "v4.7:sc"
+  },
+  {
+    "id": "lateral_step_up",
+    "name": "Lateral Step-Up",
+    "primaryMuscle": "QUADS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "CALVES"
+    ],
+    "equipment": "BODYWEIGHT",
+    "movementPattern": "SQUAT",
+    "targetRegions": [
+      "QUADS",
+      "GLUTES",
+      "CALVES"
+    ],
+    "instructions": [
+      "Stand sideways to a bench/box with inside foot planted on top; drive powerfully through that leg stepping up onto the bench/box."
+    ],
+    "startImageUrl": "images/lateral_step_up_start.jpg",
+    "endImageUrl": "images/lateral_step_up_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [],
+    "isUnilateral": true,
+    "mechanicalVectors": [
+      "AxialCompression",
+      "DeepPatellofemoralShear",
+      "HighAchillesTensileImpact"
+    ],
+    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "QUADS"
+    ]
   },
   {
     "id": "sc_plyometric_box_single_leg_hop_jump",
@@ -15227,8 +15270,8 @@
     "instructions": [
       "Balance on one leg facing a low plyo box, dip into a quarter-squat, jump onto the box, and stick a controlled single-leg landing."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_plyometric_box_single_leg_hop_jump_start.jpg",
+    "endImageUrl": "images/sc_plyometric_box_single_leg_hop_jump_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15266,8 +15309,8 @@
     "instructions": [
       "Stand 2-3 feet behind a plyo box, swing arms back in an athletic hinge, and project forward and upward to land softly on top."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_plyometric_box_broad_jump_to_box_start.jpg",
+    "endImageUrl": "images/sc_plyometric_box_broad_jump_to_box_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15334,7 +15377,7 @@
       "GLUTES",
       "CALVES"
     ],
-    "equipment": "PLYO_BOX",
+    "equipment": "BODYWEIGHT",
     "movementPattern": "SQUAT",
     "targetRegions": [
       "QUADS",
@@ -15344,8 +15387,8 @@
     "instructions": [
       "Plant lead foot firmly on the box and drive explosively through the heel while punching the opposite knee high at the top."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_plyometric_box_explosive_step_up_knee_drive_start.jpg",
+    "endImageUrl": "images/sc_plyometric_box_explosive_step_up_knee_drive_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15369,7 +15412,7 @@
       "TRICEPS",
       "CORE"
     ],
-    "equipment": "PLYO_BOX",
+    "equipment": "BODYWEIGHT",
     "movementPattern": "VERTICAL_PUSH",
     "targetRegions": [
       "ANTERIOR_DELTOIDS",
@@ -15379,8 +15422,8 @@
     "instructions": [
       "Place toes on a plyo box with hips stacked high over hands, lower head smoothly toward the floor, and press back to lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_plyometric_box_pike_push_up_start.jpg",
+    "endImageUrl": "images/sc_plyometric_box_pike_push_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15404,7 +15447,7 @@
       "SHOULDERS",
       "QUADS"
     ],
-    "equipment": "PLYO_BOX",
+    "equipment": "BODYWEIGHT",
     "movementPattern": "CORE_FLEXION",
     "targetRegions": [
       "LOWER_ABS",
@@ -15469,13 +15512,13 @@
   },
   {
     "id": "sc_plyometric_box_hip_thrust_glute_bridge",
-    "name": "Feet-Elevated Box Glute Bridge",
+    "name": "Feet-Elevated Glute Bridge",
     "primaryMuscle": "GLUTES",
     "secondaryMuscles": [
       "HAMSTRINGS",
       "CORE"
     ],
-    "equipment": "PLYO_BOX",
+    "equipment": "BODYWEIGHT",
     "movementPattern": "HINGE",
     "targetRegions": [
       "GLUTES",
@@ -15484,8 +15527,8 @@
     "instructions": [
       "Lie supine with heels elevated on a low plyo box, brace core, and drive hips into full extension squeezing glutes at the top."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_plyometric_box_hip_thrust_glute_bridge_start.jpg",
+    "endImageUrl": "images/sc_plyometric_box_hip_thrust_glute_bridge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15493,50 +15536,18 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Feet-Elevated Box Glute Bridge"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "v4.7:sc"
-  },
-  {
-    "id": "sc_plyometric_box_skater_lateral_bound_to_box",
-    "name": "Lateral Skater Bound to Box",
-    "primaryMuscle": "GLUTES",
-    "secondaryMuscles": [
-      "QUADS",
-      "CALVES"
-    ],
-    "equipment": "PLYO_BOX",
-    "movementPattern": "SQUAT",
-    "targetRegions": [
-      "GLUTES",
-      "QUADS",
-      "CALVES"
-    ],
-    "instructions": [
-      "Push off laterally from your outside leg and bound onto a low plyo box, absorbing landing smoothly on the lead leg."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": true,
-    "mechanicalVectors": [
-      "AxialCompression",
-      "DeepPatellofemoralShear",
-      "HighAchillesTensileImpact"
-    ],
-    "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "v4.7:sc"
+    "sourceOrigin": "v4.7:sc",
+    "primaryMuscles": [
+      "GLUTES"
+    ]
   },
   {
     "id": "sc_dumbbell_preacher_curl_bilateral",
@@ -23379,8 +23390,8 @@
     "instructions": [
       "Lean back holding suspension straps and sweep straight arms smoothly upward into a tall Y."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_y_fly_start.jpg",
+    "endImageUrl": "images/suspension_y_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23413,8 +23424,8 @@
     "instructions": [
       "Lean back keeping body rigid and open straight arms horizontally into a T squeezing rear delts."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_t_fly_reverse_fly_start.jpg",
+    "endImageUrl": "images/suspension_t_fly_reverse_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23447,8 +23458,8 @@
     "instructions": [
       "Pull handles smoothly toward temples while externally rotating thumbs behind ears."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_face_pull_start.jpg",
+    "endImageUrl": "images/suspension_face_pull_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25087,8 +25098,8 @@
     "instructions": [
       "Face away from anchor in a braced lean, lower forehead smoothly between hands, and extend arms straight."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_tricep_extension_start.jpg",
+    "endImageUrl": "images/suspension_tricep_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25120,8 +25131,8 @@
     "instructions": [
       "Brace core tightly facing away holding one handle and extend elbow strictly without twisting torso."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_single_arm_tricep_extension_start.jpg",
+    "endImageUrl": "images/suspension_single_arm_tricep_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26680,8 +26691,8 @@
     "instructions": [
       "Lightly grip suspension handles for balance as you descend full depth on one leg and drive up."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_assisted_pistol_squat_start.jpg",
+    "endImageUrl": "images/suspension_assisted_pistol_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26716,8 +26727,8 @@
     "instructions": [
       "Hook rear foot inside a single suspension cradle, drop smoothly straight down, and drive upright."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_bulgarian_split_squat_start.jpg",
+    "endImageUrl": "images/suspension_bulgarian_split_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26749,8 +26760,8 @@
     "instructions": [
       "Hold handles lightly with proud chest and sink cleanly into a deep upright squat."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_squat_start.jpg",
+    "endImageUrl": "images/suspension_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27645,8 +27656,8 @@
     "instructions": [
       "Place heels in low suspension cradles, bridge hips level, and curl heels smoothly toward glutes."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_hamstring_curl_start.jpg",
+    "endImageUrl": "images/suspension_hamstring_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27680,8 +27691,8 @@
     "instructions": [
       "Hook one heel in a suspension cradle keeping hips elevated and curl strictly with one hamstring."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_single_leg_hamstring_curl_start.jpg",
+    "endImageUrl": "images/suspension_single_leg_hamstring_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
