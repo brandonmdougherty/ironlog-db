@@ -129,8 +129,8 @@
       "Keep shoulders packed down away from ears.",
       "Press forward smoothly to near lockout and control the eccentric."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_chest_press_start.jpg",
+    "endImageUrl": "images/machine_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1261,8 +1261,8 @@
       "Sweep leg straight back and slightly out without twisting hips.",
       "Control return smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_glute_kickback_start.jpg",
+    "endImageUrl": "images/cable_glute_kickback_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1967,8 +1967,8 @@
     "instructions": [
       "Keep chest proud and sweep forearms together without letting shoulders roll forward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/pec_deck_fly_start.jpg",
+    "endImageUrl": "images/pec_deck_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3327,8 +3327,8 @@
     "instructions": [
       "Keep torso upright and drive handles down through palms to full tricep contraction."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_tricep_dip_start.jpg",
+    "endImageUrl": "images/machine_tricep_dip_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3989,8 +3989,8 @@
     "instructions": [
       "Stand facing away from low pulley, hinge hips far back, and lock glutes forward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_pull_through_start.jpg",
+    "endImageUrl": "images/cable_pull_through_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4343,8 +4343,8 @@
     "instructions": [
       "Hold one dumbbell at side, bend laterally toward weighted side, and pull back upright with obliques."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_side_bend_start.jpg",
+    "endImageUrl": "images/dumbbell_side_bend_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -8326,8 +8326,8 @@
     "instructions": [
       "Keep soft elbows and sweep band handles together in front of your sternum with a 1-second squeeze."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_chest_fly_start.jpg",
+    "endImageUrl": "images/band_chest_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11569,8 +11569,8 @@
     "instructions": [
       "Secure hip belt/pad snugly, keep shins vertical at top, and pause 1 second at full hip extension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_hip_thrust_start.jpg",
+    "endImageUrl": "images/machine_hip_thrust_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11701,8 +11701,8 @@
     "instructions": [
       "Place mini-band above knees, press knees outward gently, and bridge hips up with strong glute squeeze."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_glute_bridge_start.jpg",
+    "endImageUrl": "images/band_glute_bridge_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11734,8 +11734,8 @@
     "instructions": [
       "Place mini-band around ankles or above knees, drop into a quarter-squat, and take controlled lateral steps keeping tension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/band_lateral_walk_start.jpg",
+    "endImageUrl": "images/band_lateral_walk_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11764,8 +11764,8 @@
     "instructions": [
       "Attach ankle cuff to low pulley, stand tall holding frame, and sweep leg smoothly out to the side."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_hip_abduction_start.jpg",
+    "endImageUrl": "images/cable_hip_abduction_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -15414,8 +15414,8 @@
     "instructions": [
       "Grip the edges of a plyo box in a tight incline plank and drive knees rapidly toward chest while keeping hips level."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/sc_plyometric_box_mountain_climbers_start.jpg",
+    "endImageUrl": "images/sc_plyometric_box_mountain_climbers_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19083,8 +19083,8 @@
     "instructions": [
       "Anchor non-working hand on the cable stack and sweep working arm smoothly across the midline for maximal horizontal adduction."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_cable_chest_fly_start.jpg",
+    "endImageUrl": "images/single_arm_cable_chest_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19259,8 +19259,8 @@
     "instructions": [
       "Press one lever arm at a time with torso braced square against the backrest to address side-to-side pressing imbalances."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_machine_chest_press_start.jpg",
+    "endImageUrl": "images/single_arm_machine_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19292,8 +19292,8 @@
     "instructions": [
       "Turn torso slightly toward the working handle and sweep across midline for full pectoral shortening."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_pec_deck_fly_start.jpg",
+    "endImageUrl": "images/single_arm_pec_deck_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19806,8 +19806,8 @@
     "instructions": [
       "Anchor band low behind you and sweep handles upward and across upper chest with soft elbows."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_low_to_high_chest_fly_start.jpg",
+    "endImageUrl": "images/resistance_band_low_to_high_chest_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19839,8 +19839,8 @@
     "instructions": [
       "Anchor band overhead behind you and sweep arms downward across lower sternum squeezing pecs firmly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_high_to_low_chest_fly_start.jpg",
+    "endImageUrl": "images/resistance_band_high_to_low_chest_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19876,8 +19876,8 @@
     "instructions": [
       "Take a staggered stance facing away from a mid-height band anchor and press one arm straight ahead."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_single_arm_chest_press_start.jpg",
+    "endImageUrl": "images/resistance_band_single_arm_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -19989,8 +19989,8 @@
     "instructions": [
       "Support upper back on a stability ball with hips bridged level and press dumbbells cleanly over chest."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/stability_ball_dumbbell_chest_press_start.jpg",
+    "endImageUrl": "images/stability_ball_dumbbell_chest_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -20025,8 +20025,8 @@
     "instructions": [
       "Place shins or hands on a stability ball in a rigid plank and complete controlled push-ups without sagging."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/stability_ball_push_up_start.jpg",
+    "endImageUrl": "images/stability_ball_push_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24913,8 +24913,8 @@
     "instructions": [
       "Keep chest upright with elbows tucked and drive independent lever handles down to full lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/plate_loaded_seated_dip_machine_start.jpg",
+    "endImageUrl": "images/plate_loaded_seated_dip_machine_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28135,8 +28135,8 @@
     "instructions": [
       "Hinge torso to 45 degrees bracing rack with ankle cuff low and drive heel straight back without lumbar arch."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_bent_over_glute_kickback_start.jpg",
+    "endImageUrl": "images/cable_bent_over_glute_kickback_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28637,8 +28637,8 @@
     "instructions": [
       "Loop a mini-band or long band under hands and around one foot on all fours and drive heel straight back."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_donkey_kick_start.jpg",
+    "endImageUrl": "images/resistance_band_donkey_kick_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28669,8 +28669,8 @@
     "instructions": [
       "Place a mini-band above knees on hands and knees and abduct one bent knee smoothly without shifting hips."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/resistance_band_fire_hydrant_start.jpg",
+    "endImageUrl": "images/resistance_band_fire_hydrant_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30446,8 +30446,8 @@
     "instructions": [
       "Hold a forearm plank with feet in cradles and glide torso smoothly backward and forward over elbows."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_body_saw_start.jpg",
+    "endImageUrl": "images/suspension_body_saw_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -30514,8 +30514,8 @@
     "instructions": [
       "Place feet in suspension cradles and hold a crisp forearm plank without dropping hips."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/suspension_plank_hold_start.jpg",
+    "endImageUrl": "images/suspension_plank_hold_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -37820,8 +37820,8 @@
     "instructions": [
       "Drop into a plank on hex dumbbells, perform a push-up and alternating single-arm row on each side, jump feet forward, clean dumbbells to shoulders, and finish with a crisp thruster overhead."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_man_maker_start.jpg",
+    "endImageUrl": "images/dumbbell_man_maker_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -37864,8 +37864,8 @@
     "instructions": [
       "Perform a chest-to-floor burpee between two hex dumbbells, jump feet wide outside the weights, hinge cleanly, and swing-snatch both dumbbells overhead in one fluid hip-driven motion."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_devils_press_start.jpg",
+    "endImageUrl": "images/dumbbell_devils_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -37885,5 +37885,48 @@
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
     "sourceOrigin": "curated:nsca_acsm"
+  },
+  {
+    "id": "medicine_ball_on_legs_crunch",
+    "name": "Medicine Ball on Legs Crunch",
+    "primaryMuscle": "CORE",
+    "primaryMuscles": [
+      "CORE"
+    ],
+    "secondaryMuscles": [
+      "QUADS"
+    ],
+    "equipment": "MEDICINE_BALL",
+    "movementPattern": "CORE_FLEXION",
+    "targetRegions": [
+      "UPPER_ABS",
+      "MID_ABS",
+      "LOWER_ABS"
+    ],
+    "instructions": [
+      "Lie on your back with hips and knees bent at 90 degrees, balancing a medicine ball on your shins with your hands lightly behind your head or across your chest.",
+      "Exhale to curl your shoulder blades off the floor toward your knees without pulling on your neck or letting the ball roll, then lower back down with control."
+    ],
+    "startImageUrl": "images/medicine_ball_on_legs_crunch_start.jpg",
+    "endImageUrl": "images/medicine_ball_on_legs_crunch_end.jpg",
+    "defaultRestSeconds": 60,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Med Ball on Shins Crunch",
+      "Medicine Ball Tabletop Crunch",
+      "Med Ball Leg Crunch",
+      "Weighted Tabletop Crunch"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "manual:web-manager"
   }
 ]
