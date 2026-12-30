@@ -1007,8 +1007,8 @@
       "Keep lower back glued against the pad; never let pelvis curl.",
       "Lower sled to maximum knee flexion and drive up smoothly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/leg_press_start.jpg",
+    "endImageUrl": "images/leg_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1151,8 +1151,8 @@
       "Curl heels smoothly toward glutes without lifting pelvis.",
       "Lower on a controlled 3-second eccentric."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/lying_leg_curl_start.jpg",
+    "endImageUrl": "images/lying_leg_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3500,8 +3500,8 @@
     "instructions": [
       "Place feet lower on sled for maximum knee flexion and quad stretch at bottom."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/hack_squat_machine_start.jpg",
+    "endImageUrl": "images/hack_squat_machine_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3742,8 +3742,8 @@
     "instructions": [
       "Lock thigh pad tightly so hips flex slightly, maximizing hamstring stretch at top."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/seated_leg_curl_start.jpg",
+    "endImageUrl": "images/seated_leg_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3761,7 +3761,7 @@
   },
   {
     "id": "single_leg_curl_machine",
-    "name": "Single-Leg Machine Curl",
+    "name": "Single-Leg Machine Lying Curl",
     "primaryMuscle": "HAMSTRINGS",
     "secondaryMuscles": [],
     "equipment": "MACHINE",
@@ -3772,8 +3772,8 @@
     "instructions": [
       "Curl one leg at a time smoothly with zero hip lift."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_curl_machine_start.jpg",
+    "endImageUrl": "images/single_leg_curl_machine_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3781,13 +3781,18 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Single-Leg Machine Curl"
+    ],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
+    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt",
+    "primaryMuscles": [
+      "HAMSTRINGS"
+    ]
   },
   {
     "id": "smith_rdl",
@@ -9930,8 +9935,8 @@
     "instructions": [
       "Hold heavy dumbbells at your sides, pull shoulders down and back, brace core, and walk briskly with crisp posture."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/farmers_walk_start.jpg",
+    "endImageUrl": "images/farmers_walk_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11221,8 +11226,8 @@
     "instructions": [
       "Anchor ankles securely, keep hips extended straight, and lower torso forward as slowly as possible using hamstrings."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/nordic_hamstring_curl_start.jpg",
+    "endImageUrl": "images/nordic_hamstring_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11898,8 +11903,8 @@
     "instructions": [
       "Hold dumbbells at sides with balls of feet elevated, pause at full bottom stretch, and press high onto toes."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_standing_calf_raise_start.jpg",
+    "endImageUrl": "images/dumbbell_standing_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -14910,6 +14915,41 @@
     "instructions": [
       "Secure dip belt comfortably over hips to unload the spine, squat to full depth keeping torso tall, and drive evenly through midfoot."
     ],
+    "startImageUrl": "images/belt_squat_machine_start.jpg",
+    "endImageUrl": "images/belt_squat_machine_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "DeepPatellofemoralShear"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
+  },
+  {
+    "id": "cable_belt_squat",
+    "name": "Cable Belt Squat",
+    "primaryMuscle": "QUADS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "equipment": "CABLE",
+    "movementPattern": "SQUAT",
+    "targetRegions": [
+      "QUADS",
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "instructions": [
+      "Secure dip belt comfortably over hips to unload the spine, squat to full depth keeping torso tall, and drive evenly through midfoot."
+    ],
     "startImageUrl": null,
     "endImageUrl": null,
     "defaultRestSeconds": 90,
@@ -14925,7 +14965,10 @@
       "DeepPatellofemoralShear"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
+    "sourceOrigin": "cloned:web-manager",
+    "primaryMuscles": [
+      "QUADS"
+    ]
   },
   {
     "id": "barbell_zercher_squat",
@@ -22218,8 +22261,8 @@
     "instructions": [
       "Press dumbbells overhead with palms facing inward for a joint-friendly scapular-plane pressing path."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_neutral_grip_shoulder_press_start.jpg",
+    "endImageUrl": "images/dumbbell_neutral_grip_shoulder_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22256,8 +22299,8 @@
     "instructions": [
       "Kneel on the pressing-side knee, lock ribs down, and press one dumbbell smoothly overhead."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/half_kneeling_single_arm_dumbbell_press_start.jpg",
+    "endImageUrl": "images/half_kneeling_single_arm_dumbbell_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22295,8 +22338,8 @@
     "instructions": [
       "Perform a quick shallow knee dip and drive explosively through heels to punch dumbbells overhead."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_push_press_start.jpg",
+    "endImageUrl": "images/dumbbell_push_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22355,10 +22398,10 @@
       "LATERAL_DELTOIDS"
     ],
     "instructions": [
-      "Grip a rack upright and lean body away at ~20 degrees to shift peak lateral-delt tension earlier in the arc."
+      "Grip a rack upright/wall and lean body toward at ~20 degrees to shift peak lateral-delt tension earlier in the arc."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/leaning_single_arm_dumbbell_lateral_raise_start.jpg",
+    "endImageUrl": "images/leaning_single_arm_dumbbell_lateral_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22374,7 +22417,10 @@
       "OverheadImpingementArc"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "SHOULDERS"
+    ]
   },
   {
     "id": "side_lying_incline_dumbbell_lateral_raise",
@@ -22389,8 +22435,8 @@
     "instructions": [
       "Lie sideways on a 45-degree incline bench and raise one light dumbbell smoothly to overload the stretched lateral delt."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/side_lying_incline_dumbbell_lateral_raise_start.jpg",
+    "endImageUrl": "images/side_lying_incline_dumbbell_lateral_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22423,8 +22469,8 @@
     "instructions": [
       "Raise dumbbells thumbs-up at a 30-degree forward scapular angle to shoulder height for shoulder-friendly elevation."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_scaption_raise_start.jpg",
+    "endImageUrl": "images/dumbbell_scaption_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22454,8 +22500,8 @@
     "instructions": [
       "Hold a weight plate or single dumbbell at 3 and 9 o'clock and raise smoothly to eye height."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_plate_style_steering_front_raise_start.jpg",
+    "endImageUrl": "images/dumbbell_plate_style_steering_front_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22541,7 +22587,7 @@
   },
   {
     "id": "single_arm_dumbbell_high_pull",
-    "name": "Single-Arm Dumbbell High Pull",
+    "name": "Dumbbell High Pull",
     "primaryMuscle": "SHOULDERS",
     "secondaryMuscles": [
       "BACK",
@@ -22555,10 +22601,10 @@
       "ANTERIOR_DELTOIDS"
     ],
     "instructions": [
-      "Hinge lightly and drive hips to pull one dumbbell vertically close to torso leading with the elbow."
+      "Hinge lightly and drive hips to pull dumbbells vertically close to torso leading with the elbow."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_dumbbell_high_pull_start.jpg",
+    "endImageUrl": "images/single_arm_dumbbell_high_pull_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22566,13 +22612,18 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
-    "isUnilateral": true,
+    "aliases": [
+      "Single-Arm Dumbbell High Pull"
+    ],
+    "isUnilateral": false,
     "mechanicalVectors": [
       "OverheadImpingementArc"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
+    "sourceOrigin": "curated:nsca_acsm",
+    "primaryMuscles": [
+      "SHOULDERS"
+    ]
   },
   {
     "id": "cable_behind_the_back_lateral_raise",
@@ -25709,8 +25760,8 @@
     "instructions": [
       "Place lead foot on a low 2-4 inch riser and drive knee smoothly forward over toes for maximal quad stretch."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_front_foot_elevated_split_squat_start.jpg",
+    "endImageUrl": "images/dumbbell_front_foot_elevated_split_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25782,8 +25833,8 @@
     "instructions": [
       "Squat cleanly with dumbbells racked on shoulders and explode upward into a crisp overhead press."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_thruster_start.jpg",
+    "endImageUrl": "images/dumbbell_thruster_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25819,8 +25870,8 @@
     "instructions": [
       "Stand sideways to a sturdy box holding dumbbells, plant inside foot flat, and drive tall without pushing off trail foot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_lateral_step_up_start.jpg",
+    "endImageUrl": "images/dumbbell_lateral_step_up_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25832,42 +25883,6 @@
     "isUnilateral": true,
     "mechanicalVectors": [
       "DeepPatellofemoralShear"
-    ],
-    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
-    "id": "dumbbell_suitcase_split_squat",
-    "name": "Dumbbell Suitcase Split Squat",
-    "primaryMuscle": "QUADS",
-    "secondaryMuscles": [
-      "GLUTES",
-      "CORE"
-    ],
-    "equipment": "DUMBBELL",
-    "movementPattern": "SQUAT",
-    "targetRegions": [
-      "QUADS",
-      "GLUTES",
-      "OBLIQUES"
-    ],
-    "instructions": [
-      "Hold a single dumbbell on one side during split squats to challenge anti-lateral-flexion trunk stability."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": true,
-    "mechanicalVectors": [
-      "DeepPatellofemoralShear",
-      "HighGripWristExtensorTorque"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "curated:nsca_acsm"
@@ -25954,8 +25969,8 @@
     "instructions": [
       "Face inward against the hack squat pad, sit hips cleanly back, and drive up through midfoot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/reverse_hack_squat_machine_start.jpg",
+    "endImageUrl": "images/reverse_hack_squat_machine_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26660,8 +26675,8 @@
     "instructions": [
       "Hold a 90-degree wall sit with back flush against wall and extend one leg straight forward steadily."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_wall_sit_start.jpg",
+    "endImageUrl": "images/single_leg_wall_sit_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "TIME",
     "isMobilityPt": false,
@@ -27132,8 +27147,8 @@
     "instructions": [
       "Drive one dumbbell powerfully from floor to locked overhead in one continuous hip-driven pull."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/dumbbell_single_arm_snatch_start.jpg",
+    "endImageUrl": "images/dumbbell_single_arm_snatch_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27200,8 +27215,8 @@
     "instructions": [
       "Lock lap pad firmly and curl one leg at a time to fix left-right hamstring strength asymmetries."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/seated_single_leg_machine_curl_start.jpg",
+    "endImageUrl": "images/seated_single_leg_machine_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27343,8 +27358,8 @@
     "instructions": [
       "Face a low straight-bar pulley two steps back, hinge hips smoothly backward, and snap upright."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_romanian_deadlift_start.jpg",
+    "endImageUrl": "images/cable_romanian_deadlift_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -37723,8 +37738,8 @@
     "instructions": [
       "Dip briskly into a quarter-squat, explode vertically while drawing both knees swiftly toward chest, and absorb landing quietly through midfoot with soft knees."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/bodyweight_tuck_jump_start.jpg",
+    "endImageUrl": "images/bodyweight_tuck_jump_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
