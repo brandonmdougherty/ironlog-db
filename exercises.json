@@ -508,8 +508,8 @@
       "Pull rope toward forehead while externally rotating thumbs backward.",
       "Hold the rear-delt squeeze for 1 full second."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_face_pull_start.jpg",
+    "endImageUrl": "images/cable_face_pull_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1077,8 +1077,8 @@
       "Extend legs smoothly to full quad squeeze and hold 1 second.",
       "Lower slowly with full tension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/leg_extension_start.jpg",
+    "endImageUrl": "images/leg_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2711,8 +2711,8 @@
     "instructions": [
       "Set pulley at wrist height and sweep arm outward under constant cable tension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_cable_lateral_raise_start.jpg",
+    "endImageUrl": "images/single_arm_cable_lateral_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3711,8 +3711,8 @@
     "instructions": [
       "Open legs smoothly to full inner-thigh stretch and squeeze pads inward for 1s."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/hip_adduction_machine_start.jpg",
+    "endImageUrl": "images/hip_adduction_machine_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4024,8 +4024,8 @@
     "instructions": [
       "Lean slightly forward or upright and drive knees outward against pads."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/hip_abduction_machine_start.jpg",
+    "endImageUrl": "images/hip_abduction_machine_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -9189,37 +9189,6 @@
     ],
     "instructions": [
       "Use a rope or straight bar on a low pulley and drive elbows out and up to upper-chest level."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": false,
-    "mechanicalVectors": [
-      "OverheadImpingementArc"
-    ],
-    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
-  },
-  {
-    "id": "cable_lateral_raise",
-    "name": "Cable Lateral Raise",
-    "primaryMuscle": "SHOULDERS",
-    "secondaryMuscles": [],
-    "equipment": "CABLE",
-    "movementPattern": "VERTICAL_PUSH",
-    "targetRegions": [
-      "LATERAL_DELTOIDS",
-      "TRAPS"
-    ],
-    "instructions": [
-      "Set low pulleys, maintain soft elbows, and sweep arms out to shoulder height with smooth tension."
     ],
     "startImageUrl": null,
     "endImageUrl": null,
@@ -14950,8 +14919,8 @@
     "instructions": [
       "Secure dip belt comfortably over hips to unload the spine, squat to full depth keeping torso tall, and drive evenly through midfoot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_belt_squat_start.jpg",
+    "endImageUrl": "images/cable_belt_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22668,8 +22637,8 @@
     "instructions": [
       "Set two pulleys at thigh height, grip opposite cables without handles, and sweep arms wide in the scapular plane."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_cross_body_lateral_raise_start.jpg",
+    "endImageUrl": "images/cable_cross_body_lateral_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22768,8 +22737,8 @@
     "instructions": [
       "Sit on floor or bench bracing feet, pull rope to forehead, and externally rotate fists back firmly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_seated_face_pull_start.jpg",
+    "endImageUrl": "images/cable_seated_face_pull_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25900,8 +25869,8 @@
     "instructions": [
       "Extend one leg at a time on a leg extension machine to fix side-to-side quad strength discrepancies."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_machine_leg_extension_start.jpg",
+    "endImageUrl": "images/single_leg_machine_leg_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26178,8 +26147,8 @@
     "instructions": [
       "Hold a low-pulley handle in the opposite hand in a split stance and drop smoothly straight down."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_split_squat_start.jpg",
+    "endImageUrl": "images/cable_split_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27287,8 +27256,8 @@
     "instructions": [
       "Lie prone with hips at edge of pad and swing weighted pendulum smoothly behind you to neutral extension."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/reverse_hyperextension_machine_start.jpg",
+    "endImageUrl": "images/reverse_hyperextension_machine_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -37883,6 +37852,48 @@
       "Medicine Ball Tabletop Crunch",
       "Med Ball Leg Crunch",
       "Weighted Tabletop Crunch"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "manual:web-manager"
+  },
+  {
+    "id": "cable_lying_face_pull",
+    "name": "Cable Lying Face Pull",
+    "primaryMuscle": "SHOULDERS",
+    "primaryMuscles": [
+      "SHOULDERS"
+    ],
+    "secondaryMuscles": [
+      "BACK"
+    ],
+    "equipment": "CABLE",
+    "movementPattern": "HORIZONTAL_PULL",
+    "targetRegions": [
+      "POSTERIOR_DELTOIDS",
+      "TRAPS"
+    ],
+    "instructions": [
+      "Lie flat on your back facing a high or mid-high cable pulley with a rope attachment, gripping the handles with your thumbs pointing back and arms extended toward the anchor.",
+      "Pull the rope toward your forehead while flaring your elbows wide and externally rotating your shoulders, pause briefly to squeeze your rear delts and upper back, then extend back under control."
+    ],
+    "startImageUrl": "images/cable_lying_face_pull_start.jpg",
+    "endImageUrl": "images/cable_lying_face_pull_end.jpg",
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Lying Cable Face Pull",
+      "Supine Face Pull",
+      "Supine Cable Face Pull",
+      "Floor Face Pull"
     ],
     "isUnilateral": false,
     "mechanicalVectors": [
