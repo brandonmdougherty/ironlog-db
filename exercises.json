@@ -28787,8 +28787,8 @@
     "instructions": [
       "Place one forefoot low on a leg press sled with knee softly unlocked and press smoothly through full range."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_leg_press_calf_press_start.jpg",
+    "endImageUrl": "images/single_leg_leg_press_calf_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
