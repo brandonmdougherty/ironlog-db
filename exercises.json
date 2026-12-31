@@ -3719,8 +3719,8 @@
     "instructions": [
       "Control descent on one leg while extending free leg forward."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_bodyweight_pistol_start.jpg",
+    "endImageUrl": "images/single_leg_bodyweight_pistol_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5392,10 +5392,10 @@
       "LOWER_BACK"
     ],
     "instructions": [
-      "Lower torso smoothly keeping hips straight, then curl up through hamstrings."
+      "Lock your ankles between the rollers with your knees resting slightly behind the rounded pad and your torso upright, keeping your core braced and hips extended. Lower your upper body under control by extending your knees until your torso is parallel to the floor, then drive your toes into the footplate and curl with your hamstrings and glutes to pull yourself back to the vertical start position without arching your lower back."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/glute_ham_raise_start.jpg",
+    "endImageUrl": "images/glute_ham_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5409,7 +5409,10 @@
       "NeutralUnloadedStabilization"
     ],
     "irritabilityTier": "Tier3_ChronicProgressiveLoad",
-    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
+    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt",
+    "primaryMuscles": [
+      "HAMSTRINGS"
+    ]
   },
   {
     "id": "seated_calf_raise_dumbbell",
@@ -10865,8 +10868,8 @@
     "instructions": [
       "Shift deeply into one hip from a wide stance while keeping the opposite leg straight with heel planted."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cossack_squat_start.jpg",
+    "endImageUrl": "images/cossack_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -26188,8 +26191,8 @@
     "instructions": [
       "Attach an ankle cuff to a low pulley, stand sideways holding frame, and sweep working leg smoothly across midline."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_standing_hip_adduction_start.jpg",
+    "endImageUrl": "images/cable_standing_hip_adduction_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27128,8 +27131,8 @@
     "instructions": [
       "Brace torso upright against the standing leg-curl pad and curl one heel smoothly toward glute."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/standing_single_leg_machine_curl_start.jpg",
+    "endImageUrl": "images/standing_single_leg_machine_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27195,8 +27198,8 @@
     "instructions": [
       "Kneel with forearms supported on pad and curl one ankle pad cleanly toward glute without arching."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/kneeling_single_leg_machine_curl_start.jpg",
+    "endImageUrl": "images/kneeling_single_leg_machine_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27693,8 +27696,8 @@
     "instructions": [
       "Hold a bridge and walk heels slowly forward in small steps toward straight legs, then walk back in."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/long_lever_glute_ham_bridge_walkout_start.jpg",
+    "endImageUrl": "images/long_lever_glute_ham_bridge_walkout_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28071,8 +28074,8 @@
     "instructions": [
       "Belt securely into a hip thrust machine and drive smoothly through one heel keeping pelvis level."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_machine_hip_thrust_start.jpg",
+    "endImageUrl": "images/single_leg_machine_hip_thrust_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28134,8 +28137,8 @@
     "instructions": [
       "Face a multi-hip station with roller behind thigh and drive leg straight backward squeezing glute."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/standing_machine_hip_extension_start.jpg",
+    "endImageUrl": "images/standing_machine_hip_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
