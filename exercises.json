@@ -22886,8 +22886,8 @@
     "instructions": [
       "Cross low pulleys in front of hips and sweep straight arms upward into a tall Y squeezing lower traps and delts."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_y_raise_start.jpg",
+    "endImageUrl": "images/cable_y_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27336,8 +27336,8 @@
     "instructions": [
       "Lie prone facing a low pulley with an ankle strap and curl heel cleanly toward glute."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_lying_leg_curl_start.jpg",
+    "endImageUrl": "images/cable_lying_leg_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27401,8 +27401,8 @@
     "instructions": [
       "Hold a low pulley handle in the opposite hand and hinge cleanly on one stance leg."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_single_leg_rdl_start.jpg",
+    "endImageUrl": "images/cable_single_leg_rdl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
