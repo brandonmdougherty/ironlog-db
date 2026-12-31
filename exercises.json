@@ -3574,8 +3574,8 @@
     "instructions": [
       "Center one foot on sled and lower smoothly without lifting lower back off pad."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_press_start.jpg",
+    "endImageUrl": "images/single_leg_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -5321,8 +5321,8 @@
     "instructions": [
       "Brace back firmly into pad and sink knees deep over toes for maximal quad stimulus."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/pendulum_squat_machine_start.jpg",
+    "endImageUrl": "images/pendulum_squat_machine_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -11305,40 +11305,6 @@
     ],
     "startImageUrl": "images/swiss_ball_hamstring_curl_start.jpg",
     "endImageUrl": "images/swiss_ball_hamstring_curl_end.jpg",
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": false,
-    "mechanicalVectors": [
-      "NeutralUnloadedStabilization"
-    ],
-    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
-  },
-  {
-    "id": "slider_hamstring_curl",
-    "name": "Slider Hamstring Curl",
-    "primaryMuscle": "HAMSTRINGS",
-    "secondaryMuscles": [
-      "GLUTES",
-      "CORE"
-    ],
-    "equipment": "BODYWEIGHT",
-    "movementPattern": "HINGE",
-    "targetRegions": [
-      "HAMSTRINGS",
-      "GLUTES"
-    ],
-    "instructions": [
-      "Bridge hips off the floor with heels on sliders, extend legs slowly under eccentric control, and pull back in."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22680,8 +22646,8 @@
     "instructions": [
       "Stand sideways to a low pulley running cable behind glutes and sweep arm smoothly out to shoulder height."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_behind_the_back_lateral_raise_start.jpg",
+    "endImageUrl": "images/cable_behind_the_back_lateral_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22881,8 +22847,8 @@
     "instructions": [
       "Take a split stance facing away from a low pulley and press one handle smoothly overhead resisting torso lean."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_single_arm_overhead_press_start.jpg",
+    "endImageUrl": "images/cable_single_arm_overhead_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22951,8 +22917,8 @@
     "instructions": [
       "Set seat height so handles align at ear level and press along the converging overhead path."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/plate_loaded_converging_shoulder_press_start.jpg",
+    "endImageUrl": "images/plate_loaded_converging_shoulder_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23046,8 +23012,8 @@
     "instructions": [
       "Perform one arm at a time on a lateral raise machine to eliminate subtle shoulder shrugging and imbalance."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_machine_lateral_raise_start.jpg",
+    "endImageUrl": "images/single_arm_machine_lateral_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23079,8 +23045,8 @@
     "instructions": [
       "Sit sideways against the pec-deck pad and sweep working arm backward along the posterior delt line."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_reverse_pec_deck_fly_start.jpg",
+    "endImageUrl": "images/single_arm_reverse_pec_deck_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -25964,40 +25930,6 @@
     "sourceOrigin": "curated:nsca_acsm"
   },
   {
-    "id": "horizontal_seated_leg_press",
-    "name": "Horizontal Seated Leg Press",
-    "primaryMuscle": "QUADS",
-    "secondaryMuscles": [
-      "GLUTES"
-    ],
-    "equipment": "MACHINE",
-    "movementPattern": "SQUAT",
-    "targetRegions": [
-      "QUADS",
-      "GLUTES",
-      "ADDUCTORS"
-    ],
-    "instructions": [
-      "Set seat back to allow deep knee flexion without lumbar rounding and press smoothly through midfoot."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": false,
-    "mechanicalVectors": [
-      "DeepPatellofemoralShear"
-    ],
-    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
     "id": "reverse_hack_squat_machine",
     "name": "Reverse Hack Squat Machine",
     "primaryMuscle": "QUADS",
@@ -26048,41 +25980,8 @@
     "instructions": [
       "Plant one foot firmly centered on the hack squat footplate and squat smoothly through full range."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
-    "isUnilateral": true,
-    "mechanicalVectors": [
-      "DeepPatellofemoralShear"
-    ],
-    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
-    "id": "single_leg_belt_squat",
-    "name": "Single-Leg Belt Squat",
-    "primaryMuscle": "QUADS",
-    "secondaryMuscles": [
-      "GLUTES"
-    ],
-    "equipment": "MACHINE",
-    "movementPattern": "SQUAT",
-    "targetRegions": [
-      "QUADS",
-      "GLUTES"
-    ],
-    "instructions": [
-      "Stand in a split or single-leg stance attached to a belt squat cable to load legs with zero spinal compression."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_hack_squat_start.jpg",
+    "endImageUrl": "images/single_leg_hack_squat_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27464,8 +27363,8 @@
     "instructions": [
       "Face a low pulley with an ankle cuff, brace frame tall, and curl heel straight up keeping thigh vertical."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_standing_leg_curl_start.jpg",
+    "endImageUrl": "images/cable_standing_leg_curl_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -27734,40 +27633,6 @@
     "aliases": [
       "Suspension Single-Leg Hamstring Curl"
     ],
-    "isUnilateral": true,
-    "mechanicalVectors": [
-      "NeutralUnloadedStabilization"
-    ],
-    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "curated:nsca_acsm"
-  },
-  {
-    "id": "single_leg_slider_hamstring_curl",
-    "name": "Single-Leg Slider Hamstring Curl",
-    "primaryMuscle": "HAMSTRINGS",
-    "secondaryMuscles": [
-      "GLUTES",
-      "CORE"
-    ],
-    "equipment": "BODYWEIGHT",
-    "movementPattern": "HINGE",
-    "targetRegions": [
-      "HAMSTRINGS",
-      "GLUTES"
-    ],
-    "instructions": [
-      "Bridge on one heel over a floor slider, extend smoothly under control, and pull heel back to glute."
-    ],
-    "startImageUrl": null,
-    "endImageUrl": null,
-    "defaultRestSeconds": 90,
-    "trackingType": "WEIGHT_REPS",
-    "isMobilityPt": false,
-    "isCardio": false,
-    "cardioEquipment": null,
-    "isStretch": false,
-    "isYoga": false,
-    "aliases": [],
     "isUnilateral": true,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
