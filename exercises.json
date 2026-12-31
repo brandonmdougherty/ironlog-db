@@ -582,8 +582,8 @@
       "Drive upward smoothly without locking out violently.",
       "Control the weight back down to full depth."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_shoulder_press_start.jpg",
+    "endImageUrl": "images/machine_shoulder_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1333,8 +1333,8 @@
       "Pause 2 seconds in the full bottom stretch on every rep.",
       "Press onto big toes explosively and hold peak squeeze for 1 second."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/standing_calf_raise_start.jpg",
+    "endImageUrl": "images/standing_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -1365,8 +1365,8 @@
       "Lower heels fully to stretch the soleus.",
       "Drive upward smoothly through the forefoot."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/seated_calf_raise_start.jpg",
+    "endImageUrl": "images/seated_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2784,8 +2784,8 @@
     "instructions": [
       "Drive elbows outward against pads to shoulder level and lower slowly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_lateral_raise_start.jpg",
+    "endImageUrl": "images/machine_lateral_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -2850,8 +2850,8 @@
     "instructions": [
       "Sit facing pad with neutral grip and sweep arms backward in a wide horizontal arc."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/machine_reverse_fly_start.jpg",
+    "endImageUrl": "images/machine_reverse_fly_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -3333,8 +3333,8 @@
     "instructions": [
       "Hold straight bar underhand and lock elbows down cleanly."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_reverse_grip_pushdown_start.jpg",
+    "endImageUrl": "images/cable_reverse_grip_pushdown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -4158,8 +4158,8 @@
     "instructions": [
       "Place balls of feet on bottom edge of sled, keep knees unlocked, and press through ankles."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/leg_press_calf_raise_start.jpg",
+    "endImageUrl": "images/leg_press_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -22986,8 +22986,8 @@
     "instructions": [
       "Drive one independent machine arm overhead at a time while keeping opposite shoulder relaxed."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_arm_machine_shoulder_press_start.jpg",
+    "endImageUrl": "images/single_arm_machine_shoulder_press_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -23016,8 +23016,8 @@
     "instructions": [
       "Stand tall in the lateral-raise station and drive pads smoothly out to shoulder height."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/standing_machine_lateral_raise_start.jpg",
+    "endImageUrl": "images/standing_machine_lateral_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -24928,8 +24928,8 @@
     "instructions": [
       "Grip a single D-handle palms-up at a high pulley, pin elbow at rib, and extend fully down."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_single_arm_reverse_grip_pushdown_start.jpg",
+    "endImageUrl": "images/cable_single_arm_reverse_grip_pushdown_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
