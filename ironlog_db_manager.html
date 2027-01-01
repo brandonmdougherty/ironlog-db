@@ -30,7 +30,6 @@
       color: var(--text);
       font-size: 13.5px;
     }
-
     .topbar {
       position: sticky;
       top: 0;
@@ -61,7 +60,6 @@
       color: var(--muted);
     }
     .subtitle strong { color: var(--cyan); }
-
     .controls {
       display: flex;
       flex-wrap: wrap;
@@ -134,7 +132,6 @@
     .table-wrap::-webkit-scrollbar-track { background: #0b0f19; }
     .table-wrap::-webkit-scrollbar-thumb { background: #374151; border-radius: 5px; }
     .table-wrap::-webkit-scrollbar-thumb:hover { background: #4b5563; }
-
     table {
       width: max-content;
       min-width: 100%;
@@ -201,7 +198,6 @@
     }
     tbody tr:hover { background: var(--row-hover); }
     tbody td { padding: 10px 12px; vertical-align: middle; }
-
     tr.group-row td {
       background: #111827;
       color: var(--cyan);
@@ -216,7 +212,6 @@
       user-select: none;
     }
     tr.group-row td:hover { background: #182235; }
-
     .ex-name {
       font-weight: 700;
       font-size: 14px;
@@ -241,16 +236,8 @@
       width: 100%;
       max-width: 100%;
     }
-    .photos { display: flex; gap: 4px; align-items: center; width: 100%; }
-    .photo-slot {
-      flex: 1 1 0;
-      min-width: 34px;
-      width: auto;
-      height: 52px;
-    }
     .inline-select.muscle-sel { color: #7dd3fc; border-color: rgba(56, 189, 248, 0.35); }
     .inline-select.equip-sel { color: #6ee7b7; border-color: rgba(16, 185, 129, 0.35); }
-
     .mini-chips {
       display: flex;
       flex-wrap: wrap;
@@ -277,7 +264,6 @@
       color: #fcd34d;
       border-color: rgba(245, 158, 11, 0.3);
     }
-
     .photos { display: flex; gap: 4px; align-items: center; width: 100%; }
     .photo-slot {
       flex: 1 1 0;
@@ -328,7 +314,6 @@
       border: 1px solid #fff;
       pointer-events: none;
     }
-
     .inline-edit-input { width: 100%; max-width: 340px; font-weight: 600; }
 
     /* Modal */
@@ -372,7 +357,6 @@
     }
     .field input[type="text"], .field input[type="number"], .field select, .field textarea { width: 100%; }
     .hint { font-size: 11px; color: var(--muted); margin-top: 4px; }
-
     .pill-grid {
       display: flex;
       flex-wrap: wrap;
@@ -409,7 +393,6 @@
       color: #e9d5ff;
       border-color: var(--purple);
     }
-
     .photo-editor-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -444,7 +427,6 @@
       color: #e0f2fe;
     }
     .photo-preview-box img { max-width: 100%; max-height: 100%; object-fit: contain; pointer-events: none; }
-
     .checkbox-row {
       display: flex;
       flex-wrap: wrap;
@@ -464,7 +446,6 @@
       color: var(--text);
       cursor: pointer;
     }
-
     .modal-footer {
       display: flex;
       justify-content: space-between;
@@ -479,202 +460,204 @@
 </head>
 <body>
 
-<input type="file" id="hiddenPhotoPicker" accept="image/*" />
+  <input type="file" id="hiddenPhotoPicker" accept="image/*" />
 
-<div class="topbar">
-  <div class="topbar-row">
-    <div class="title-block">
-      <h1>IronLog Exercise DB Manager</h1>
-      <div class="subtitle" id="statusLine">Loading live GitHub exercises.json...</div>
-    </div>
-    <div class="controls">
-      <button onclick="loadFromGitHub()">Reload Live GitHub</button>
-      <label class="file-btn">
-        Open Local JSON
-        <input type="file" accept=".json" onchange="loadLocalFile(event)" />
-      </label>
-      <button class="add-btn" onclick="openAddModal()">+ Add Exercise</button>
-      <button class="photo-dl-btn" id="downloadPhotosBtn" onclick="downloadPendingPhotosZip()">Download images.zip (0)</button>
-      <button class="primary" onclick="downloadJson()">Download exercises.json</button>
-    </div>
-  </div>
-
-  <div class="topbar-row">
-    <div class="controls">
-      <input type="text" id="searchInput" placeholder="Search name, ID, alias, muscle..." oninput="render()" style="width:230px;" />
-      <select id="muscleFilter" onchange="render()"></select>
-      <select id="regionFilter" onchange="render()"></select>
-      <select id="equipFilter" onchange="render()"></select>
-      <select id="catFilter" onchange="render()">
-        <option value="ALL">All Categories</option>
-        <option value="STRENGTH">Strength & Conditioning</option>
-        <option value="PT">Mobility / Rehab PT</option>
-        <option value="STRETCH">Stretches</option>
-        <option value="YOGA">Yoga</option>
-        <option value="CARDIO">Cardio</option>
-      </select>
-      <select id="unilatFilter" onchange="render()">
-        <option value="ALL">All Laterality</option>
-        <option value="UNI">Unilateral Only</option>
-        <option value="BI">Bilateral Only</option>
-      </select>
-      <select id="photoFilter" onchange="render()">
-        <option value="ALL">All Photos</option>
-        <option value="BOTH">Has Both Photos</option>
-        <option value="MISSING">Missing Photos</option>
-      </select>
-      <button onclick="toggleAllGroups()">Collapse / Expand All</button>
-      <button onclick="resetColumns()" title="Restore default column order and widths">Reset Columns</button>
-      <span class="col-hint">Drag column headers to reorder • Drag header edges to resize</span>
-    </div>
-  </div>
-</div>
-
-<!-- Bulk Edit Bar -->
-<div class="bulk-bar" id="bulkBar">
-  <strong id="bulkCount">0 selected</strong>
-  <span>Set Primary Muscle:</span>
-  <select id="bulkMuscle"></select>
-  <button onclick="applyBulkMuscle()">Apply Muscle</button>
-  <span>Set Equipment:</span>
-  <select id="bulkEquip"></select>
-  <button onclick="applyBulkEquip()">Apply Equipment</button>
-  <button onclick="clearSelection()">Clear Selection</button>
-</div>
-
-<div class="table-wrap">
-  <table>
-    <thead id="tableHead"></thead>
-    <tbody id="tableBody"></tbody>
-  </table>
-</div>
-
-<!-- Full Schema Edit / Add Modal -->
-<div class="modal-bg" id="modalBg">
-  <div class="modal">
-    <h2>
-      <span id="modalTitle">Edit Exercise</span>
-      <span id="modalIdBadge" style="font-size:12px;color:var(--muted);font-family:monospace;"></span>
-    </h2>
-
-    <div class="grid-2">
-      <div class="field">
-        <label>Exercise Name</label>
-        <input type="text" id="mName" placeholder="e.g., Single-Arm Dumbbell Hammer Curl" oninput="handleNameInputForId()" />
+  <div class="topbar">
+    <div class="topbar-row">
+      <div class="title-block">
+        <h1>IronLog Exercise DB Manager</h1>
+        <div class="subtitle" id="statusLine">Loading live GitHub exercises.json...</div>
       </div>
-      <div class="field">
-        <label id="mIdLabel">ID (locked on edit to protect Room DB history)</label>
-        <input type="text" id="mId" placeholder="auto_generated_slug" oninput="handleIdManualInput()" />
+      <div class="controls">
+        <button onclick="loadFromGitHub()">Reload Live GitHub</button>
+        <label class="file-btn">
+          Open Local JSON
+          <input type="file" accept=".json" onchange="loadLocalFile(event)" />
+        </label>
+        <button class="add-btn" onclick="openAddModal()">+ Add Exercise</button>
+        <button class="photo-dl-btn" id="downloadPhotosBtn" onclick="downloadPendingPhotosZip()">Download images.zip (0)</button>
+        <button class="primary" onclick="downloadReleaseBundleZip()">Download Release Bundle (.zip)</button>
       </div>
     </div>
 
-    <div class="field">
-      <label>Primary Muscles (multi-select — first selected stays <code>primaryMuscle</code> for app compatibility)</label>
-      <div class="pill-grid" id="primaryMusclePills"></div>
-    </div>
-
-    <div class="field">
-      <label>Secondary Muscles (multi-select)</label>
-      <div class="pill-grid" id="secondaryMusclePills"></div>
-    </div>
-
-    <div class="field">
-      <label>Anatomical Target Regions (multi-select for heatmap)</label>
-      <div class="pill-grid" id="targetRegionPills"></div>
-    </div>
-
-    <div class="grid-2">
-      <div class="field">
-        <label>Equipment</label>
-        <select id="mEquip"></select>
-      </div>
-      <div class="field">
-        <label>Movement Pattern</label>
-        <select id="mPattern"></select>
-      </div>
-    </div>
-
-    <div class="grid-2">
-      <div class="field">
-        <label>Tracking Type</label>
-        <select id="mTracking">
-          <option value="WEIGHT_REPS">WEIGHT_REPS</option>
-          <option value="TIME">TIME</option>
-          <option value="CARDIO">CARDIO</option>
+    <div class="topbar-row">
+      <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search name, ID, alias, muscle..." oninput="render()" style="width:230px;" />
+        <select id="muscleFilter" onchange="render()"></select>
+        <select id="regionFilter" onchange="render()"></select>
+        <select id="equipFilter" onchange="render()"></select>
+        <select id="catFilter" onchange="render()">
+          <option value="ALL">All Categories</option>
+          <option value="STRENGTH">Strength &amp; Conditioning</option>
+          <option value="PT">Mobility / Rehab PT</option>
+          <option value="STRETCH">Stretches</option>
+          <option value="YOGA">Yoga</option>
+          <option value="CARDIO">Cardio</option>
         </select>
-      </div>
-      <div class="field">
-        <label>Default Rest (seconds)</label>
-        <input type="number" id="mRest" min="0" step="15" value="90" />
-      </div>
-    </div>
-
-    <div class="field">
-      <label>Flags</label>
-      <div class="checkbox-row">
-        <label><input type="checkbox" id="fUnilateral" /> Unilateral (Single-Arm / Single-Leg)</label>
-        <label><input type="checkbox" id="fPt" /> Mobility / PT</label>
-        <label><input type="checkbox" id="fStretch" /> Stretch</label>
-        <label><input type="checkbox" id="fYoga" /> Yoga</label>
-        <label><input type="checkbox" id="fCardio" /> Cardio</label>
-      </div>
-    </div>
-
-    <div class="field">
-      <label>Start & Finish Position Photos (Drag & Drop or Click Box)</label>
-      <div class="photo-editor-grid">
-        <div>
-          <label style="font-size:11px;">Start Position Path / URL</label>
-          <input type="text" id="mStartImg" placeholder="images/{id}_start.jpg" oninput="updatePhotoPreviews()" />
-          <div class="photo-preview-box" id="previewStart"
-               onclick="triggerModalPhotoPick('start')"
-               ondragover="handleDragOver(event, this)"
-               ondragleave="handleDragLeave(this)"
-               ondrop="handleModalPhotoDrop(event, 'start', this)">
-            Drop Start photo here or click to browse
-          </div>
-        </div>
-        <div>
-          <label style="font-size:11px;">Finish Position Path / URL</label>
-          <input type="text" id="mEndImg" placeholder="images/{id}_end.jpg" oninput="updatePhotoPreviews()" />
-          <div class="photo-preview-box" id="previewEnd"
-               onclick="triggerModalPhotoPick('end')"
-               ondragover="handleDragOver(event, this)"
-               ondragleave="handleDragLeave(this)"
-               ondrop="handleModalPhotoDrop(event, 'end', this)">
-            Drop Finish photo here or click to browse
-          </div>
-        </div>
-      </div>
-      <div class="hint">Dropped images auto-resize to max 800px JPEG (~50 KB), auto-link to <code>images/{id}_start.jpg</code> / <code>_end.jpg</code>, and bundle flat inside <strong>images.zip</strong> so extracting gives a clean <code>images/</code> folder for GitHub.</div>
-    </div>
-
-    <div class="field">
-      <label>Aliases (comma-separated, used by AI matcher)</label>
-      <input type="text" id="mAliases" placeholder="e.g., DB Hammer Curl, Neutral-Grip Curl" />
-    </div>
-
-    <div class="field">
-      <label>Form Instructions (one bullet per line)</label>
-      <textarea id="mInstructions" rows="3"></textarea>
-    </div>
-
-    <div class="modal-footer">
-      <div style="display:flex;gap:8px;">
-        <button id="deleteBtn" class="danger" onclick="deleteEditing()" style="display:none;">Delete Exercise</button>
-        <button id="modalDupBtn" onclick="duplicateEditing()" style="display:none;">Duplicate / Copy</button>
-      </div>
-      <div class="modal-footer-right">
-        <button onclick="closeModal()">Cancel</button>
-        <button class="primary" onclick="saveModal()">Save Changes</button>
+        <select id="unilatFilter" onchange="render()">
+          <option value="ALL">All Laterality</option>
+          <option value="UNI">Unilateral Only</option>
+          <option value="BI">Bilateral Only</option>
+        </select>
+        <select id="photoFilter" onchange="render()">
+          <option value="ALL">All Photos</option>
+          <option value="BOTH">Has Both Photos</option>
+          <option value="MISSING">Missing Photos</option>
+        </select>
+        <button onclick="toggleAllGroups()">Collapse / Expand All</button>
+        <button onclick="resetColumns()" title="Restore default column order and widths">Reset Columns</button>
+        <span class="col-hint">Drag column headers to reorder • Drag header edges to resize</span>
       </div>
     </div>
   </div>
-</div>
+
+  <!-- Bulk Edit Bar -->
+  <div class="bulk-bar" id="bulkBar">
+    <strong id="bulkCount">0 selected</strong>
+    <span>Set Primary Muscle:</span>
+    <select id="bulkMuscle"></select>
+    <button onclick="applyBulkMuscle()">Apply Muscle</button>
+    <span>Set Equipment:</span>
+    <select id="bulkEquip"></select>
+    <button onclick="applyBulkEquip()">Apply Equipment</button>
+    <button onclick="clearSelection()">Clear Selection</button>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead id="tableHead"></thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+
+  <!-- Full Schema Edit / Add Modal -->
+  <div class="modal-bg" id="modalBg">
+    <div class="modal">
+      <h2>
+        <span id="modalTitle">Edit Exercise</span>
+        <span id="modalIdBadge" style="font-size:12px;color:var(--muted);font-family:monospace;"></span>
+      </h2>
+
+      <div class="grid-2">
+        <div class="field">
+          <label>Exercise Name</label>
+          <input type="text" id="mName" placeholder="e.g., Single-Arm Dumbbell Hammer Curl" oninput="handleNameInputForId()" />
+        </div>
+        <div class="field">
+          <label id="mIdLabel">ID (locked on edit to protect Room DB history)</label>
+          <input type="text" id="mId" placeholder="auto_generated_slug" oninput="handleIdManualInput()" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Primary Muscles (multi-select — first selected stays <code>primaryMuscle</code> for app compatibility)</label>
+        <div class="pill-grid" id="primaryMusclePills"></div>
+      </div>
+
+      <div class="field">
+        <label>Secondary Muscles (multi-select)</label>
+        <div class="pill-grid" id="secondaryMusclePills"></div>
+      </div>
+
+      <div class="field">
+        <label>Anatomical Target Regions (multi-select for heatmap)</label>
+        <div class="pill-grid" id="targetRegionPills"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label>Equipment</label>
+          <select id="mEquip"></select>
+        </div>
+        <div class="field">
+          <label>Movement Pattern</label>
+          <select id="mPattern"></select>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label>Tracking Type</label>
+          <select id="mTracking">
+            <option value="WEIGHT_REPS">WEIGHT_REPS</option>
+            <option value="TIME">TIME</option>
+            <option value="CARDIO">CARDIO</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Default Rest (seconds)</label>
+          <input type="number" id="mRest" min="0" step="15" value="90" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Flags</label>
+        <div class="checkbox-row">
+          <label><input type="checkbox" id="fUnilateral" /> Unilateral (Single-Arm / Single-Leg)</label>
+          <label><input type="checkbox" id="fPt" /> Mobility / PT</label>
+          <label><input type="checkbox" id="fStretch" /> Stretch</label>
+          <label><input type="checkbox" id="fYoga" /> Yoga</label>
+          <label><input type="checkbox" id="fCardio" /> Cardio</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Start &amp; Finish Position Photos (Drag &amp; Drop or Click Box)</label>
+        <div class="photo-editor-grid">
+          <div>
+            <label style="font-size:11px;">Start Position Path / URL</label>
+            <input type="text" id="mStartImg" placeholder="images/{id}_start.jpg" oninput="updatePhotoPreviews()" />
+            <div class="photo-preview-box" id="previewStart"
+                 onclick="triggerModalPhotoPick('start')"
+                 ondragover="handleDragOver(event, this)"
+                 ondragleave="handleDragLeave(this)"
+                 ondrop="handleModalPhotoDrop(event, 'start', this)">
+              Drop Start photo here or click to browse
+            </div>
+          </div>
+          <div>
+            <label style="font-size:11px;">Finish Position Path / URL</label>
+            <input type="text" id="mEndImg" placeholder="images/{id}_end.jpg" oninput="updatePhotoPreviews()" />
+            <div class="photo-preview-box" id="previewEnd"
+                 onclick="triggerModalPhotoPick('end')"
+                 ondragover="handleDragOver(event, this)"
+                 ondragleave="handleDragLeave(this)"
+                 ondrop="handleModalPhotoDrop(event, 'end', this)">
+              Drop Finish photo here or click to browse
+            </div>
+          </div>
+        </div>
+        <div class="hint">Dropped images auto-resize to max 800px JPEG (~50 KB), auto-link to <code>images/{id}_start.jpg</code> / <code>_end.jpg</code>, and bundle inside <strong>Download Release Bundle (.zip)</strong> or <strong>images.zip</strong>.</div>
+      </div>
+
+      <div class="field">
+        <label>Aliases (comma-separated, used by AI matcher)</label>
+        <input type="text" id="mAliases" placeholder="e.g., DB Hammer Curl, Neutral-Grip Curl" />
+      </div>
+
+      <div class="field">
+        <label>Form Instructions (one bullet per line)</label>
+        <textarea id="mInstructions" rows="3"></textarea>
+      </div>
+
+      <div class="modal-footer">
+        <div style="display:flex;gap:8px;">
+          <button id="deleteBtn" class="danger" onclick="deleteEditing()" style="display:none;">Delete Exercise</button>
+          <button id="modalDupBtn" onclick="duplicateEditing()" style="display:none;">Duplicate / Copy</button>
+        </div>
+        <div class="modal-footer-right">
+          <button onclick="closeModal()">Cancel</button>
+          <button class="primary" onclick="saveModal()">Save Changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
 <script>
   const RAW_BASE = "https://raw.githubusercontent.com/brandonmdougherty/ironlog-db/main/";
   const GITHUB_URL = RAW_BASE + "exercises.json";
+  const MANIFEST_URL = RAW_BASE + "manifest.json";
+  let currentManifestVersion = 1;
 
   const MUSCLES = ["BACK", "BICEPS", "CALVES", "CHEST", "CORE", "GLUTES", "HAMSTRINGS", "QUADS", "SHOULDERS", "TRICEPS"];
   const TARGET_REGIONS = [
@@ -700,7 +683,7 @@
   let collapsedGroups = new Set();
   let selectedIndices = new Set();
 
-  // Pending dropped/picked images stored in memory until exported as images.zip
+  // Pending dropped/picked images stored in memory until exported
   // key: "images/<id>_start.jpg", value: { bytes: Uint8Array, previewUrl: string }
   const pendingPhotos = new Map();
   let activePhotoPickerCallback = null;
@@ -715,15 +698,18 @@
       "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
     }[c]));
   }
+
   function slugify(str) {
     return str.toLowerCase().trim().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
   }
+
   function resolveImgUrl(u) {
     if (!u) return "";
     if (pendingPhotos.has(u)) return pendingPhotos.get(u).previewUrl;
     if (/^https?:\/\//i.test(u) || u.startsWith("data:") || u.startsWith("blob:")) return u;
     return RAW_BASE + u.replace(/^\/+/, "");
   }
+
   function getPrimaryList(ex) {
     if (Array.isArray(ex.primaryMuscles) && ex.primaryMuscles.length) {
       return [...new Set(ex.primaryMuscles.filter(m => MUSCLES.includes(m)))];
@@ -731,6 +717,7 @@
     if (ex.primaryMuscle) return [ex.primaryMuscle];
     return ["CHEST"];
   }
+
   let idAutoSync = false;
   let idManualOverride = false;
 
@@ -935,7 +922,6 @@
       for (let i = 0; i < bytes.length; i++) c = crcTable[(c ^ bytes[i]) & 0xff] ^ (c >>> 8);
       return (c ^ 0xffffffff) >>> 0;
     }
-
     const enc = new TextEncoder();
     const localParts = [];
     const centralParts = [];
@@ -958,7 +944,6 @@
       lh.setUint32(22, size, true);
       lh.setUint16(26, nameBytes.length, true);
       lh.setUint16(28, 0, true);
-
       localParts.push(new Uint8Array(lh.buffer), nameBytes, data);
 
       const ch = new DataView(new ArrayBuffer(46));
@@ -979,8 +964,8 @@
       ch.setUint16(36, 0, true);
       ch.setUint32(38, 0, true);
       ch.setUint32(42, offset, true);
-
       centralParts.push(new Uint8Array(ch.buffer), nameBytes);
+
       offset += 30 + nameBytes.length + size;
     }
 
@@ -1000,8 +985,6 @@
 
   function downloadPendingPhotosZip() {
     if (!pendingPhotos.size) return;
-    // Strip "images/" prefix so files sit directly at the root of images.zip
-    // Extracting images.zip produces a clean "images" folder ready for GitHub upload
     const entries = [...pendingPhotos.entries()].map(([path, obj]) => [
       path.replace(/^images\//, ""),
       obj.bytes
@@ -1015,12 +998,63 @@
     URL.revokeObjectURL(url);
   }
 
+  function downloadJson() {
+    const blob = new Blob([JSON.stringify(exercises, null, 2) + "\n"], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "exercises.json";
+    a.click();
+    URL.revokeObjectURL(url);
+    dirtyCount = 0;
+    render();
+  }
+
+  function downloadReleaseBundleZip() {
+    const enc = new TextEncoder();
+    const nextVersion = currentManifestVersion + 1;
+    const today = new Date().toISOString().slice(0, 10);
+
+    const manifestObj = {
+      version: nextVersion,
+      updatedAt: today,
+      exerciseCount: exercises.length,
+      file: "exercises.json"
+    };
+
+    const entries = [
+      ["manifest.json", enc.encode(JSON.stringify(manifestObj, null, 2) + "\n")],
+      ["exercises.json", enc.encode(JSON.stringify(exercises, null, 2) + "\n")]
+    ];
+
+    if (pendingPhotos.size > 0) {
+      for (const [path, obj] of pendingPhotos.entries()) {
+        const normalizedPath = path.startsWith("images/") ? path : `images/${path}`;
+        entries.push([normalizedPath, obj.bytes]);
+      }
+    } else {
+      entries.push(["images/", new Uint8Array(0)]);
+    }
+
+    const zipBlob = buildZipBlob(entries);
+    const url = URL.createObjectURL(zipBlob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `ironlog-db-v${nextVersion}.zip`;
+    a.click();
+    URL.revokeObjectURL(url);
+
+    currentManifestVersion = nextVersion;
+    dirtyCount = 0;
+    render();
+  }
+
   function initStaticDropdowns() {
     const mOpts = MUSCLES.map(m => `<option value="${m}">${m}</option>`).join("");
     const eOpts = EQUIPMENTS.map(e => `<option value="${e}">${e}</option>`).join("");
     const pOpts = PATTERNS.map(p => `<option value="${p}">${p}</option>`).join("");
-
     const rOpts = TARGET_REGIONS.map(r => `<option value="${r}">${r}</option>`).join("");
+
     document.getElementById("muscleFilter").innerHTML = `<option value="ALL">All Muscles (${MUSCLES.length})</option>` + mOpts;
     document.getElementById("regionFilter").innerHTML = `<option value="ALL">All Target Regions (${TARGET_REGIONS.length})</option>` + rOpts;
     document.getElementById("equipFilter").innerHTML = `<option value="ALL">All Equipment (${EQUIPMENTS.length})</option>` + eOpts;
@@ -1045,6 +1079,15 @@
       const res = await fetch(GITHUB_URL + "?t=" + Date.now());
       if (!res.ok) throw new Error("HTTP " + res.status);
       ingest(await res.json());
+      try {
+        const mRes = await fetch(MANIFEST_URL + "?t=" + Date.now());
+        if (mRes.ok) {
+          const mData = await mRes.json();
+          if (Number.isFinite(Number(mData.version))) {
+            currentManifestVersion = Number(mData.version);
+          }
+        }
+      } catch (_) { /* keep default version */ }
     } catch (e) {
       document.getElementById("statusLine").innerHTML =
         `Could not auto-load GitHub (${esc(e.message)}). Click <strong>Open Local JSON</strong> to load your exercises.json.`;
@@ -1095,7 +1138,6 @@
         return true;
       });
   }
-
 
   // === HORIZONTALLY MOVABLE (REORDERABLE) & RESIZABLE COLUMNS ===
   const DEFAULT_COLUMNS = [
@@ -1173,21 +1215,19 @@
     columns.forEach(col => {
       if (col.key === "select") {
         h += `<th class="sticky-col" data-col="select" style="width:${col.width}px;min-width:${col.width}px;max-width:${col.width}px;">
-          <input type="checkbox" id="selectAllBox" ${allChecked} onchange="toggleSelectVisible(this.checked)" />
-        </th>`;
+                <input type="checkbox" id="selectAllBox" ${allChecked} onchange="toggleSelectVisible(this.checked)" />
+              </th>`;
       } else {
-        h += `<th draggable="true"
-                  data-col="${col.key}"
-                  style="width:${col.width}px;min-width:${col.width}px;max-width:${col.width}px;"
+        h += `<th draggable="true" data-col="${col.key}" style="width:${col.width}px;min-width:${col.width}px;max-width:${col.width}px;"
                   ondragstart="onColDragStart(event, '${col.key}')"
                   ondragover="onColDragOver(event, this)"
                   ondragleave="onColDragLeave(this)"
                   ondrop="onColDrop(event, '${col.key}', this)"
                   ondragend="onColDragEnd()"
                   title="Drag header to reorder column • Drag right edge to resize">
-          ${esc(col.label)}
-          <span class="col-resizer" onmousedown="startColResize(event, '${col.key}')"></span>
-        </th>`;
+                ${esc(col.label)}
+                <span class="col-resizer" onmousedown="startColResize(event, '${col.key}')"></span>
+              </th>`;
       }
     });
     h += "</tr>";
@@ -1274,10 +1314,9 @@
     renderTableHead();
     const filtered = getFiltered();
     const withPhotos = exercises.filter(e => e.startImageUrl || e.endImageUrl).length;
-
     document.getElementById("statusLine").innerHTML =
       `Showing <strong>${filtered.length}</strong> / ${exercises.length} exercises • With Photos: <strong>${withPhotos}</strong>` +
-      (pendingPhotos.size ? ` • <strong style="color:#c084fc;">${pendingPhotos.size} new photo(s) ready for images.zip</strong>` : "") +
+      (pendingPhotos.size ? ` • <strong style="color:#c084fc;">${pendingPhotos.size} new photo(s) ready for zip</strong>` : "") +
       (dirtyCount ? ` • <strong style="color:#10b981;">${dirtyCount} unsaved edit(s)</strong>` : "");
 
     const groups = {};
@@ -1289,7 +1328,6 @@
 
     const tbody = document.getElementById("tableBody");
     const sortedMuscles = Object.keys(groups).sort();
-
     if (!sortedMuscles.length) {
       tbody.innerHTML = `<tr><td colspan="6" style="text-align:center;color:#9ca3af;padding:40px;">No exercises match your filters.</td></tr>`;
       return;
@@ -1314,8 +1352,9 @@
           ? `<div class="mini-chips">${priList.slice(1).map(p => `<span class="chip" style="background:rgba(37,99,235,0.22);color:#bfdbfe;border-color:rgba(96,165,250,0.45);">+${esc(p)}</span>`).join("")}</div>`
           : "";
         const secChips = (ex.secondaryMuscles || []).map(s => `<span class="chip">${esc(s)}</span>`).join("");
-        const regChips = (ex.targetRegions || []).slice(0, 4).map(r => `<span class="chip region">${esc(r)}</span>`).join("")
-          + ((ex.targetRegions || []).length > 4 ? `<span class="chip region">+${(ex.targetRegions || []).length - 4}</span>` : "");
+        const regChips = (ex.targetRegions || []).slice(0, 4).map(r => `<span class="chip region">${esc(r)}</span>`).join("") +
+          ((ex.targetRegions || []).length > 4 ? `<span class="chip region">+${(ex.targetRegions || []).length - 4}</span>` : "");
+
         const flagChips = [
           ex.isUnilateral ? `<span class="chip flag">UNILATERAL</span>` : "",
           ex.isMobilityPt ? `<span class="chip region">PT</span>` : "",
@@ -1354,28 +1393,28 @@
         const cellMap = {
           select: `<td class="sticky-col"><input type="checkbox" ${checked} onchange="toggleRowSelect(${idx}, this.checked)" /></td>`,
           exercise: `<td>
-              <div class="ex-name" id="name-${idx}" onclick="startInlineRename(${idx})" title="Click to rename inline">${esc(ex.name)}</div>
-              <div class="ex-meta">${esc(ex.id)} • ${esc(ex.trackingType || "WEIGHT_REPS")}</div>
-              <div class="mini-chips">${flagChips}</div>
-            </td>`,
+            <div class="ex-name" id="name-${idx}" onclick="startInlineRename(${idx})" title="Click to rename inline">${esc(ex.name)}</div>
+            <div class="ex-meta">${esc(ex.id)} • ${esc(ex.trackingType || "WEIGHT_REPS")}</div>
+            <div class="mini-chips">${flagChips}</div>
+          </td>`,
           muscles: `<td>
-              <select class="inline-select muscle-sel" onchange="quickUpdateMuscle(${idx}, this.value)">${mOptions}</select>
-              ${priChips}
-              <div class="mini-chips">${secChips || '<span style="font-size:11px;color:#6b7280;">No secondary</span>'}</div>
-              ${regChips ? `<div class="mini-chips">${regChips}</div>` : ""}
-            </td>`,
+            <select class="inline-select muscle-sel" onchange="quickUpdateMuscle(${idx}, this.value)">${mOptions}</select>
+            ${priChips}
+            <div class="mini-chips">${secChips || '<span style="font-size:11px;color:#6b7280;">No secondary</span>'}</div>
+            ${regChips ? `<div class="mini-chips">${regChips}</div>` : ""}
+          </td>`,
           equip: `<td>
-              <select class="inline-select equip-sel" onchange="quickUpdateEquip(${idx}, this.value)">${eOptions}</select>
-            </td>`,
+            <select class="inline-select equip-sel" onchange="quickUpdateEquip(${idx}, this.value)">${eOptions}</select>
+          </td>`,
           photos: `<td>
-              <div class="photos">${startSlot}${endSlot}</div>
-            </td>`,
+            <div class="photos">${startSlot}${endSlot}</div>
+          </td>`,
           edit: `<td>
-              <div class="row-actions">
-                <button class="mini-btn" onclick="openEditModal(${idx})">Edit Full</button>
-                <button class="mini-btn" onclick="duplicateExercise(${idx})" title="Clone exercise to create a new variant">Copy / Clone</button>
-              </div>
-            </td>`
+            <div class="row-actions">
+              <button class="mini-btn" onclick="openEditModal(${idx})">Edit Full</button>
+              <button class="mini-btn" onclick="duplicateExercise(${idx})" title="Clone exercise to create a new variant">Copy / Clone</button>
+            </div>
+          </td>`
         };
 
         html += `<tr>${columns.map(c => cellMap[c.key]).join("")}</tr>`;
@@ -1395,6 +1434,7 @@
       render();
     }
   }
+
   function quickUpdateEquip(idx, val) {
     if (exercises[idx].equipment !== val) {
       exercises[idx].equipment = val;
@@ -1402,6 +1442,7 @@
       render();
     }
   }
+
   function startInlineRename(idx) {
     const el = document.getElementById(`name-${idx}`);
     const cur = exercises[idx].name || "";
@@ -1412,6 +1453,7 @@
     inp.focus();
     inp.select();
   }
+
   function commitInlineRename(idx, newVal) {
     const trimmed = newVal.trim();
     const oldName = exercises[idx].name;
@@ -1430,6 +1472,7 @@
     else selectedIndices.delete(idx);
     updateBulkBar();
   }
+
   function toggleSelectVisible(isChecked) {
     getFiltered().forEach(({ idx }) => {
       if (isChecked) selectedIndices.add(idx);
@@ -1438,17 +1481,20 @@
     updateBulkBar();
     render();
   }
+
   function clearSelection() {
     selectedIndices.clear();
     document.getElementById("selectAllBox").checked = false;
     updateBulkBar();
     render();
   }
+
   function updateBulkBar() {
     const bar = document.getElementById("bulkBar");
     document.getElementById("bulkCount").textContent = `${selectedIndices.size} selected`;
     bar.classList.toggle("visible", selectedIndices.size > 0);
   }
+
   function applyBulkMuscle() {
     const val = document.getElementById("bulkMuscle").value;
     selectedIndices.forEach(idx => {
@@ -1459,6 +1505,7 @@
     dirtyCount += selectedIndices.size;
     clearSelection();
   }
+
   function applyBulkEquip() {
     const val = document.getElementById("bulkEquip").value;
     selectedIndices.forEach(idx => { exercises[idx].equipment = val; });
@@ -1477,6 +1524,7 @@
       `<span class="pill-btn region-pill ${modalRegions.has(r) ? 'active' : ''}" onclick="toggleModalRegion('${r}')">${r}</span>`
     ).join("");
   }
+
   function toggleModalPrimary(m) {
     if (modalPrimary.has(m)) {
       if (modalPrimary.size === 1) return alert("At least one Primary Muscle is required.");
@@ -1489,11 +1537,13 @@
   }
   function toggleModalSecondary(m) {
     if (modalPrimary.has(m)) return;
-    if (modalSecondary.has(m)) modalSecondary.delete(m); else modalSecondary.add(m);
+    if (modalSecondary.has(m)) modalSecondary.delete(m);
+    else modalSecondary.add(m);
     renderModalPills();
   }
   function toggleModalRegion(r) {
-    if (modalRegions.has(r)) modalRegions.delete(r); else modalRegions.add(r);
+    if (modalRegions.has(r)) modalRegions.delete(r);
+    else modalRegions.add(r);
     renderModalPills();
   }
 
@@ -1526,20 +1576,16 @@
     document.getElementById("mPattern").value = ex.movementPattern || "HORIZONTAL_PUSH";
     document.getElementById("mTracking").value = ex.trackingType || "WEIGHT_REPS";
     document.getElementById("mRest").value = ex.defaultRestSeconds ?? 90;
-
     document.getElementById("fUnilateral").checked = !!ex.isUnilateral;
     document.getElementById("fPt").checked = !!ex.isMobilityPt;
     document.getElementById("fStretch").checked = !!ex.isStretch;
     document.getElementById("fYoga").checked = !!ex.isYoga;
     document.getElementById("fCardio").checked = !!ex.isCardio;
-
     document.getElementById("mStartImg").value = ex.startImageUrl || "";
     document.getElementById("mEndImg").value = ex.endImageUrl || "";
     updatePhotoPreviews();
-
     document.getElementById("mAliases").value = (ex.aliases || []).join(", ");
     document.getElementById("mInstructions").value = (ex.instructions || []).join("\n");
-
     document.getElementById("deleteBtn").style.display = "inline-flex";
     document.getElementById("modalDupBtn").style.display = "inline-flex";
     document.getElementById("modalBg").classList.add("open");
@@ -1562,20 +1608,16 @@
     document.getElementById("mPattern").value = "HORIZONTAL_PUSH";
     document.getElementById("mTracking").value = "WEIGHT_REPS";
     document.getElementById("mRest").value = 90;
-
     document.getElementById("fUnilateral").checked = false;
     document.getElementById("fPt").checked = false;
     document.getElementById("fStretch").checked = false;
     document.getElementById("fYoga").checked = false;
     document.getElementById("fCardio").checked = false;
-
     document.getElementById("mStartImg").value = "";
     document.getElementById("mEndImg").value = "";
     updatePhotoPreviews();
-
     document.getElementById("mAliases").value = "";
     document.getElementById("mInstructions").value = "";
-
     document.getElementById("deleteBtn").style.display = "none";
     document.getElementById("modalDupBtn").style.display = "none";
     document.getElementById("modalBg").classList.add("open");
@@ -1602,6 +1644,7 @@
     openEditModal(idx + 1);
     setModalIdMode("create");
   }
+
   function duplicateEditing() {
     if (editIdx === null) return;
     duplicateExercise(editIdx);
@@ -1622,97 +1665,99 @@
   function saveModal() {
     const name = document.getElementById("mName").value.trim();
     if (!name) return alert("Exercise name is required.");
-
-    const startImg = document.getElementById("mStartImg").value.trim() || null;
-    const endImg = document.getElementById("mEndImg").value.trim() || null;
+    const priList = [...modalPrimary];
+    const secList = [...modalSecondary].filter(m => !modalPrimary.has(m));
+    const regList = [...modalRegions];
+    let startImg = document.getElementById("mStartImg").value.trim() || null;
+    let endImg = document.getElementById("mEndImg").value.trim() || null;
     const aliases = document.getElementById("mAliases").value.split(",").map(s => s.trim()).filter(Boolean);
     const instructions = document.getElementById("mInstructions").value.split("\n").map(s => s.trim()).filter(Boolean);
+
+    const commonFields = {
+      name,
+      primaryMuscle: priList[0] || "CHEST",
+      primaryMuscles: priList,
+      secondaryMuscles: secList,
+      targetRegions: regList,
+      equipment: document.getElementById("mEquip").value,
+      movementPattern: document.getElementById("mPattern").value,
+      trackingType: document.getElementById("mTracking").value,
+      defaultRestSeconds: Number(document.getElementById("mRest").value) || 90,
+      isUnilateral: document.getElementById("fUnilateral").checked,
+      isMobilityPt: document.getElementById("fPt").checked,
+      isStretch: document.getElementById("fStretch").checked,
+      isYoga: document.getElementById("fYoga").checked,
+      isCardio: document.getElementById("fCardio").checked,
+      aliases,
+      instructions
+    };
 
     if (editIdx !== null) {
       const ex = exercises[editIdx];
       const idInput = document.getElementById("mId");
-
-      // Save the new ID if the ID field was unlocked (e.g., freshly cloned exercise)
       if (!idInput.disabled) {
         const newId = slugify(idInput.value.trim() || name);
         if (!newId) return alert("A valid ID is required.");
         if (exercises.some((e, i) => i !== editIdx && e.id === newId)) {
           return alert(`ID "${newId}" already exists. Choose a unique ID.`);
         }
+        // If pending photos were dropped under an old temp/copy ID, re-key them to newId
+        if (startImg && pendingPhotos.has(startImg) && startImg !== `images/${newId}_start.jpg`) {
+          const obj = pendingPhotos.get(startImg);
+          pendingPhotos.delete(startImg);
+          startImg = `images/${newId}_start.jpg`;
+          pendingPhotos.set(startImg, obj);
+        }
+        if (endImg && pendingPhotos.has(endImg) && endImg !== `images/${newId}_end.jpg`) {
+          const obj = pendingPhotos.get(endImg);
+          pendingPhotos.delete(endImg);
+          endImg = `images/${newId}_end.jpg`;
+          pendingPhotos.set(endImg, obj);
+        }
         ex.id = newId;
       }
-
-      const oldName = ex.name;
-      if (oldName && oldName !== name && !oldName.endsWith(" (Copy)") && !aliases.includes(oldName)) {
-        aliases.push(oldName);
-      }
-      const priList = [...modalPrimary];
-      ex.name = name;
-      ex.primaryMuscle = priList[0];
-      ex.primaryMuscles = priList;
-      ex.secondaryMuscles = [...modalSecondary].filter(m => !modalPrimary.has(m));
-      ex.targetRegions = [...modalRegions];
-      ex.equipment = document.getElementById("mEquip").value;
-      ex.movementPattern = document.getElementById("mPattern").value;
-      ex.trackingType = document.getElementById("mTracking").value;
-      ex.defaultRestSeconds = parseInt(document.getElementById("mRest").value, 10) || 90;
-      ex.isUnilateral = document.getElementById("fUnilateral").checked;
-      ex.isMobilityPt = document.getElementById("fPt").checked;
-      ex.isStretch = document.getElementById("fStretch").checked;
-      ex.isYoga = document.getElementById("fYoga").checked;
-      ex.isCardio = document.getElementById("fCardio").checked;
-      ex.startImageUrl = startImg;
-      ex.endImageUrl = endImg;
-      ex.aliases = aliases;
-      ex.instructions = instructions;
+      Object.assign(ex, commonFields, { startImageUrl: startImg, endImageUrl: endImg });
     } else {
-      const id = document.getElementById("mId").value.trim() || slugify(name);
-      if (exercises.some(e => e.id === id)) return alert(`ID "${id}" already exists. Choose a unique ID.`);
-      const priList = [...modalPrimary];
+      const rawId = document.getElementById("mId").value.trim() || name;
+      const newId = getUniqueId(rawId);
+      if (startImg && pendingPhotos.has(startImg) && startImg !== `images/${newId}_start.jpg`) {
+        const obj = pendingPhotos.get(startImg);
+        pendingPhotos.delete(startImg);
+        startImg = `images/${newId}_start.jpg`;
+        pendingPhotos.set(startImg, obj);
+      }
+      if (endImg && pendingPhotos.has(endImg) && endImg !== `images/${newId}_end.jpg`) {
+        const obj = pendingPhotos.get(endImg);
+        pendingPhotos.delete(endImg);
+        endImg = `images/${newId}_end.jpg`;
+        pendingPhotos.set(endImg, obj);
+      }
       exercises.push({
-        id,
-        name,
-        primaryMuscle: priList[0],
-        primaryMuscles: priList,
-        secondaryMuscles: [...modalSecondary].filter(m => !modalPrimary.has(m)),
-        equipment: document.getElementById("mEquip").value,
-        movementPattern: document.getElementById("mPattern").value,
-        targetRegions: [...modalRegions],
-        instructions,
+        id: newId,
+        ...commonFields,
         startImageUrl: startImg,
         endImageUrl: endImg,
-        defaultRestSeconds: parseInt(document.getElementById("mRest").value, 10) || 90,
-        trackingType: document.getElementById("mTracking").value,
-        isMobilityPt: document.getElementById("fPt").checked,
-        isCardio: document.getElementById("fCardio").checked,
-        cardioEquipment: null,
-        isStretch: document.getElementById("fStretch").checked,
-        isYoga: document.getElementById("fYoga").checked,
-        aliases,
-        isUnilateral: document.getElementById("fUnilateral").checked,
-        mechanicalVectors: ["NeutralUnloadedStabilization"],
-        irritabilityTier: "Tier2_SubacuteControlledMotorControl",
-        sourceOrigin: "manual:web-manager"
+        sourceOrigin: "added:web-manager"
       });
     }
 
     dirtyCount++;
+    updatePhotoZipButton();
     closeModal();
     render();
   }
 
-  function downloadJson() {
-    const blob = new Blob([JSON.stringify(exercises, null, 2)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = "exercises.json";
-    a.click();
-    URL.revokeObjectURL(url);
-    dirtyCount = 0;
-    render();
-  }
+  // Close modal on backdrop click or Escape
+  document.getElementById("modalBg").addEventListener("click", ev => {
+    if (ev.target.id === "modalBg") closeModal();
+  });
+  window.addEventListener("keydown", ev => {
+    if (ev.key === "Escape" && document.getElementById("modalBg").classList.contains("open")) {
+      closeModal();
+    }
+  });
 
+  // Boot
   initStaticDropdowns();
   loadFromGitHub();
 </script>
