@@ -1126,7 +1126,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Seated Leg Extension"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "DeepPatellofemoralShear"
@@ -1200,7 +1202,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Prone Leg Curl"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -1837,7 +1841,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Smith Machine Bench Press"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "HorizontalAbductionCapsularShear"
@@ -5192,7 +5198,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Triceps Pushdown"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -18912,7 +18920,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Incline Dumbbell Bench With Palms Facing In"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -22553,7 +22563,9 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "Chest-Supported Rear Delt Fly"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
@@ -37843,6 +37855,45 @@
     "isUnilateral": false,
     "mechanicalVectors": [
       "NeutralUnloadedStabilization"
+    ],
+    "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
+    "sourceOrigin": "manual:web-manager"
+  },
+  {
+    "id": "cable_lying_triceps_extension",
+    "name": "Cable Lying Triceps Extension",
+    "primaryMuscle": "TRICEPS",
+    "primaryMuscles": [
+      "TRICEPS"
+    ],
+    "secondaryMuscles": [],
+    "equipment": "CABLE",
+    "movementPattern": "ISOLATION_EXTEND",
+    "targetRegions": [
+      "TRICEPS"
+    ],
+    "instructions": [
+      "Lie flat on a bench positioned in front of a low cable pulley, gripping a straight bar, EZ-bar, or rope attachment with arms angled slightly back behind vertical to keep constant tension on the triceps.",
+      "Keep upper arms locked in place, bend at the elbows to lower the attachment smoothly behind your forehead for a full stretch, then extend cleanly back to lockout."
+    ],
+    "startImageUrl": null,
+    "endImageUrl": null,
+    "defaultRestSeconds": 90,
+    "trackingType": "WEIGHT_REPS",
+    "isMobilityPt": false,
+    "isCardio": false,
+    "cardioEquipment": null,
+    "isStretch": false,
+    "isYoga": false,
+    "aliases": [
+      "Cable Lying Tricep Extension",
+      "Lying Cable Triceps Extension",
+      "Lying Cable Tricep Extension",
+      "Cable Skullcrusher"
+    ],
+    "isUnilateral": false,
+    "mechanicalVectors": [
+      "OverheadImpingementArc"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
     "sourceOrigin": "manual:web-manager"
