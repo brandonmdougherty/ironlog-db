@@ -28727,8 +28727,8 @@
     "instructions": [
       "Work one foot at a time on a standing calf machine to eliminate left-right calf strength differences."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_standing_machine_calf_raise_start.jpg",
+    "endImageUrl": "images/single_leg_standing_machine_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
@@ -28757,8 +28757,8 @@
     "instructions": [
       "Press one soleus at a time under a seated calf machine knee pad through full stretch and contraction."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/single_leg_seated_machine_calf_raise_start.jpg",
+    "endImageUrl": "images/single_leg_seated_machine_calf_raise_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
