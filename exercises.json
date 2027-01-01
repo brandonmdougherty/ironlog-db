@@ -37876,8 +37876,8 @@
       "Lie flat on a bench positioned in front of a low cable pulley, gripping a straight bar, EZ-bar, or rope attachment with arms angled slightly back behind vertical to keep constant tension on the triceps.",
       "Keep upper arms locked in place, bend at the elbows to lower the attachment smoothly behind your forehead for a full stretch, then extend cleanly back to lockout."
     ],
-    "startImageUrl": null,
-    "endImageUrl": null,
+    "startImageUrl": "images/cable_lying_triceps_extension_start.jpg",
+    "endImageUrl": "images/cable_lying_triceps_extension_end.jpg",
     "defaultRestSeconds": 90,
     "trackingType": "WEIGHT_REPS",
     "isMobilityPt": false,
