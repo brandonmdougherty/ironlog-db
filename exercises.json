@@ -1773,13 +1773,18 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "dumbbell flyes"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "HorizontalAbductionCapsularShear"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
+    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt",
+    "primaryMuscles": [
+      "CHEST"
+    ]
   },
   {
     "id": "incline_dumbbell_fly",
@@ -12055,13 +12060,18 @@
     "cardioEquipment": null,
     "isStretch": false,
     "isYoga": false,
-    "aliases": [],
+    "aliases": [
+      "cross-body crunch"
+    ],
     "isUnilateral": false,
     "mechanicalVectors": [
       "LumbarFlexionEndRange"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt"
+    "sourceOrigin": "kotlin:SeedExercisesExpanded.kt",
+    "primaryMuscles": [
+      "CORE"
+    ]
   },
   {
     "id": "oblique_crunch",
