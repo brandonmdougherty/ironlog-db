@@ -2753,7 +2753,10 @@
       "LumbarExtensionEndRange"
     ],
     "irritabilityTier": "Tier2_SubacuteControlledMotorControl",
-    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt"
+    "sourceOrigin": "kotlin:SeedExercisesCatalog.kt",
+    "primaryMuscles": [
+      "BACK"
+    ]
   },
   {
     "id": "smith_overhead_press",
